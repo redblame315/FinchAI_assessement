@@ -1,0 +1,20 @@
+Document type: cv
+Curriculum Vitae: Lukas Brandt
+Department of Mechanical Engineering, University of Texas at Austin
+
+Appointments
+2014-present  Professor, University of Texas at Austin
+2022-present  Adjunct Professor, Fudan University
+
+Funding
+National Science Foundation CNS-2260532, 2021-2025
+
+Selected Publications
+[1] Multiscale approaches to turbulent heat transfer (2023)
+[2] Multiscale approaches to fracture modeling (2023)
+[3] Data-driven approaches to turbulent heat transfer (2022)
+[4] Additive approaches to turbulent heat transfer (2023)
+[5] Data-driven approaches to metal additive manufacturing (2022)
+[6] Thermal approaches to metal additive manufacturing (2023)
+[7] Data-driven approaches to turbulent heat transfer (2024)
+[8] Additive approaches to turbulent heat transfer (2024)

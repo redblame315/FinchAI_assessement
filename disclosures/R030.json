@@ -1,0 +1,26 @@
+{
+  "researcher_id": "R030",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "Ohio State University",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "ECCS-2015614",
+      "title": "Bio-inspired approaches to fracture modeling",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

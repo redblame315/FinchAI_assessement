@@ -1,0 +1,32 @@
+{
+  "researcher_id": "R005",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "University of California San Diego",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    },
+    {
+      "organization": "Beijing University of Technology",
+      "role": "Guest Professor",
+      "start": "2023-01",
+      "end": null
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "IIS-2241474",
+      "title": "Biodegradable approaches to tissue scaffolds",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

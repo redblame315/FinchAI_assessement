@@ -1,0 +1,10 @@
+Document type: paper
+Title: Integrated approaches to photonic circuits
+Venue: Journal of the American Chemical Society
+Published: 2024-11-04
+Authors: D. Alvarez^1, S. Patel^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report quantum approaches to optical interconnects, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Asymmetric approaches to metal-organic frameworks
+Venue: Acta Materialia
+Published: 2023-10-21
+Authors: R. Delgado^1, I. Kaplan^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report asymmetric approaches to co2 reduction, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

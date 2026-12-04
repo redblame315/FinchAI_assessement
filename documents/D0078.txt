@@ -1,0 +1,10 @@
+Document type: paper
+Title: Photocatalytic approaches to polymer upcycling
+Venue: Proceedings of NeurIPS
+Published: 2024-05-26
+Authors: M. Tan^1, R. Nakamura^2
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report photocatalytic approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

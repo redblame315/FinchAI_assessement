@@ -1,0 +1,19 @@
+Document type: cv
+Curriculum Vitae: Sofia Lindqvist
+Department of Electrical and Computer Engineering, Pennsylvania State University
+
+Appointments
+2014-present  Professor, Pennsylvania State University
+2017-2021  Part-time Researcher, Fudan University
+
+Funding
+National Science Foundation CHE-1962309, 2021-2025
+
+Selected Publications
+[1] Quantum approaches to frequency combs (2022)
+[2] Integrated approaches to LiDAR sources (2023)
+[3] Mid-infrared approaches to LiDAR sources (2024)
+[4] Quantum approaches to LiDAR sources (2022)
+[5] Integrated approaches to frequency combs (2025)
+[6] Mid-infrared approaches to photonic circuits (2024)
+[7] Quantum approaches to LiDAR sources (2020)

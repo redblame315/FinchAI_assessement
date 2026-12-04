@@ -1,0 +1,19 @@
+Document type: cv
+Curriculum Vitae: Ingrid Haugen
+Department of Aerospace Engineering, University of Minnesota
+
+Appointments
+2014-present  Professor, University of Minnesota
+
+Funding
+National Science Foundation CBET-1985700, 2021-2025
+
+Selected Publications
+[1] Fault-tolerant approaches to vehicle guidance (2024)
+[2] Reusable approaches to vehicle guidance (2024)
+[3] Reusable approaches to vehicle guidance (2023)
+[4] Autonomous approaches to vehicle guidance (2024)
+[5] Hypersonic approaches to vehicle guidance (2022)
+[6] Lightweight approaches to propulsion combustion (2022)
+[7] Lightweight approaches to composite airframes (2024)
+[8] Fault-tolerant approaches to propulsion combustion (2023)

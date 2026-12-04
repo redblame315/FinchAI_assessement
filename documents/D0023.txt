@@ -1,0 +1,9 @@
+Document type: paper
+Title: Scalable approaches to alloys for extreme environments
+Venue: Physical Review B
+Published: 2024-09-15
+Authors: D. Reyes^1, N. Ahmed^1
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+Abstract: We report self-healing approaches to perovskite thin films, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

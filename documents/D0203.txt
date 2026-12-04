@@ -1,0 +1,11 @@
+Document type: paper
+Title: Selective approaches to metal-organic frameworks
+Venue: Proceedings of NeurIPS
+Published: 2023-11-23
+Authors: M. Tan^1, E. Fischer^2, N. Ahmed^3
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report sustainable approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Multiscale approaches to soft actuators
+Venue: AIAA Journal
+Published: 2022-12-11
+Authors: C. Martin^1, E. Fischer^2
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report additive approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

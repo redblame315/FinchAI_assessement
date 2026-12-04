@@ -1,0 +1,10 @@
+Document type: paper
+Title: Lightweight approaches to vehicle guidance
+Venue: Acta Materialia
+Published: 2022-05-24
+Authors: E. Petrova^1
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 Un!v. 0f Sc1 & T#ch
+Abstract: We report reusable approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Distributed approaches to federated learning on edge devices
+Venue: Physical Review B
+Published: 2024-08-23
+Authors: S. Osei^1, N. Ahmed^2
+Affiliations:
+1 Department of Computer Science, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report efficient approaches to query optimization for streaming data, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1915606.

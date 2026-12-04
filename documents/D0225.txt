@@ -1,0 +1,10 @@
+Document type: paper
+Title: Learning-based approaches to motion planning
+Venue: Acta Materialia
+Published: 2023-04-21
+Authors: G. Holloway^1, J. Huang^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 College of Intelligence Science, National University of Defense Technology, Changsha, China
+Abstract: We report multi-agent approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

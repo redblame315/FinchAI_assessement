@@ -1,0 +1,10 @@
+Document type: paper
+Title: Defect-tolerant approaches to solid electrolytes
+Venue: ACS Nano
+Published: 2024-08-06
+Authors: D. Reyes^1, H. Abara^1, E. Fischer^2
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report self-healing approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

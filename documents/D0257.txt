@@ -1,0 +1,10 @@
+Document type: paper
+Title: Distributed approaches to graph neural network training
+Venue: Acta Materialia
+Published: 2023-09-19
+Authors: J. Li^1, J. Kim^2, R. Nakamura^1
+Affiliations:
+1 Department of Computer Science, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report distributed approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-1999922.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Quantum approaches to LiDAR sources
+Venue: Journal of the American Chemical Society
+Published: 2022-10-07
+Authors: S. Lindqvist^1, I. Kaplan^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report mid-infrared approaches to frequency combs, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1962309.

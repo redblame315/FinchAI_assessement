@@ -1,0 +1,10 @@
+Document type: paper
+Title: Defect-tolerant approaches to perovskite thin films
+Venue: npj Computational Materials
+Published: 2022-03-21
+Authors: K. Watanabe^1, S. Patel^2
+Affiliations:
+1 Department of Materials Science and Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report high-entropy approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1920394.

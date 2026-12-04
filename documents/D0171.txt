@@ -1,0 +1,18 @@
+Document type: cv
+Curriculum Vitae: Fatima Haddad
+Department of Computer Science, Georgia Institute of Technology
+
+Appointments
+2014-present  Professor, Georgia Institute of Technology
+
+Funding
+National Science Foundation CHE-2034612, 2021-2025
+
+Selected Publications
+[1] Robust approaches to graph neural network training (2023)
+[2] Verifiable approaches to federated learning on edge devices (2024)
+[3] Distributed approaches to federated learning on edge devices (2024)
+[4] Private approaches to federated learning on edge devices (2022)
+[5] Efficient approaches to federated learning on edge devices (2024)
+[6] Verifiable approaches to program synthesis (2025)
+[7] Distributed approaches to program synthesis (2024)

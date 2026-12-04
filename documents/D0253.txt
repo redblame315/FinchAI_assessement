@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to metal-organic frameworks
+Venue: Nature Communications
+Published: 2024-03-14
+Authors: R. Delgado^1, R. Nakamura^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report photocatalytic approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

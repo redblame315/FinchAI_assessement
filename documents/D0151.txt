@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to metal-organic frameworks
+Venue: Applied Physics Letters
+Published: 2025-02-02
+Authors: O. Grant^1, F. Costa^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report asymmetric approaches to co2 reduction, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2025885.

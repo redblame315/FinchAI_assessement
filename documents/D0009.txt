@@ -1,0 +1,10 @@
+Document type: paper
+Title: Human-aware approaches to visual servoing
+Venue: ACS Nano
+Published: 2024-01-10
+Authors: G. Holloway^1, C. Dubois^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report compliant approaches to visual servoing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

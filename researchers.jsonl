@@ -1,0 +1,30 @@
+{"researcher_id": "R001", "name": "Benjamin Carter", "home_institution": "Purdue University", "field": "aerospace engineering", "split": "test"}
+{"researcher_id": "R002", "name": "Lukas Brandt", "home_institution": "University of Texas at Austin", "field": "mechanical engineering", "split": "dev"}
+{"researcher_id": "R003", "name": "Mei Lin Tan", "home_institution": "Ohio State University", "field": "chemistry", "split": "dev"}
+{"researcher_id": "R004", "name": "Samuel Osei", "home_institution": "University of Wisconsin-Madison", "field": "computer science", "split": "dev"}
+{"researcher_id": "R005", "name": "Nora Fitzgerald", "home_institution": "University of California San Diego", "field": "bioengineering", "split": "test"}
+{"researcher_id": "R006", "name": "Rosa Delgado", "home_institution": "University of Wisconsin-Madison", "field": "chemistry", "split": "test"}
+{"researcher_id": "R007", "name": "Sofia Lindqvist", "home_institution": "Pennsylvania State University", "field": "photonics", "split": "test"}
+{"researcher_id": "R008", "name": "Rafael Moreno", "home_institution": "Rutgers University", "field": "chemistry", "split": "dev"}
+{"researcher_id": "R009", "name": "Diego Alvarez", "home_institution": "Pennsylvania State University", "field": "photonics", "split": "test"}
+{"researcher_id": "R010", "name": "Kenji Watanabe", "home_institution": "Ohio State University", "field": "materials science", "split": "test"}
+{"researcher_id": "R011", "name": "Olivia Grant", "home_institution": "Rutgers University", "field": "chemistry", "split": "test"}
+{"researcher_id": "R012", "name": "Hannah Kowalski", "home_institution": "University of California San Diego", "field": "physics", "split": "dev"}
+{"researcher_id": "R013", "name": "Priya Natarajan", "home_institution": "Georgia Institute of Technology", "field": "electrical engineering", "split": "dev"}
+{"researcher_id": "R014", "name": "Victor Nguyen", "home_institution": "University of Minnesota", "field": "computer science", "split": "test"}
+{"researcher_id": "R015", "name": "Marcus Bell", "home_institution": "University of Wisconsin-Madison", "field": "electrical engineering", "split": "test"}
+{"researcher_id": "R016", "name": "Amara Okafor", "home_institution": "Purdue University", "field": "physics", "split": "dev"}
+{"researcher_id": "R017", "name": "Thomas Avery", "home_institution": "Purdue University", "field": "aerospace engineering", "split": "test"}
+{"researcher_id": "R018", "name": "Aisha Bello", "home_institution": "Rutgers University", "field": "bioengineering", "split": "test"}
+{"researcher_id": "R019", "name": "Elena Petrova", "home_institution": "Pennsylvania State University", "field": "aerospace engineering", "split": "dev"}
+{"researcher_id": "R020", "name": "Ingrid Haugen", "home_institution": "University of Minnesota", "field": "aerospace engineering", "split": "test"}
+{"researcher_id": "R021", "name": "Arjun Mehta", "home_institution": "University of Michigan", "field": "robotics", "split": "test"}
+{"researcher_id": "R022", "name": "Grace Holloway", "home_institution": "University of Minnesota", "field": "robotics", "split": "test"}
+{"researcher_id": "R023", "name": "Daniel Reyes", "home_institution": "University of Michigan", "field": "materials science", "split": "dev"}
+{"researcher_id": "R024", "name": "Liang Zhou", "home_institution": "University of Texas at Austin", "field": "physics", "split": "test"}
+{"researcher_id": "R025", "name": "Wei Chen", "home_institution": "Georgia Institute of Technology", "field": "materials science", "split": "dev"}
+{"researcher_id": "R026", "name": "Jun Li", "home_institution": "University of Michigan", "field": "computer science", "split": "test"}
+{"researcher_id": "R027", "name": "Fatima Haddad", "home_institution": "Georgia Institute of Technology", "field": "computer science", "split": "test"}
+{"researcher_id": "R028", "name": "Hao Wang", "home_institution": "University of Texas at Austin", "field": "electrical engineering", "split": "test"}
+{"researcher_id": "R029", "name": "Matthias Keller", "home_institution": "University of Minnesota", "field": "physics", "split": "test"}
+{"researcher_id": "R030", "name": "Chloe Martin", "home_institution": "Ohio State University", "field": "mechanical engineering", "split": "test"}

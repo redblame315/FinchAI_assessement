@@ -1,0 +1,10 @@
+Document type: paper
+Title: Reusable approaches to propulsion combustion
+Venue: Proceedings of NeurIPS
+Published: 2022-05-09
+Authors: E. Petrova^1, K. Johnson^2
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report lightweight approaches to propulsion combustion, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

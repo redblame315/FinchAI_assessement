@@ -1,0 +1,10 @@
+Document type: paper
+Title: Data-driven approaches to turbulent heat transfer
+Venue: AIAA Journal
+Published: 2024-06-19
+Authors: L. Brandt^1,2, D. Murphy^1
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 School of Mechatronics Engineering, Harbin Institute of Technology, Harbin, China
+Abstract: We report data-driven approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

@@ -1,0 +1,2 @@
+Document type: bio
+Hao Wang is a Professor in the Department of Electrical and Computer Engineering at University of Texas at Austin. Dr. Wang works on power converters and mmWave transceivers. 

@@ -1,0 +1,26 @@
+{
+  "researcher_id": "R002",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "University of Texas at Austin",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "CNS-2260532",
+      "title": "Thermal approaches to turbulent heat transfer",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

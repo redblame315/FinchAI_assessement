@@ -1,0 +1,10 @@
+Document type: paper
+Title: Radiation-hardened approaches to mmWave transceivers
+Venue: Journal of the American Chemical Society
+Published: 2023-12-19
+Authors: M. Bell^1, T. Okonkwo^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report wideband approaches to power converters, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-1932409.

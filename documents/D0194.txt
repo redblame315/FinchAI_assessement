@@ -1,0 +1,11 @@
+Document type: paper
+Title: Spin-resolved approaches to transport in moire superlattices
+Venue: Science Robotics
+Published: 2022-06-06
+Authors: M. Keller^1, N. Ahmed^2, V. Sorensen^3
+Affiliations:
+1 Department of Physics and Astronomy, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+3 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+Abstract: We report topological approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2108832.

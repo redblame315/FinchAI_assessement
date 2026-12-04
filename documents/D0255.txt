@@ -1,0 +1,9 @@
+Document type: paper
+Title: Lightweight approaches to swarm coordination
+Venue: AIAA Journal
+Published: 2024-08-24
+Authors: T. Avery^1, I. Kaplan^1
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+Abstract: We report reusable approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2236642.

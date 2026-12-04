@@ -1,0 +1,11 @@
+Document type: paper
+Title: Distributed approaches to federated learning on edge devices
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-12-03
+Authors: F. Haddad^1, J. Kim^2, D. Murphy^3
+Affiliations:
+1 Department of Computer Science, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report verifiable approaches to graph neural network training, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2034612.

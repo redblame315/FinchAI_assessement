@@ -1,0 +1,38 @@
+{
+  "researcher_id": "R024",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "University of Texas at Austin",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    },
+    {
+      "organization": "Technical University of Munich",
+      "role": "Visiting Professor",
+      "start": "2023-01",
+      "end": "2025-06"
+    },
+    {
+      "organization": "Hong Kong University of Science and Technology",
+      "role": "Visiting Scholar",
+      "start": "2022-07",
+      "end": "2022-09"
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "CNS-2166107",
+      "title": "Spin-resolved approaches to transport in moire superlattices",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

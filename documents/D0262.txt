@@ -1,0 +1,10 @@
+Document type: paper
+Title: Correlated approaches to transport in moire superlattices
+Venue: Proceedings of NeurIPS
+Published: 2023-11-24
+Authors: M. Keller^1, R. Nakamura^2
+Affiliations:
+1 Department of Physics and Astronomy, University of Minnesota, Minneapolis, MN, USA
+2 Department of Applied Physics, University of Tokyo, Tokyo, Japan
+Abstract: We report quantum approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2108832. Support from JSPS KAKENHI Grant Number 21H01243 is acknowledged.

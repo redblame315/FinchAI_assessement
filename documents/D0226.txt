@@ -1,0 +1,11 @@
+Document type: paper
+Title: Multiscale approaches to fracture modeling
+Venue: IEEE Transactions on Signal Processing
+Published: 2023-05-16
+Authors: L. Brandt^1, V. Sorensen^2, G. Weber^3
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+Abstract: We report thermal approaches to metal additive manufacturing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

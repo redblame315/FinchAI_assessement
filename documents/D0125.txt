@@ -1,0 +1,11 @@
+Document type: paper
+Title: Selective approaches to CO2 reduction
+Venue: Journal of the American Chemical Society
+Received: 2023-09-12
+Published: 2024-03-18
+Authors: R. Moreno^1,2, Q. Sun^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Chemistry, Tsinghua University, Beijing, China
+Abstract: We report asymmetric approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2084714.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to metal-organic frameworks
+Venue: AIAA Journal
+Published: 2023-07-11
+Authors: M. Tan^1,2
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 SIAT, CAS, Shenzhen 518055, China
+Abstract: We report electrochemical approaches to c-h activation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

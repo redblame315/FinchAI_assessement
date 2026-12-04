@@ -1,0 +1,10 @@
+Document type: paper
+Title: Photocatalytic approaches to C-H activation
+Venue: Advanced Materials
+Published: 2024-04-01
+Authors: M. Tan^1, I. Kaplan^2
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report asymmetric approaches to co2 reduction, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

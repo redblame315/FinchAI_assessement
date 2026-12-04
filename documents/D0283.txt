@@ -1,0 +1,10 @@
+Document type: paper
+Title: Verifiable approaches to federated learning on edge devices
+Venue: npj Computational Materials
+Published: 2025-05-28
+Authors: S. Osei^1, Y. Li^2
+Affiliations:
+1 Department of Computer Science, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report distributed approaches to federated learning on edge devices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1915606. Y.L. acknowledges support from the CAS Pioneer Hundred Talents Program.

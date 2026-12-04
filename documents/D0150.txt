@@ -1,0 +1,10 @@
+Document type: paper
+Title: Selective approaches to polymer upcycling
+Venue: AIAA Journal
+Published: 2024-05-28
+Authors: R. Delgado^1, S. Patel^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report sustainable approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

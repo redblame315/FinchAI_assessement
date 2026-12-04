@@ -1,0 +1,9 @@
+Document type: paper
+Title: Seasonal dynamics in marine biology field trials
+Venue: Journal of Applied Field Studies
+Published: 2023-06-20
+Authors: W. Chen^1, Z. Moreau^1, Q. Sun^1
+Affiliations:
+1 College of Marine Biology, Ocean University of China, Qingdao, China
+Abstract: We study marine biology outcomes over three seasons of field observations.
+Acknowledgements: This work was supported by the Fundamental Research Funds for the Central Universities.

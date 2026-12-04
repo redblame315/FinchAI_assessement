@@ -1,0 +1,10 @@
+Document type: paper
+Title: Fault-tolerant approaches to composite airframes
+Venue: Applied Physics Letters
+Published: 2024-08-09
+Authors: E. Petrova^1,2
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 School of Aeronautics and Astronautics, Zhejiang University, Hangzhou, China
+Abstract: We report autonomous approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

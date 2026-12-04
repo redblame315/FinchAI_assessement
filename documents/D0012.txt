@@ -1,0 +1,11 @@
+Document type: paper
+Title: Fault-tolerant approaches to vehicle guidance
+Venue: Nature Communications
+Published: 2022-09-28
+Authors: B. Carter^1, G. Weber^2, K. Johnson^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report lightweight approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

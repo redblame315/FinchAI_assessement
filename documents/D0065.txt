@@ -1,0 +1,11 @@
+Document type: paper
+Title: Reconfigurable approaches to phased-array beamforming
+Venue: AIAA Journal
+Published: 2023-12-08
+Authors: H. Wang^1, O. Lindgren^2, P. O'Brien^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report adaptive approaches to analog in-memory computing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1985180.

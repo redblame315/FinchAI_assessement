@@ -1,0 +1,10 @@
+Document type: paper
+Title: Nanostructured approaches to perovskite thin films
+Venue: npj Computational Materials
+Published: 2022-02-06
+Authors: D. Reyes^1, K. Johnson^2, R. Nakamura^1
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report defect-tolerant approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Bio-inspired approaches to metal additive manufacturing
+Venue: Science Robotics
+Published: 2024-09-27
+Authors: C. Martin^1, Y. Li^2
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 College of Mechanical and Electrical Engineering, Harbin Engineering University, Harbin, China
+Abstract: We report additive approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

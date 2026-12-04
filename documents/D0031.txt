@@ -1,0 +1,10 @@
+Document type: paper
+Title: Multiscale approaches to turbulent heat transfer
+Venue: Science Robotics
+Published: 2023-06-10
+Authors: L. Brandt^1, C. Dubois^2
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report multiscale approaches to soft actuators, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

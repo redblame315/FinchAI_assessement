@@ -1,0 +1,9 @@
+Document type: paper
+Title: Correlated approaches to excitations in frustrated lattices
+Venue: Optica
+Published: 2025-05-24
+Authors: L. Zhou^1, R. Nakamura^1
+Affiliations:
+1 Department of Physics and Astronomy, University of Texas at Austin, Austin, TX, USA
+Abstract: We report quantum approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2166107.

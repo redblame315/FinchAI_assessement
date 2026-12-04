@@ -1,0 +1,10 @@
+Document type: paper
+Title: Nanostructured approaches to ceramic matrix composites
+Venue: IEEE Transactions on Signal Processing
+Published: 2023-01-20
+Authors: D. Reyes^1, P. O'Brien^2
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report defect-tolerant approaches to ceramic matrix composites, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

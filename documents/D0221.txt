@@ -1,0 +1,13 @@
+Document type: paper
+Title: Nanostructured approaches to ceramic matrix composites
+Venue: Science Robotics
+Published: 2025-03-25
+Authors: W. Chen^1, T. Okonkwo^1
+Affiliations:
+1 Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+Abstract: We report nanostructured approaches to perovskite thin films, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2112169.
+References:
+[1] G. Weber et al. Defect-tolerant approaches to perovskite thin films. Optica, 2021.
+[2] Zhejiang University Research Group. Open benchmark dataset for perovskite thin films. Technical report, 2020.
+[3] P. O'Brien et al. Defect-tolerant approaches to alloys for extreme environments. Proceedings of NeurIPS, 2019.

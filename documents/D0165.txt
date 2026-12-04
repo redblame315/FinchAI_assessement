@@ -1,0 +1,10 @@
+Document type: paper
+Title: Additive approaches to turbulent heat transfer
+Venue: Advanced Materials
+Published: 2023-11-07
+Authors: L. Brandt^1, D. Murphy^2
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report multiscale approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

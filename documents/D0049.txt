@@ -1,0 +1,11 @@
+Document type: paper
+Title: Mid-infrared approaches to optical interconnects
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-01-15
+Authors: D. Alvarez^1, C. Dubois^2, F. Costa^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report silicon approaches to frequency combs, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

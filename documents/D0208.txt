@@ -1,0 +1,10 @@
+Document type: paper
+Title: Learning-based approaches to locomotion
+Venue: ACS Nano
+Published: 2023-12-28
+Authors: A. Mehta^1, V. Sorensen^2
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report human-aware approaches to manipulation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.

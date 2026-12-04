@@ -1,0 +1,11 @@
+Document type: paper
+Title: Multiscale approaches to fracture modeling
+Venue: Physical Review B
+Published: 2023-02-14
+Authors: C. Martin^1, J. Kim^2, P. O'Brien^3
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+3 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report bio-inspired approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

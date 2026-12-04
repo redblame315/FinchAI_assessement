@@ -1,0 +1,11 @@
+Document type: paper
+Title: Electrochemical approaches to CO2 reduction
+Venue: Optica
+Published: 2022-08-02
+Authors: O. Grant^1, F. Costa^2, R. Nakamura^3
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report photocatalytic approaches to c-h activation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2025885.

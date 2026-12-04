@@ -1,0 +1,945 @@
+Document type: cv
+Curriculum Vitae: Thomas Avery
+Department of Aerospace Engineering, Purdue University
+
+Appointments
+2014-present  Professor, Purdue University
+
+Funding
+National Science Foundation ECCS-2236642, 2021-2025
+
+Selected Publications
+[1] Fault-tolerant approaches to swarm coordination (2025)
+[2] Hypersonic approaches to vehicle guidance (2023)
+[3] Hypersonic approaches to composite airframes (2023)
+[4] Autonomous approaches to swarm coordination (2024)
+[5] Lightweight approaches to swarm coordination (2024)
+
+Complete Publication List
+[6] T. Avery, H. Abara, V. Sorensen, S. Patel. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2014, vol. 48, pp. 333-1464.
+[7] T. Avery, L. Rossi, M. Alvarez, F. Costa. Reusable approaches to propulsion combustion. Applied Physics Letters, 2018, vol. 81, pp. 409-1361.
+[8] T. Avery, N. Ahmed, K. Johnson, M. Alvarez. Lightweight approaches to swarm coordination. ACS Nano, 2011, vol. 114, pp. 460-1071.
+[9] T. Avery, N. Ahmed, L. Rossi, C. Dubois. Autonomous approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2004, vol. 129, pp. 894-1039.
+[10] T. Avery, M. Alvarez, S. Patel, T. Okonkwo. Fault-tolerant approaches to composite airframes. Physical Review B, 2014, vol. 134, pp. 645-1729.
+[11] T. Avery, V. Sorensen, J. Kim, K. Johnson. Fault-tolerant approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2020, vol. 19, pp. 800-1568.
+[12] T. Avery, G. Weber, V. Sorensen, I. Kaplan. Hypersonic approaches to swarm coordination. Proceedings of NeurIPS, 2021, vol. 26, pp. 373-1646.
+[13] T. Avery, J. Kim, M. Alvarez, I. Kaplan. Lightweight approaches to vehicle guidance. Journal of the American Chemical Society, 2006, vol. 82, pp. 692-973.
+[14] T. Avery, I. Kaplan, H. Abara, V. Sorensen. Reusable approaches to propulsion combustion. Optica, 2004, vol. 112, pp. 140-1261.
+[15] T. Avery, S. Patel, P. O'Brien, C. Dubois. Lightweight approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2018, vol. 51, pp. 451-1132.
+[16] T. Avery, B. Svensson, M. Alvarez, L. Rossi. Hypersonic approaches to propulsion combustion. Advanced Materials, 2010, vol. 75, pp. 861-1138.
+[17] T. Avery, H. Abara, P. O'Brien, K. Johnson. Lightweight approaches to composite airframes. Optica, 2015, vol. 129, pp. 296-1774.
+[18] T. Avery, I. Kaplan, K. Johnson, B. Svensson. Reusable approaches to vehicle guidance. Science Robotics, 2013, vol. 27, pp. 36-1525.
+[19] T. Avery, P. O'Brien, E. Fischer, G. Weber. Lightweight approaches to propulsion combustion. Nature Communications, 2006, vol. 103, pp. 171-1696.
+[20] T. Avery, K. Johnson, H. Abara, A. Novak. Hypersonic approaches to composite airframes. Nature Communications, 2004, vol. 24, pp. 611-1556.
+[21] T. Avery, M. Alvarez, D. Murphy, K. Johnson. Autonomous approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2004, vol. 42, pp. 431-1267.
+[22] T. Avery, I. Kaplan, J. Kim, L. Rossi. Hypersonic approaches to propulsion combustion. ACS Nano, 2023, vol. 116, pp. 266-1211.
+[23] T. Avery, V. Sorensen, T. Okonkwo, B. Svensson. Reusable approaches to swarm coordination. ACS Nano, 2017, vol. 25, pp. 455-1644.
+[24] T. Avery, I. Kaplan, J. Kim, M. Alvarez. Autonomous approaches to swarm coordination. Physical Review B, 2011, vol. 36, pp. 789-1544.
+[25] T. Avery, E. Fischer, F. Costa, G. Weber. Hypersonic approaches to swarm coordination. Science Robotics, 2007, vol. 84, pp. 67-1637.
+[26] T. Avery, B. Svensson, N. Ahmed, R. Nakamura. Autonomous approaches to swarm coordination. Nature Communications, 2013, vol. 48, pp. 666-1681.
+[27] T. Avery, H. Abara, A. Novak, D. Murphy. Reusable approaches to swarm coordination. IEEE Transactions on Signal Processing, 2004, vol. 91, pp. 658-1474.
+[28] T. Avery, N. Ahmed, C. Dubois, K. Johnson. Hypersonic approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2008, vol. 42, pp. 119-1722.
+[29] T. Avery, L. Rossi, C. Dubois, S. Patel. Reusable approaches to swarm coordination. Physical Review B, 2022, vol. 134, pp. 877-1172.
+[30] T. Avery, M. Alvarez, D. Murphy, V. Sorensen. Reusable approaches to propulsion combustion. Optica, 2015, vol. 58, pp. 790-1075.
+[31] T. Avery, T. Okonkwo, J. Kim, H. Abara. Reusable approaches to composite airframes. npj Computational Materials, 2014, vol. 26, pp. 751-930.
+[32] T. Avery, T. Okonkwo, R. Nakamura, K. Johnson. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2021, vol. 33, pp. 135-1427.
+[33] T. Avery, R. Nakamura, A. Novak, O. Lindgren. Hypersonic approaches to propulsion combustion. AIAA Journal, 2014, vol. 73, pp. 430-1056.
+[34] T. Avery, P. O'Brien, H. Abara, E. Fischer. Autonomous approaches to swarm coordination. Optica, 2016, vol. 136, pp. 139-1234.
+[35] T. Avery, V. Sorensen, H. Abara, E. Fischer. Hypersonic approaches to composite airframes. Journal of the American Chemical Society, 2009, vol. 102, pp. 540-961.
+[36] T. Avery, L. Rossi, I. Kaplan, G. Weber. Autonomous approaches to composite airframes. Applied Physics Letters, 2020, vol. 92, pp. 530-1752.
+[37] T. Avery, G. Weber, S. Patel, B. Svensson. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2020, vol. 30, pp. 38-1370.
+[38] T. Avery, V. Sorensen, H. Abara, M. Alvarez. Fault-tolerant approaches to swarm coordination. Physical Review B, 2019, vol. 94, pp. 49-992.
+[39] T. Avery, E. Fischer, G. Weber, F. Costa. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2007, vol. 88, pp. 285-942.
+[40] T. Avery, C. Dubois, F. Costa, O. Lindgren. Fault-tolerant approaches to composite airframes. Proceedings of NeurIPS, 2013, vol. 39, pp. 607-1728.
+[41] T. Avery, S. Patel, E. Fischer, J. Kim. Lightweight approaches to vehicle guidance. Optica, 2025, vol. 55, pp. 554-1784.
+[42] T. Avery, H. Abara, B. Svensson, L. Rossi. Fault-tolerant approaches to swarm coordination. Acta Materialia, 2022, vol. 75, pp. 738-948.
+[43] T. Avery, G. Weber, H. Abara, D. Murphy. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2007, vol. 78, pp. 211-1639.
+[44] T. Avery, P. O'Brien, S. Patel, J. Kim. Fault-tolerant approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2017, vol. 29, pp. 520-1711.
+[45] T. Avery, T. Okonkwo, V. Sorensen, E. Fischer. Hypersonic approaches to propulsion combustion. Nature Communications, 2025, vol. 24, pp. 190-1327.
+[46] T. Avery, E. Fischer, F. Costa, J. Kim. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2017, vol. 99, pp. 456-1524.
+[47] T. Avery, S. Patel, E. Fischer, M. Alvarez. Lightweight approaches to composite airframes. ACS Nano, 2007, vol. 82, pp. 467-1085.
+[48] T. Avery, B. Svensson, C. Dubois, O. Lindgren. Reusable approaches to propulsion combustion. Physical Review B, 2021, vol. 130, pp. 256-1715.
+[49] T. Avery, V. Sorensen, D. Murphy, L. Rossi. Autonomous approaches to propulsion combustion. Acta Materialia, 2025, vol. 19, pp. 327-1311.
+[50] T. Avery, F. Costa, B. Svensson, O. Lindgren. Reusable approaches to swarm coordination. ACS Nano, 2007, vol. 83, pp. 117-1496.
+[51] T. Avery, T. Okonkwo, G. Weber, F. Costa. Hypersonic approaches to swarm coordination. ACS Nano, 2014, vol. 93, pp. 796-1691.
+[52] T. Avery, E. Fischer, G. Weber, V. Sorensen. Hypersonic approaches to swarm coordination. Physical Review B, 2015, vol. 15, pp. 793-1070.
+[53] T. Avery, L. Rossi, I. Kaplan, J. Kim. Hypersonic approaches to swarm coordination. Acta Materialia, 2022, vol. 119, pp. 644-1483.
+[54] T. Avery, L. Rossi, K. Johnson, D. Murphy. Hypersonic approaches to propulsion combustion. ACS Nano, 2006, vol. 82, pp. 690-1714.
+[55] T. Avery, P. O'Brien, M. Alvarez, F. Costa. Autonomous approaches to composite airframes. IEEE Transactions on Signal Processing, 2016, vol. 120, pp. 146-1405.
+[56] T. Avery, L. Rossi, O. Lindgren, T. Okonkwo. Autonomous approaches to vehicle guidance. Nature Communications, 2017, vol. 48, pp. 681-1463.
+[57] T. Avery, O. Lindgren, B. Svensson, I. Kaplan. Hypersonic approaches to composite airframes. Science Robotics, 2006, vol. 30, pp. 708-1386.
+[58] T. Avery, A. Novak, V. Sorensen, O. Lindgren. Reusable approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2025, vol. 140, pp. 670-1396.
+[59] T. Avery, G. Weber, O. Lindgren, I. Kaplan. Hypersonic approaches to vehicle guidance. Science Robotics, 2012, vol. 127, pp. 65-1051.
+[60] T. Avery, O. Lindgren, R. Nakamura, L. Rossi. Hypersonic approaches to propulsion combustion. Advanced Materials, 2008, vol. 92, pp. 56-1735.
+[61] T. Avery, G. Weber, K. Johnson, E. Fischer. Reusable approaches to propulsion combustion. npj Computational Materials, 2012, vol. 41, pp. 845-1148.
+[62] T. Avery, G. Weber, A. Novak, K. Johnson. Autonomous approaches to propulsion combustion. AIAA Journal, 2024, vol. 51, pp. 856-1592.
+[63] T. Avery, V. Sorensen, K. Johnson, T. Okonkwo. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2004, vol. 98, pp. 507-1324.
+[64] T. Avery, J. Kim, L. Rossi, V. Sorensen. Reusable approaches to swarm coordination. npj Computational Materials, 2014, vol. 56, pp. 243-1513.
+[65] T. Avery, K. Johnson, S. Patel, B. Svensson. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2014, vol. 126, pp. 783-1291.
+[66] T. Avery, M. Alvarez, E. Fischer, N. Ahmed. Reusable approaches to composite airframes. Physical Review B, 2014, vol. 47, pp. 833-1134.
+[67] T. Avery, L. Rossi, J. Kim, M. Alvarez. Hypersonic approaches to swarm coordination. Nature Communications, 2020, vol. 56, pp. 757-1355.
+[68] T. Avery, E. Fischer, O. Lindgren, M. Alvarez. Hypersonic approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2015, vol. 85, pp. 768-1047.
+[69] T. Avery, B. Svensson, M. Alvarez, K. Johnson. Lightweight approaches to composite airframes. AIAA Journal, 2024, vol. 74, pp. 601-1224.
+[70] T. Avery, A. Novak, P. O'Brien, D. Murphy. Fault-tolerant approaches to composite airframes. Applied Physics Letters, 2019, vol. 51, pp. 595-1110.
+[71] T. Avery, G. Weber, H. Abara, T. Okonkwo. Lightweight approaches to vehicle guidance. Science Robotics, 2013, vol. 65, pp. 390-1423.
+[72] T. Avery, B. Svensson, M. Alvarez, G. Weber. Autonomous approaches to swarm coordination. Advanced Materials, 2020, vol. 11, pp. 396-931.
+[73] T. Avery, L. Rossi, P. O'Brien, F. Costa. Reusable approaches to vehicle guidance. Nature Communications, 2011, vol. 37, pp. 704-1023.
+[74] T. Avery, M. Alvarez, E. Fischer, K. Johnson. Reusable approaches to swarm coordination. Optica, 2004, vol. 131, pp. 654-1706.
+[75] T. Avery, E. Fischer, A. Novak, K. Johnson. Fault-tolerant approaches to vehicle guidance. Journal of the American Chemical Society, 2008, vol. 78, pp. 168-1534.
+[76] T. Avery, V. Sorensen, R. Nakamura, L. Rossi. Autonomous approaches to vehicle guidance. AIAA Journal, 2006, vol. 29, pp. 433-1029.
+[77] T. Avery, D. Murphy, L. Rossi, C. Dubois. Fault-tolerant approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2009, vol. 121, pp. 458-1125.
+[78] T. Avery, L. Rossi, F. Costa, R. Nakamura. Hypersonic approaches to swarm coordination. Physical Review B, 2024, vol. 77, pp. 467-1469.
+[79] T. Avery, H. Abara, L. Rossi, N. Ahmed. Hypersonic approaches to vehicle guidance. Advanced Materials, 2006, vol. 68, pp. 268-930.
+[80] T. Avery, E. Fischer, D. Murphy, B. Svensson. Hypersonic approaches to propulsion combustion. Journal of the American Chemical Society, 2017, vol. 135, pp. 260-1719.
+[81] T. Avery, M. Alvarez, C. Dubois, T. Okonkwo. Autonomous approaches to swarm coordination. Applied Physics Letters, 2004, vol. 82, pp. 316-1264.
+[82] T. Avery, F. Costa, C. Dubois, P. O'Brien. Lightweight approaches to propulsion combustion. Optica, 2022, vol. 135, pp. 578-1450.
+[83] T. Avery, A. Novak, E. Fischer, F. Costa. Autonomous approaches to composite airframes. npj Computational Materials, 2016, vol. 31, pp. 794-935.
+[84] T. Avery, T. Okonkwo, H. Abara, D. Murphy. Reusable approaches to swarm coordination. Nature Communications, 2024, vol. 21, pp. 201-1284.
+[85] T. Avery, R. Nakamura, H. Abara, K. Johnson. Lightweight approaches to swarm coordination. Advanced Materials, 2021, vol. 28, pp. 323-1244.
+[86] T. Avery, N. Ahmed, L. Rossi, S. Patel. Autonomous approaches to propulsion combustion. Nature Communications, 2008, vol. 45, pp. 553-1452.
+[87] T. Avery, D. Murphy, V. Sorensen, N. Ahmed. Lightweight approaches to swarm coordination. ACS Nano, 2008, vol. 37, pp. 528-1365.
+[88] T. Avery, N. Ahmed, K. Johnson, B. Svensson. Lightweight approaches to vehicle guidance. Nature Communications, 2011, vol. 107, pp. 825-1369.
+[89] T. Avery, D. Murphy, L. Rossi, N. Ahmed. Hypersonic approaches to composite airframes. ACS Nano, 2016, vol. 54, pp. 845-1070.
+[90] T. Avery, G. Weber, H. Abara, V. Sorensen. Fault-tolerant approaches to vehicle guidance. npj Computational Materials, 2021, vol. 80, pp. 185-1371.
+[91] T. Avery, V. Sorensen, J. Kim, S. Patel. Reusable approaches to swarm coordination. Acta Materialia, 2008, vol. 93, pp. 669-1229.
+[92] T. Avery, L. Rossi, O. Lindgren, P. O'Brien. Reusable approaches to vehicle guidance. Nature Communications, 2025, vol. 42, pp. 673-1286.
+[93] T. Avery, C. Dubois, B. Svensson, J. Kim. Hypersonic approaches to swarm coordination. Journal of the American Chemical Society, 2010, vol. 125, pp. 79-1309.
+[94] T. Avery, N. Ahmed, E. Fischer, S. Patel. Autonomous approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2011, vol. 137, pp. 378-1036.
+[95] T. Avery, R. Nakamura, E. Fischer, F. Costa. Reusable approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2015, vol. 55, pp. 842-1768.
+[96] T. Avery, V. Sorensen, O. Lindgren, S. Patel. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2020, vol. 70, pp. 604-1569.
+[97] T. Avery, R. Nakamura, E. Fischer, V. Sorensen. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2009, vol. 70, pp. 813-1356.
+[98] T. Avery, V. Sorensen, B. Svensson, R. Nakamura. Autonomous approaches to vehicle guidance. Physical Review B, 2016, vol. 55, pp. 797-1135.
+[99] T. Avery, G. Weber, A. Novak, O. Lindgren. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2014, vol. 72, pp. 418-1414.
+[100] T. Avery, L. Rossi, B. Svensson, V. Sorensen. Autonomous approaches to swarm coordination. Acta Materialia, 2010, vol. 30, pp. 118-1252.
+[101] T. Avery, I. Kaplan, R. Nakamura, B. Svensson. Lightweight approaches to swarm coordination. npj Computational Materials, 2013, vol. 84, pp. 159-1624.
+[102] T. Avery, F. Costa, K. Johnson, M. Alvarez. Reusable approaches to propulsion combustion. Nature Communications, 2025, vol. 77, pp. 556-916.
+[103] T. Avery, O. Lindgren, A. Novak, G. Weber. Hypersonic approaches to propulsion combustion. AIAA Journal, 2021, vol. 28, pp. 804-1595.
+[104] T. Avery, B. Svensson, C. Dubois, T. Okonkwo. Lightweight approaches to propulsion combustion. Science Robotics, 2011, vol. 140, pp. 21-988.
+[105] T. Avery, R. Nakamura, J. Kim, E. Fischer. Fault-tolerant approaches to swarm coordination. Optica, 2019, vol. 92, pp. 624-1013.
+[106] T. Avery, L. Rossi, A. Novak, R. Nakamura. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2015, vol. 25, pp. 142-1127.
+[107] T. Avery, B. Svensson, P. O'Brien, K. Johnson. Reusable approaches to swarm coordination. Nature Communications, 2024, vol. 109, pp. 107-1441.
+[108] T. Avery, A. Novak, R. Nakamura, C. Dubois. Reusable approaches to composite airframes. Physical Review B, 2004, vol. 66, pp. 726-1491.
+[109] T. Avery, O. Lindgren, T. Okonkwo, C. Dubois. Hypersonic approaches to composite airframes. Advanced Materials, 2024, vol. 24, pp. 780-1641.
+[110] T. Avery, O. Lindgren, I. Kaplan, S. Patel. Reusable approaches to swarm coordination. AIAA Journal, 2017, vol. 80, pp. 202-1129.
+[111] T. Avery, D. Murphy, S. Patel, C. Dubois. Fault-tolerant approaches to propulsion combustion. Physical Review B, 2009, vol. 83, pp. 369-1146.
+[112] T. Avery, N. Ahmed, B. Svensson, G. Weber. Autonomous approaches to swarm coordination. Physical Review B, 2010, vol. 102, pp. 288-1093.
+[113] T. Avery, E. Fischer, V. Sorensen, B. Svensson. Reusable approaches to vehicle guidance. Physical Review B, 2012, vol. 90, pp. 892-1180.
+[114] T. Avery, P. O'Brien, R. Nakamura, N. Ahmed. Lightweight approaches to swarm coordination. Nature Communications, 2006, vol. 68, pp. 620-1408.
+[115] T. Avery, M. Alvarez, H. Abara, F. Costa. Fault-tolerant approaches to vehicle guidance. npj Computational Materials, 2018, vol. 59, pp. 484-1462.
+[116] T. Avery, V. Sorensen, J. Kim, S. Patel. Autonomous approaches to swarm coordination. Advanced Materials, 2017, vol. 12, pp. 194-1766.
+[117] T. Avery, V. Sorensen, C. Dubois, N. Ahmed. Autonomous approaches to composite airframes. Acta Materialia, 2011, vol. 113, pp. 806-1194.
+[118] T. Avery, R. Nakamura, G. Weber, D. Murphy. Lightweight approaches to propulsion combustion. Journal of the American Chemical Society, 2023, vol. 82, pp. 336-1760.
+[119] T. Avery, J. Kim, P. O'Brien, H. Abara. Hypersonic approaches to composite airframes. Optica, 2020, vol. 74, pp. 259-1504.
+[120] T. Avery, T. Okonkwo, V. Sorensen, D. Murphy. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2019, vol. 130, pp. 156-1434.
+[121] T. Avery, A. Novak, J. Kim, N. Ahmed. Hypersonic approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2022, vol. 134, pp. 760-1239.
+[122] T. Avery, E. Fischer, O. Lindgren, F. Costa. Autonomous approaches to propulsion combustion. Optica, 2013, vol. 28, pp. 827-1284.
+[123] T. Avery, L. Rossi, J. Kim, B. Svensson. Autonomous approaches to composite airframes. Journal of the American Chemical Society, 2006, vol. 18, pp. 814-1017.
+[124] T. Avery, O. Lindgren, K. Johnson, L. Rossi. Reusable approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2016, vol. 92, pp. 624-1290.
+[125] T. Avery, A. Novak, I. Kaplan, M. Alvarez. Hypersonic approaches to vehicle guidance. Optica, 2009, vol. 110, pp. 519-1114.
+[126] T. Avery, M. Alvarez, F. Costa, V. Sorensen. Hypersonic approaches to composite airframes. Applied Physics Letters, 2010, vol. 66, pp. 11-932.
+[127] T. Avery, B. Svensson, L. Rossi, I. Kaplan. Autonomous approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2018, vol. 92, pp. 656-1559.
+[128] T. Avery, G. Weber, M. Alvarez, F. Costa. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2023, vol. 73, pp. 86-1336.
+[129] T. Avery, P. O'Brien, O. Lindgren, I. Kaplan. Hypersonic approaches to vehicle guidance. ACS Nano, 2015, vol. 12, pp. 2-1596.
+[130] T. Avery, P. O'Brien, C. Dubois, B. Svensson. Reusable approaches to propulsion combustion. Acta Materialia, 2014, vol. 128, pp. 770-1094.
+[131] T. Avery, M. Alvarez, T. Okonkwo, R. Nakamura. Hypersonic approaches to composite airframes. IEEE Transactions on Signal Processing, 2020, vol. 71, pp. 126-1503.
+[132] T. Avery, G. Weber, J. Kim, O. Lindgren. Lightweight approaches to swarm coordination. Nature Communications, 2010, vol. 84, pp. 521-1371.
+[133] T. Avery, B. Svensson, S. Patel, D. Murphy. Reusable approaches to propulsion combustion. Physical Review B, 2018, vol. 112, pp. 481-1203.
+[134] T. Avery, G. Weber, E. Fischer, O. Lindgren. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2014, vol. 106, pp. 384-1793.
+[135] T. Avery, G. Weber, V. Sorensen, R. Nakamura. Autonomous approaches to propulsion combustion. Optica, 2023, vol. 104, pp. 534-1771.
+[136] T. Avery, E. Fischer, B. Svensson, A. Novak. Fault-tolerant approaches to swarm coordination. Journal of the American Chemical Society, 2018, vol. 112, pp. 379-1339.
+[137] T. Avery, H. Abara, G. Weber, V. Sorensen. Reusable approaches to swarm coordination. Physical Review B, 2021, vol. 49, pp. 443-1078.
+[138] T. Avery, E. Fischer, O. Lindgren, F. Costa. Hypersonic approaches to composite airframes. ACS Nano, 2010, vol. 58, pp. 647-1119.
+[139] T. Avery, B. Svensson, A. Novak, I. Kaplan. Autonomous approaches to vehicle guidance. ACS Nano, 2023, vol. 135, pp. 447-1304.
+[140] T. Avery, A. Novak, D. Murphy, H. Abara. Lightweight approaches to propulsion combustion. Proceedings of NeurIPS, 2018, vol. 56, pp. 562-1501.
+[141] T. Avery, B. Svensson, J. Kim, G. Weber. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2005, vol. 138, pp. 550-1675.
+[142] T. Avery, I. Kaplan, H. Abara, F. Costa. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2023, vol. 101, pp. 174-1683.
+[143] T. Avery, C. Dubois, B. Svensson, J. Kim. Hypersonic approaches to vehicle guidance. Acta Materialia, 2018, vol. 58, pp. 398-1324.
+[144] T. Avery, L. Rossi, I. Kaplan, M. Alvarez. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2010, vol. 106, pp. 80-1776.
+[145] T. Avery, S. Patel, V. Sorensen, R. Nakamura. Reusable approaches to vehicle guidance. ACS Nano, 2015, vol. 106, pp. 38-1757.
+[146] T. Avery, A. Novak, E. Fischer, M. Alvarez. Reusable approaches to vehicle guidance. Science Robotics, 2017, vol. 138, pp. 669-1529.
+[147] T. Avery, R. Nakamura, A. Novak, E. Fischer. Autonomous approaches to propulsion combustion. npj Computational Materials, 2016, vol. 88, pp. 218-1465.
+[148] T. Avery, E. Fischer, P. O'Brien, A. Novak. Hypersonic approaches to propulsion combustion. Science Robotics, 2021, vol. 74, pp. 94-1472.
+[149] T. Avery, O. Lindgren, C. Dubois, I. Kaplan. Hypersonic approaches to propulsion combustion. Applied Physics Letters, 2025, vol. 130, pp. 50-1323.
+[150] T. Avery, A. Novak, N. Ahmed, L. Rossi. Lightweight approaches to composite airframes. Applied Physics Letters, 2005, vol. 80, pp. 365-1440.
+[151] T. Avery, L. Rossi, V. Sorensen, H. Abara. Lightweight approaches to composite airframes. Applied Physics Letters, 2020, vol. 97, pp. 457-1589.
+[152] T. Avery, L. Rossi, D. Murphy, N. Ahmed. Autonomous approaches to vehicle guidance. Acta Materialia, 2004, vol. 126, pp. 264-1414.
+[153] T. Avery, R. Nakamura, O. Lindgren, H. Abara. Fault-tolerant approaches to propulsion combustion. Journal of the American Chemical Society, 2008, vol. 17, pp. 604-1168.
+[154] T. Avery, O. Lindgren, R. Nakamura, M. Alvarez. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2005, vol. 33, pp. 509-1113.
+[155] T. Avery, I. Kaplan, O. Lindgren, T. Okonkwo. Hypersonic approaches to composite airframes. ACS Nano, 2025, vol. 16, pp. 586-1177.
+[156] T. Avery, D. Murphy, V. Sorensen, G. Weber. Lightweight approaches to propulsion combustion. Applied Physics Letters, 2007, vol. 95, pp. 480-1734.
+[157] T. Avery, P. O'Brien, F. Costa, V. Sorensen. Hypersonic approaches to propulsion combustion. Optica, 2021, vol. 35, pp. 505-1491.
+[158] T. Avery, T. Okonkwo, K. Johnson, L. Rossi. Lightweight approaches to propulsion combustion. Physical Review B, 2017, vol. 28, pp. 349-1356.
+[159] T. Avery, P. O'Brien, A. Novak, I. Kaplan. Autonomous approaches to composite airframes. Proceedings of NeurIPS, 2017, vol. 100, pp. 203-1552.
+[160] T. Avery, J. Kim, P. O'Brien, N. Ahmed. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2015, vol. 119, pp. 6-929.
+[161] T. Avery, D. Murphy, M. Alvarez, R. Nakamura. Lightweight approaches to composite airframes. Proceedings of NeurIPS, 2006, vol. 83, pp. 675-1187.
+[162] T. Avery, L. Rossi, D. Murphy, T. Okonkwo. Lightweight approaches to vehicle guidance. Advanced Materials, 2020, vol. 28, pp. 379-1641.
+[163] T. Avery, B. Svensson, R. Nakamura, J. Kim. Autonomous approaches to swarm coordination. Optica, 2008, vol. 106, pp. 788-1755.
+[164] T. Avery, P. O'Brien, M. Alvarez, F. Costa. Fault-tolerant approaches to vehicle guidance. Applied Physics Letters, 2010, vol. 10, pp. 180-1223.
+[165] T. Avery, B. Svensson, R. Nakamura, J. Kim. Hypersonic approaches to vehicle guidance. Acta Materialia, 2025, vol. 75, pp. 169-1129.
+[166] T. Avery, P. O'Brien, A. Novak, R. Nakamura. Fault-tolerant approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2023, vol. 114, pp. 807-1125.
+[167] T. Avery, S. Patel, C. Dubois, P. O'Brien. Hypersonic approaches to swarm coordination. Physical Review B, 2023, vol. 33, pp. 538-1670.
+[168] T. Avery, J. Kim, D. Murphy, T. Okonkwo. Fault-tolerant approaches to composite airframes. AIAA Journal, 2014, vol. 20, pp. 833-1202.
+[169] T. Avery, D. Murphy, C. Dubois, E. Fischer. Lightweight approaches to propulsion combustion. Nature Communications, 2009, vol. 77, pp. 6-1604.
+[170] T. Avery, I. Kaplan, T. Okonkwo, D. Murphy. Reusable approaches to swarm coordination. Applied Physics Letters, 2021, vol. 59, pp. 70-1163.
+[171] T. Avery, I. Kaplan, D. Murphy, B. Svensson. Reusable approaches to composite airframes. Advanced Materials, 2013, vol. 93, pp. 821-1351.
+[172] T. Avery, J. Kim, H. Abara, V. Sorensen. Reusable approaches to vehicle guidance. AIAA Journal, 2023, vol. 98, pp. 521-1764.
+[173] T. Avery, G. Weber, C. Dubois, M. Alvarez. Lightweight approaches to vehicle guidance. Nature Communications, 2019, vol. 90, pp. 872-1438.
+[174] T. Avery, A. Novak, S. Patel, L. Rossi. Reusable approaches to vehicle guidance. AIAA Journal, 2009, vol. 116, pp. 573-1113.
+[175] T. Avery, L. Rossi, J. Kim, O. Lindgren. Reusable approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2023, vol. 79, pp. 149-1615.
+[176] T. Avery, P. O'Brien, O. Lindgren, B. Svensson. Autonomous approaches to propulsion combustion. AIAA Journal, 2004, vol. 54, pp. 605-1292.
+[177] T. Avery, V. Sorensen, G. Weber, B. Svensson. Hypersonic approaches to composite airframes. Nature Communications, 2005, vol. 120, pp. 338-1414.
+[178] T. Avery, M. Alvarez, C. Dubois, D. Murphy. Lightweight approaches to propulsion combustion. AIAA Journal, 2007, vol. 17, pp. 479-1029.
+[179] T. Avery, K. Johnson, V. Sorensen, I. Kaplan. Hypersonic approaches to propulsion combustion. Advanced Materials, 2019, vol. 69, pp. 94-1158.
+[180] T. Avery, J. Kim, V. Sorensen, R. Nakamura. Fault-tolerant approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2020, vol. 63, pp. 174-1764.
+[181] T. Avery, N. Ahmed, E. Fischer, I. Kaplan. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2011, vol. 116, pp. 798-969.
+[182] T. Avery, K. Johnson, B. Svensson, F. Costa. Lightweight approaches to vehicle guidance. Optica, 2004, vol. 70, pp. 271-1007.
+[183] T. Avery, N. Ahmed, O. Lindgren, T. Okonkwo. Autonomous approaches to composite airframes. Applied Physics Letters, 2007, vol. 120, pp. 251-1485.
+[184] T. Avery, E. Fischer, O. Lindgren, B. Svensson. Autonomous approaches to vehicle guidance. Physical Review B, 2020, vol. 56, pp. 457-1293.
+[185] T. Avery, S. Patel, H. Abara, M. Alvarez. Lightweight approaches to vehicle guidance. Proceedings of NeurIPS, 2007, vol. 106, pp. 538-935.
+[186] T. Avery, L. Rossi, H. Abara, D. Murphy. Fault-tolerant approaches to propulsion combustion. Science Robotics, 2014, vol. 129, pp. 576-1240.
+[187] T. Avery, T. Okonkwo, S. Patel, C. Dubois. Hypersonic approaches to vehicle guidance. Science Robotics, 2006, vol. 88, pp. 190-1357.
+[188] T. Avery, N. Ahmed, S. Patel, P. O'Brien. Hypersonic approaches to composite airframes. Applied Physics Letters, 2010, vol. 86, pp. 762-1008.
+[189] T. Avery, R. Nakamura, V. Sorensen, A. Novak. Fault-tolerant approaches to propulsion combustion. Proceedings of NeurIPS, 2010, vol. 90, pp. 432-1227.
+[190] T. Avery, C. Dubois, A. Novak, K. Johnson. Hypersonic approaches to propulsion combustion. Optica, 2008, vol. 65, pp. 222-983.
+[191] T. Avery, V. Sorensen, B. Svensson, A. Novak. Lightweight approaches to swarm coordination. Advanced Materials, 2016, vol. 102, pp. 2-1619.
+[192] T. Avery, H. Abara, E. Fischer, K. Johnson. Hypersonic approaches to propulsion combustion. Proceedings of NeurIPS, 2019, vol. 138, pp. 543-1661.
+[193] T. Avery, J. Kim, L. Rossi, B. Svensson. Autonomous approaches to swarm coordination. Optica, 2013, vol. 132, pp. 144-909.
+[194] T. Avery, B. Svensson, O. Lindgren, I. Kaplan. Fault-tolerant approaches to propulsion combustion. Journal of the American Chemical Society, 2020, vol. 113, pp. 443-1614.
+[195] T. Avery, I. Kaplan, N. Ahmed, A. Novak. Fault-tolerant approaches to swarm coordination. Proceedings of NeurIPS, 2018, vol. 18, pp. 554-1532.
+[196] T. Avery, V. Sorensen, I. Kaplan, J. Kim. Fault-tolerant approaches to composite airframes. Physical Review B, 2006, vol. 104, pp. 178-1497.
+[197] T. Avery, S. Patel, O. Lindgren, H. Abara. Fault-tolerant approaches to propulsion combustion. Nature Communications, 2025, vol. 77, pp. 843-1211.
+[198] T. Avery, V. Sorensen, N. Ahmed, T. Okonkwo. Autonomous approaches to swarm coordination. Advanced Materials, 2007, vol. 115, pp. 55-1027.
+[199] T. Avery, A. Novak, V. Sorensen, E. Fischer. Lightweight approaches to propulsion combustion. Journal of the American Chemical Society, 2019, vol. 84, pp. 80-1004.
+[200] T. Avery, N. Ahmed, B. Svensson, O. Lindgren. Autonomous approaches to composite airframes. Proceedings of NeurIPS, 2006, vol. 119, pp. 161-990.
+[201] T. Avery, S. Patel, F. Costa, H. Abara. Reusable approaches to swarm coordination. IEEE Transactions on Signal Processing, 2021, vol. 78, pp. 135-1460.
+[202] T. Avery, L. Rossi, N. Ahmed, S. Patel. Hypersonic approaches to swarm coordination. Physical Review B, 2018, vol. 134, pp. 223-1054.
+[203] T. Avery, B. Svensson, M. Alvarez, A. Novak. Fault-tolerant approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2022, vol. 43, pp. 89-1282.
+[204] T. Avery, I. Kaplan, V. Sorensen, M. Alvarez. Fault-tolerant approaches to composite airframes. Acta Materialia, 2009, vol. 100, pp. 425-1316.
+[205] T. Avery, L. Rossi, K. Johnson, M. Alvarez. Reusable approaches to composite airframes. Physical Review B, 2022, vol. 99, pp. 797-1721.
+[206] T. Avery, I. Kaplan, C. Dubois, H. Abara. Fault-tolerant approaches to swarm coordination. Physical Review B, 2014, vol. 104, pp. 436-1632.
+[207] T. Avery, D. Murphy, K. Johnson, S. Patel. Lightweight approaches to composite airframes. npj Computational Materials, 2021, vol. 50, pp. 425-1601.
+[208] T. Avery, P. O'Brien, T. Okonkwo, L. Rossi. Hypersonic approaches to vehicle guidance. Science Robotics, 2018, vol. 25, pp. 108-1661.
+[209] T. Avery, C. Dubois, M. Alvarez, G. Weber. Autonomous approaches to composite airframes. AIAA Journal, 2023, vol. 108, pp. 3-1426.
+[210] T. Avery, G. Weber, J. Kim, V. Sorensen. Reusable approaches to vehicle guidance. Science Robotics, 2015, vol. 118, pp. 260-1370.
+[211] T. Avery, P. O'Brien, K. Johnson, D. Murphy. Fault-tolerant approaches to propulsion combustion. Journal of the American Chemical Society, 2007, vol. 58, pp. 449-1117.
+[212] T. Avery, V. Sorensen, N. Ahmed, J. Kim. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2010, vol. 114, pp. 284-1184.
+[213] T. Avery, S. Patel, C. Dubois, A. Novak. Reusable approaches to vehicle guidance. npj Computational Materials, 2018, vol. 109, pp. 542-1564.
+[214] T. Avery, V. Sorensen, N. Ahmed, J. Kim. Autonomous approaches to vehicle guidance. Advanced Materials, 2009, vol. 126, pp. 736-1263.
+[215] T. Avery, S. Patel, V. Sorensen, P. O'Brien. Fault-tolerant approaches to propulsion combustion. Proceedings of NeurIPS, 2025, vol. 76, pp. 11-1305.
+[216] T. Avery, D. Murphy, S. Patel, N. Ahmed. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2007, vol. 14, pp. 470-1200.
+[217] T. Avery, L. Rossi, D. Murphy, J. Kim. Fault-tolerant approaches to swarm coordination. Advanced Materials, 2023, vol. 107, pp. 422-1093.
+[218] T. Avery, J. Kim, C. Dubois, O. Lindgren. Autonomous approaches to swarm coordination. ACS Nano, 2021, vol. 103, pp. 242-1063.
+[219] T. Avery, C. Dubois, A. Novak, R. Nakamura. Fault-tolerant approaches to vehicle guidance. Applied Physics Letters, 2019, vol. 64, pp. 195-1308.
+[220] T. Avery, C. Dubois, I. Kaplan, G. Weber. Reusable approaches to propulsion combustion. ACS Nano, 2010, vol. 49, pp. 493-1567.
+[221] T. Avery, D. Murphy, R. Nakamura, N. Ahmed. Lightweight approaches to vehicle guidance. Acta Materialia, 2011, vol. 102, pp. 58-1256.
+[222] T. Avery, N. Ahmed, H. Abara, T. Okonkwo. Reusable approaches to vehicle guidance. Proceedings of NeurIPS, 2008, vol. 81, pp. 99-1795.
+[223] T. Avery, H. Abara, I. Kaplan, M. Alvarez. Lightweight approaches to swarm coordination. AIAA Journal, 2024, vol. 93, pp. 269-967.
+[224] T. Avery, J. Kim, T. Okonkwo, S. Patel. Reusable approaches to composite airframes. ACS Nano, 2014, vol. 43, pp. 71-1237.
+[225] T. Avery, J. Kim, R. Nakamura, O. Lindgren. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2016, vol. 31, pp. 550-1481.
+[226] T. Avery, V. Sorensen, A. Novak, J. Kim. Fault-tolerant approaches to propulsion combustion. Science Robotics, 2025, vol. 127, pp. 616-1542.
+[227] T. Avery, J. Kim, N. Ahmed, P. O'Brien. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2022, vol. 127, pp. 40-1569.
+[228] T. Avery, B. Svensson, I. Kaplan, R. Nakamura. Fault-tolerant approaches to swarm coordination. Acta Materialia, 2022, vol. 110, pp. 791-998.
+[229] T. Avery, I. Kaplan, M. Alvarez, G. Weber. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2008, vol. 140, pp. 108-1098.
+[230] T. Avery, B. Svensson, O. Lindgren, A. Novak. Hypersonic approaches to propulsion combustion. Nature Communications, 2006, vol. 38, pp. 738-1263.
+[231] T. Avery, O. Lindgren, J. Kim, N. Ahmed. Reusable approaches to vehicle guidance. Nature Communications, 2006, vol. 106, pp. 778-949.
+[232] T. Avery, P. O'Brien, K. Johnson, S. Patel. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2005, vol. 69, pp. 316-1555.
+[233] T. Avery, R. Nakamura, L. Rossi, H. Abara. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2025, vol. 79, pp. 796-1163.
+[234] T. Avery, N. Ahmed, S. Patel, A. Novak. Autonomous approaches to propulsion combustion. Applied Physics Letters, 2020, vol. 51, pp. 561-1253.
+[235] T. Avery, O. Lindgren, H. Abara, E. Fischer. Fault-tolerant approaches to vehicle guidance. Optica, 2007, vol. 110, pp. 459-1400.
+[236] T. Avery, N. Ahmed, S. Patel, O. Lindgren. Reusable approaches to vehicle guidance. Science Robotics, 2015, vol. 129, pp. 793-1620.
+[237] T. Avery, L. Rossi, S. Patel, N. Ahmed. Fault-tolerant approaches to composite airframes. AIAA Journal, 2021, vol. 127, pp. 210-1287.
+[238] T. Avery, B. Svensson, S. Patel, K. Johnson. Autonomous approaches to propulsion combustion. AIAA Journal, 2015, vol. 19, pp. 513-1041.
+[239] T. Avery, S. Patel, T. Okonkwo, L. Rossi. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2009, vol. 84, pp. 581-1229.
+[240] T. Avery, D. Murphy, L. Rossi, I. Kaplan. Autonomous approaches to vehicle guidance. Proceedings of NeurIPS, 2014, vol. 33, pp. 165-1172.
+[241] T. Avery, A. Novak, C. Dubois, H. Abara. Autonomous approaches to vehicle guidance. Advanced Materials, 2020, vol. 97, pp. 546-1529.
+[242] T. Avery, B. Svensson, K. Johnson, F. Costa. Hypersonic approaches to swarm coordination. AIAA Journal, 2020, vol. 77, pp. 638-1608.
+[243] T. Avery, P. O'Brien, R. Nakamura, V. Sorensen. Autonomous approaches to propulsion combustion. npj Computational Materials, 2015, vol. 103, pp. 15-1349.
+[244] T. Avery, H. Abara, K. Johnson, S. Patel. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2023, vol. 81, pp. 599-1795.
+[245] T. Avery, E. Fischer, M. Alvarez, D. Murphy. Reusable approaches to composite airframes. Physical Review B, 2010, vol. 32, pp. 287-1281.
+[246] T. Avery, R. Nakamura, P. O'Brien, K. Johnson. Fault-tolerant approaches to swarm coordination. Physical Review B, 2012, vol. 109, pp. 474-1532.
+[247] T. Avery, E. Fischer, C. Dubois, O. Lindgren. Lightweight approaches to composite airframes. npj Computational Materials, 2025, vol. 41, pp. 60-1315.
+[248] T. Avery, G. Weber, I. Kaplan, D. Murphy. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2020, vol. 39, pp. 9-927.
+[249] T. Avery, O. Lindgren, C. Dubois, M. Alvarez. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2017, vol. 97, pp. 567-1220.
+[250] T. Avery, M. Alvarez, V. Sorensen, G. Weber. Autonomous approaches to propulsion combustion. Nature Communications, 2011, vol. 110, pp. 470-1342.
+[251] T. Avery, M. Alvarez, B. Svensson, I. Kaplan. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2016, vol. 100, pp. 554-1335.
+[252] T. Avery, V. Sorensen, D. Murphy, M. Alvarez. Hypersonic approaches to composite airframes. Advanced Materials, 2023, vol. 11, pp. 506-1414.
+[253] T. Avery, T. Okonkwo, L. Rossi, I. Kaplan. Hypersonic approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2006, vol. 91, pp. 111-1099.
+[254] T. Avery, N. Ahmed, M. Alvarez, S. Patel. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2008, vol. 88, pp. 520-1103.
+[255] T. Avery, K. Johnson, I. Kaplan, O. Lindgren. Autonomous approaches to composite airframes. Proceedings of NeurIPS, 2016, vol. 133, pp. 519-1138.
+[256] T. Avery, A. Novak, G. Weber, L. Rossi. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2018, vol. 28, pp. 303-912.
+[257] T. Avery, R. Nakamura, O. Lindgren, J. Kim. Lightweight approaches to composite airframes. Applied Physics Letters, 2006, vol. 33, pp. 403-1037.
+[258] T. Avery, I. Kaplan, V. Sorensen, O. Lindgren. Fault-tolerant approaches to propulsion combustion. Acta Materialia, 2025, vol. 121, pp. 337-986.
+[259] T. Avery, H. Abara, V. Sorensen, R. Nakamura. Reusable approaches to vehicle guidance. AIAA Journal, 2006, vol. 22, pp. 149-1248.
+[260] T. Avery, D. Murphy, A. Novak, K. Johnson. Reusable approaches to propulsion combustion. Physical Review B, 2022, vol. 14, pp. 620-1329.
+[261] T. Avery, T. Okonkwo, M. Alvarez, V. Sorensen. Autonomous approaches to composite airframes. ACS Nano, 2014, vol. 127, pp. 680-1264.
+[262] T. Avery, J. Kim, H. Abara, V. Sorensen. Fault-tolerant approaches to propulsion combustion. npj Computational Materials, 2013, vol. 73, pp. 602-1280.
+[263] T. Avery, H. Abara, C. Dubois, G. Weber. Lightweight approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2019, vol. 95, pp. 123-1622.
+[264] T. Avery, I. Kaplan, G. Weber, M. Alvarez. Hypersonic approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2015, vol. 56, pp. 898-1765.
+[265] T. Avery, A. Novak, T. Okonkwo, C. Dubois. Lightweight approaches to swarm coordination. Applied Physics Letters, 2022, vol. 138, pp. 651-935.
+[266] T. Avery, A. Novak, I. Kaplan, P. O'Brien. Hypersonic approaches to propulsion combustion. Applied Physics Letters, 2006, vol. 61, pp. 137-1605.
+[267] T. Avery, C. Dubois, S. Patel, J. Kim. Autonomous approaches to propulsion combustion. AIAA Journal, 2010, vol. 76, pp. 336-1454.
+[268] T. Avery, L. Rossi, A. Novak, B. Svensson. Lightweight approaches to propulsion combustion. Advanced Materials, 2009, vol. 70, pp. 738-1085.
+[269] T. Avery, M. Alvarez, F. Costa, P. O'Brien. Autonomous approaches to vehicle guidance. Science Robotics, 2008, vol. 113, pp. 63-1504.
+[270] T. Avery, D. Murphy, H. Abara, J. Kim. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2016, vol. 16, pp. 25-1115.
+[271] T. Avery, P. O'Brien, O. Lindgren, N. Ahmed. Lightweight approaches to swarm coordination. IEEE Transactions on Signal Processing, 2011, vol. 77, pp. 627-1308.
+[272] T. Avery, T. Okonkwo, G. Weber, H. Abara. Autonomous approaches to propulsion combustion. ACS Nano, 2014, vol. 60, pp. 453-1608.
+[273] T. Avery, S. Patel, E. Fischer, P. O'Brien. Lightweight approaches to vehicle guidance. Science Robotics, 2006, vol. 26, pp. 205-1079.
+[274] T. Avery, G. Weber, O. Lindgren, R. Nakamura. Fault-tolerant approaches to vehicle guidance. Optica, 2010, vol. 51, pp. 341-1293.
+[275] T. Avery, O. Lindgren, P. O'Brien, J. Kim. Autonomous approaches to propulsion combustion. Advanced Materials, 2024, vol. 67, pp. 71-1700.
+[276] T. Avery, D. Murphy, O. Lindgren, C. Dubois. Hypersonic approaches to swarm coordination. Advanced Materials, 2019, vol. 108, pp. 316-1052.
+[277] T. Avery, V. Sorensen, H. Abara, F. Costa. Hypersonic approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2024, vol. 44, pp. 267-1061.
+[278] T. Avery, J. Kim, L. Rossi, B. Svensson. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2009, vol. 29, pp. 379-1712.
+[279] T. Avery, M. Alvarez, C. Dubois, A. Novak. Reusable approaches to composite airframes. ACS Nano, 2007, vol. 73, pp. 42-1417.
+[280] T. Avery, E. Fischer, T. Okonkwo, C. Dubois. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2008, vol. 129, pp. 326-1535.
+[281] T. Avery, F. Costa, I. Kaplan, K. Johnson. Hypersonic approaches to swarm coordination. AIAA Journal, 2023, vol. 39, pp. 774-1747.
+[282] T. Avery, D. Murphy, N. Ahmed, S. Patel. Hypersonic approaches to composite airframes. Proceedings of NeurIPS, 2009, vol. 41, pp. 526-1701.
+[283] T. Avery, O. Lindgren, F. Costa, G. Weber. Autonomous approaches to vehicle guidance. ACS Nano, 2016, vol. 51, pp. 215-1496.
+[284] T. Avery, V. Sorensen, J. Kim, I. Kaplan. Lightweight approaches to vehicle guidance. Optica, 2015, vol. 26, pp. 336-1273.
+[285] T. Avery, O. Lindgren, C. Dubois, V. Sorensen. Autonomous approaches to swarm coordination. npj Computational Materials, 2011, vol. 120, pp. 290-1467.
+[286] T. Avery, C. Dubois, G. Weber, N. Ahmed. Fault-tolerant approaches to vehicle guidance. Journal of the American Chemical Society, 2024, vol. 114, pp. 106-1185.
+[287] T. Avery, P. O'Brien, G. Weber, E. Fischer. Hypersonic approaches to propulsion combustion. Nature Communications, 2005, vol. 122, pp. 395-967.
+[288] T. Avery, D. Murphy, J. Kim, A. Novak. Fault-tolerant approaches to vehicle guidance. Science Robotics, 2018, vol. 30, pp. 123-1688.
+[289] T. Avery, I. Kaplan, D. Murphy, N. Ahmed. Lightweight approaches to vehicle guidance. Science Robotics, 2017, vol. 12, pp. 470-1690.
+[290] T. Avery, M. Alvarez, N. Ahmed, P. O'Brien. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2017, vol. 17, pp. 639-1329.
+[291] T. Avery, S. Patel, V. Sorensen, R. Nakamura. Hypersonic approaches to swarm coordination. Nature Communications, 2009, vol. 99, pp. 410-1040.
+[292] T. Avery, P. O'Brien, F. Costa, V. Sorensen. Fault-tolerant approaches to vehicle guidance. Advanced Materials, 2023, vol. 109, pp. 850-996.
+[293] T. Avery, M. Alvarez, J. Kim, G. Weber. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2004, vol. 102, pp. 477-926.
+[294] T. Avery, G. Weber, R. Nakamura, N. Ahmed. Hypersonic approaches to vehicle guidance. Physical Review B, 2021, vol. 69, pp. 51-1399.
+[295] T. Avery, B. Svensson, L. Rossi, P. O'Brien. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2014, vol. 57, pp. 650-1665.
+[296] T. Avery, R. Nakamura, P. O'Brien, A. Novak. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2009, vol. 41, pp. 693-1009.
+[297] T. Avery, O. Lindgren, H. Abara, R. Nakamura. Lightweight approaches to swarm coordination. Nature Communications, 2015, vol. 55, pp. 239-1211.
+[298] T. Avery, J. Kim, I. Kaplan, D. Murphy. Autonomous approaches to vehicle guidance. ACS Nano, 2007, vol. 20, pp. 472-941.
+[299] T. Avery, I. Kaplan, T. Okonkwo, A. Novak. Hypersonic approaches to vehicle guidance. Nature Communications, 2008, vol. 106, pp. 232-1750.
+[300] T. Avery, J. Kim, E. Fischer, S. Patel. Fault-tolerant approaches to propulsion combustion. Acta Materialia, 2011, vol. 118, pp. 737-1131.
+[301] T. Avery, L. Rossi, D. Murphy, K. Johnson. Lightweight approaches to propulsion combustion. Optica, 2018, vol. 81, pp. 90-965.
+[302] T. Avery, O. Lindgren, N. Ahmed, K. Johnson. Fault-tolerant approaches to composite airframes. Proceedings of NeurIPS, 2017, vol. 135, pp. 89-1552.
+[303] T. Avery, S. Patel, A. Novak, M. Alvarez. Autonomous approaches to vehicle guidance. Journal of the American Chemical Society, 2020, vol. 100, pp. 671-1041.
+[304] T. Avery, S. Patel, I. Kaplan, N. Ahmed. Autonomous approaches to propulsion combustion. AIAA Journal, 2019, vol. 27, pp. 391-1187.
+[305] T. Avery, A. Novak, R. Nakamura, F. Costa. Autonomous approaches to composite airframes. Journal of the American Chemical Society, 2019, vol. 63, pp. 23-1041.
+[306] T. Avery, A. Novak, R. Nakamura, H. Abara. Reusable approaches to vehicle guidance. Applied Physics Letters, 2019, vol. 124, pp. 364-1182.
+[307] T. Avery, O. Lindgren, R. Nakamura, P. O'Brien. Reusable approaches to propulsion combustion. Acta Materialia, 2012, vol. 132, pp. 262-1187.
+[308] T. Avery, I. Kaplan, H. Abara, C. Dubois. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2007, vol. 32, pp. 439-1536.
+[309] T. Avery, S. Patel, G. Weber, R. Nakamura. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2018, vol. 105, pp. 320-1391.
+[310] T. Avery, E. Fischer, O. Lindgren, S. Patel. Lightweight approaches to swarm coordination. Optica, 2005, vol. 31, pp. 206-1276.
+[311] T. Avery, F. Costa, B. Svensson, J. Kim. Reusable approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2013, vol. 95, pp. 818-1093.
+[312] T. Avery, S. Patel, K. Johnson, N. Ahmed. Lightweight approaches to vehicle guidance. npj Computational Materials, 2009, vol. 103, pp. 549-1258.
+[313] T. Avery, D. Murphy, R. Nakamura, T. Okonkwo. Fault-tolerant approaches to vehicle guidance. Journal of the American Chemical Society, 2010, vol. 21, pp. 894-1185.
+[314] T. Avery, T. Okonkwo, G. Weber, O. Lindgren. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2019, vol. 83, pp. 374-1295.
+[315] T. Avery, J. Kim, L. Rossi, E. Fischer. Autonomous approaches to vehicle guidance. Advanced Materials, 2008, vol. 110, pp. 174-1721.
+[316] T. Avery, N. Ahmed, P. O'Brien, B. Svensson. Fault-tolerant approaches to vehicle guidance. Journal of the American Chemical Society, 2013, vol. 111, pp. 417-1461.
+[317] T. Avery, R. Nakamura, C. Dubois, V. Sorensen. Hypersonic approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2014, vol. 30, pp. 582-1155.
+[318] T. Avery, J. Kim, P. O'Brien, R. Nakamura. Autonomous approaches to composite airframes. Applied Physics Letters, 2021, vol. 101, pp. 337-1295.
+[319] T. Avery, S. Patel, F. Costa, V. Sorensen. Fault-tolerant approaches to swarm coordination. Physical Review B, 2009, vol. 131, pp. 499-924.
+[320] T. Avery, G. Weber, C. Dubois, H. Abara. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2019, vol. 30, pp. 587-1562.
+[321] T. Avery, A. Novak, I. Kaplan, B. Svensson. Fault-tolerant approaches to swarm coordination. Journal of the American Chemical Society, 2020, vol. 59, pp. 442-1440.
+[322] T. Avery, P. O'Brien, E. Fischer, G. Weber. Reusable approaches to composite airframes. IEEE Transactions on Signal Processing, 2019, vol. 51, pp. 139-1168.
+[323] T. Avery, C. Dubois, T. Okonkwo, H. Abara. Reusable approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2024, vol. 38, pp. 430-1637.
+[324] T. Avery, D. Murphy, S. Patel, V. Sorensen. Hypersonic approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2024, vol. 116, pp. 202-1718.
+[325] T. Avery, B. Svensson, I. Kaplan, J. Kim. Reusable approaches to propulsion combustion. Acta Materialia, 2007, vol. 93, pp. 644-1635.
+[326] T. Avery, F. Costa, N. Ahmed, J. Kim. Autonomous approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2011, vol. 126, pp. 235-1325.
+[327] T. Avery, V. Sorensen, T. Okonkwo, O. Lindgren. Hypersonic approaches to propulsion combustion. Proceedings of NeurIPS, 2010, vol. 49, pp. 208-960.
+[328] T. Avery, S. Patel, G. Weber, N. Ahmed. Fault-tolerant approaches to propulsion combustion. Acta Materialia, 2015, vol. 76, pp. 756-1195.
+[329] T. Avery, B. Svensson, L. Rossi, F. Costa. Reusable approaches to swarm coordination. Journal of the American Chemical Society, 2010, vol. 43, pp. 531-904.
+[330] T. Avery, O. Lindgren, R. Nakamura, F. Costa. Autonomous approaches to propulsion combustion. Applied Physics Letters, 2014, vol. 55, pp. 673-1318.
+[331] T. Avery, K. Johnson, M. Alvarez, J. Kim. Reusable approaches to vehicle guidance. Journal of the American Chemical Society, 2008, vol. 93, pp. 349-1368.
+[332] T. Avery, J. Kim, B. Svensson, M. Alvarez. Lightweight approaches to composite airframes. Advanced Materials, 2008, vol. 110, pp. 248-1673.
+[333] T. Avery, B. Svensson, T. Okonkwo, V. Sorensen. Reusable approaches to vehicle guidance. Nature Communications, 2020, vol. 12, pp. 672-1372.
+[334] T. Avery, L. Rossi, O. Lindgren, E. Fischer. Reusable approaches to composite airframes. Advanced Materials, 2016, vol. 31, pp. 25-1457.
+[335] T. Avery, D. Murphy, N. Ahmed, E. Fischer. Hypersonic approaches to swarm coordination. AIAA Journal, 2014, vol. 107, pp. 651-1125.
+[336] T. Avery, L. Rossi, O. Lindgren, C. Dubois. Autonomous approaches to propulsion combustion. Advanced Materials, 2018, vol. 59, pp. 143-1526.
+[337] T. Avery, P. O'Brien, V. Sorensen, M. Alvarez. Hypersonic approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2015, vol. 90, pp. 803-1523.
+[338] T. Avery, A. Novak, B. Svensson, D. Murphy. Reusable approaches to composite airframes. AIAA Journal, 2007, vol. 89, pp. 367-1132.
+[339] T. Avery, V. Sorensen, T. Okonkwo, E. Fischer. Reusable approaches to swarm coordination. Optica, 2023, vol. 35, pp. 547-1309.
+[340] T. Avery, T. Okonkwo, B. Svensson, M. Alvarez. Hypersonic approaches to swarm coordination. Journal of the American Chemical Society, 2012, vol. 114, pp. 372-1356.
+[341] T. Avery, F. Costa, N. Ahmed, S. Patel. Autonomous approaches to composite airframes. Optica, 2013, vol. 67, pp. 235-1368.
+[342] T. Avery, P. O'Brien, A. Novak, R. Nakamura. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2008, vol. 136, pp. 165-1718.
+[343] T. Avery, G. Weber, K. Johnson, P. O'Brien. Reusable approaches to composite airframes. IEEE Transactions on Signal Processing, 2013, vol. 110, pp. 631-1771.
+[344] T. Avery, G. Weber, K. Johnson, P. O'Brien. Reusable approaches to swarm coordination. Advanced Materials, 2006, vol. 16, pp. 89-1152.
+[345] T. Avery, V. Sorensen, T. Okonkwo, G. Weber. Autonomous approaches to propulsion combustion. ACS Nano, 2011, vol. 46, pp. 850-1489.
+[346] T. Avery, V. Sorensen, S. Patel, K. Johnson. Reusable approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2009, vol. 119, pp. 71-1496.
+[347] T. Avery, D. Murphy, N. Ahmed, O. Lindgren. Lightweight approaches to swarm coordination. Optica, 2022, vol. 67, pp. 418-1522.
+[348] T. Avery, L. Rossi, P. O'Brien, H. Abara. Reusable approaches to propulsion combustion. ACS Nano, 2023, vol. 12, pp. 51-1780.
+[349] T. Avery, H. Abara, E. Fischer, R. Nakamura. Fault-tolerant approaches to composite airframes. Acta Materialia, 2015, vol. 138, pp. 485-1554.
+[350] T. Avery, I. Kaplan, H. Abara, J. Kim. Hypersonic approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2004, vol. 10, pp. 68-935.
+[351] T. Avery, T. Okonkwo, B. Svensson, O. Lindgren. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2021, vol. 28, pp. 891-1215.
+[352] T. Avery, T. Okonkwo, S. Patel, K. Johnson. Autonomous approaches to composite airframes. IEEE Transactions on Signal Processing, 2012, vol. 140, pp. 358-1574.
+[353] T. Avery, O. Lindgren, N. Ahmed, V. Sorensen. Lightweight approaches to vehicle guidance. Optica, 2011, vol. 39, pp. 278-1004.
+[354] T. Avery, R. Nakamura, C. Dubois, O. Lindgren. Hypersonic approaches to propulsion combustion. ACS Nano, 2022, vol. 95, pp. 734-1172.
+[355] T. Avery, I. Kaplan, J. Kim, O. Lindgren. Autonomous approaches to vehicle guidance. Optica, 2016, vol. 111, pp. 407-1591.
+[356] T. Avery, V. Sorensen, D. Murphy, T. Okonkwo. Autonomous approaches to propulsion combustion. ACS Nano, 2007, vol. 53, pp. 230-1384.
+[357] T. Avery, A. Novak, C. Dubois, J. Kim. Lightweight approaches to vehicle guidance. ACS Nano, 2009, vol. 91, pp. 287-940.
+[358] T. Avery, A. Novak, D. Murphy, J. Kim. Reusable approaches to composite airframes. Proceedings of NeurIPS, 2020, vol. 39, pp. 460-1450.
+[359] T. Avery, J. Kim, L. Rossi, O. Lindgren. Hypersonic approaches to composite airframes. Advanced Materials, 2025, vol. 87, pp. 181-1278.
+[360] T. Avery, N. Ahmed, G. Weber, A. Novak. Lightweight approaches to propulsion combustion. npj Computational Materials, 2018, vol. 59, pp. 95-1535.
+[361] T. Avery, F. Costa, V. Sorensen, D. Murphy. Autonomous approaches to swarm coordination. Optica, 2005, vol. 22, pp. 183-1150.
+[362] T. Avery, T. Okonkwo, H. Abara, V. Sorensen. Fault-tolerant approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2012, vol. 35, pp. 467-1373.
+[363] T. Avery, F. Costa, I. Kaplan, N. Ahmed. Reusable approaches to vehicle guidance. Nature Communications, 2012, vol. 29, pp. 663-963.
+[364] T. Avery, R. Nakamura, K. Johnson, V. Sorensen. Autonomous approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2013, vol. 68, pp. 804-1542.
+[365] T. Avery, E. Fischer, O. Lindgren, F. Costa. Hypersonic approaches to vehicle guidance. Advanced Materials, 2008, vol. 16, pp. 37-1219.
+[366] T. Avery, I. Kaplan, T. Okonkwo, E. Fischer. Lightweight approaches to swarm coordination. IEEE Transactions on Signal Processing, 2005, vol. 131, pp. 633-1260.
+[367] T. Avery, A. Novak, I. Kaplan, S. Patel. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2014, vol. 12, pp. 92-1755.
+[368] T. Avery, C. Dubois, G. Weber, H. Abara. Hypersonic approaches to swarm coordination. Proceedings of NeurIPS, 2015, vol. 41, pp. 419-1313.
+[369] T. Avery, S. Patel, K. Johnson, V. Sorensen. Fault-tolerant approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2015, vol. 102, pp. 894-1371.
+[370] T. Avery, H. Abara, N. Ahmed, A. Novak. Reusable approaches to swarm coordination. Proceedings of NeurIPS, 2010, vol. 115, pp. 447-1424.
+[371] T. Avery, N. Ahmed, I. Kaplan, K. Johnson. Autonomous approaches to vehicle guidance. Physical Review B, 2019, vol. 68, pp. 622-1387.
+[372] T. Avery, B. Svensson, F. Costa, D. Murphy. Fault-tolerant approaches to swarm coordination. Journal of the American Chemical Society, 2011, vol. 48, pp. 720-943.
+[373] T. Avery, O. Lindgren, C. Dubois, T. Okonkwo. Reusable approaches to propulsion combustion. Nature Communications, 2025, vol. 72, pp. 665-1480.
+[374] T. Avery, B. Svensson, J. Kim, H. Abara. Fault-tolerant approaches to vehicle guidance. npj Computational Materials, 2011, vol. 122, pp. 38-1309.
+[375] T. Avery, G. Weber, L. Rossi, V. Sorensen. Lightweight approaches to swarm coordination. Science Robotics, 2021, vol. 127, pp. 574-1330.
+[376] T. Avery, B. Svensson, I. Kaplan, K. Johnson. Hypersonic approaches to vehicle guidance. Proceedings of NeurIPS, 2019, vol. 134, pp. 383-1211.
+[377] T. Avery, A. Novak, K. Johnson, N. Ahmed. Hypersonic approaches to swarm coordination. npj Computational Materials, 2011, vol. 104, pp. 324-1420.
+[378] T. Avery, G. Weber, T. Okonkwo, V. Sorensen. Lightweight approaches to propulsion combustion. Advanced Materials, 2022, vol. 102, pp. 228-1519.
+[379] T. Avery, O. Lindgren, F. Costa, B. Svensson. Reusable approaches to swarm coordination. Acta Materialia, 2017, vol. 107, pp. 651-1224.
+[380] T. Avery, D. Murphy, T. Okonkwo, P. O'Brien. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2015, vol. 53, pp. 379-1105.
+[381] T. Avery, R. Nakamura, C. Dubois, L. Rossi. Reusable approaches to propulsion combustion. Optica, 2025, vol. 39, pp. 398-1171.
+[382] T. Avery, P. O'Brien, K. Johnson, J. Kim. Hypersonic approaches to composite airframes. ACS Nano, 2015, vol. 45, pp. 758-1148.
+[383] T. Avery, I. Kaplan, M. Alvarez, H. Abara. Fault-tolerant approaches to composite airframes. IEEE Transactions on Signal Processing, 2008, vol. 59, pp. 872-1552.
+[384] T. Avery, S. Patel, L. Rossi, N. Ahmed. Autonomous approaches to composite airframes. Proceedings of NeurIPS, 2008, vol. 47, pp. 839-1607.
+[385] T. Avery, A. Novak, V. Sorensen, H. Abara. Autonomous approaches to composite airframes. AIAA Journal, 2014, vol. 104, pp. 545-1572.
+[386] T. Avery, R. Nakamura, J. Kim, S. Patel. Lightweight approaches to composite airframes. ACS Nano, 2004, vol. 113, pp. 597-1377.
+[387] T. Avery, G. Weber, J. Kim, A. Novak. Hypersonic approaches to swarm coordination. npj Computational Materials, 2010, vol. 58, pp. 448-1134.
+[388] T. Avery, P. O'Brien, E. Fischer, R. Nakamura. Reusable approaches to vehicle guidance. Acta Materialia, 2021, vol. 138, pp. 67-904.
+[389] T. Avery, G. Weber, T. Okonkwo, F. Costa. Lightweight approaches to swarm coordination. Nature Communications, 2017, vol. 115, pp. 594-1505.
+[390] T. Avery, E. Fischer, K. Johnson, P. O'Brien. Autonomous approaches to propulsion combustion. Acta Materialia, 2006, vol. 105, pp. 779-1408.
+[391] T. Avery, I. Kaplan, A. Novak, B. Svensson. Reusable approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2009, vol. 124, pp. 885-1688.
+[392] T. Avery, L. Rossi, N. Ahmed, K. Johnson. Lightweight approaches to propulsion combustion. Optica, 2014, vol. 78, pp. 586-1792.
+[393] T. Avery, S. Patel, H. Abara, B. Svensson. Autonomous approaches to vehicle guidance. Proceedings of NeurIPS, 2007, vol. 16, pp. 230-1108.
+[394] T. Avery, N. Ahmed, V. Sorensen, L. Rossi. Hypersonic approaches to vehicle guidance. ACS Nano, 2004, vol. 32, pp. 515-1104.
+[395] T. Avery, M. Alvarez, D. Murphy, K. Johnson. Lightweight approaches to vehicle guidance. Optica, 2019, vol. 37, pp. 516-1729.
+[396] T. Avery, T. Okonkwo, C. Dubois, L. Rossi. Reusable approaches to composite airframes. Physical Review B, 2007, vol. 69, pp. 716-1483.
+[397] T. Avery, J. Kim, K. Johnson, E. Fischer. Fault-tolerant approaches to swarm coordination. Science Robotics, 2018, vol. 46, pp. 581-1291.
+[398] T. Avery, A. Novak, D. Murphy, G. Weber. Hypersonic approaches to propulsion combustion. ACS Nano, 2021, vol. 72, pp. 800-1767.
+[399] T. Avery, F. Costa, V. Sorensen, L. Rossi. Fault-tolerant approaches to vehicle guidance. Science Robotics, 2018, vol. 28, pp. 441-1254.
+[400] T. Avery, B. Svensson, T. Okonkwo, S. Patel. Lightweight approaches to vehicle guidance. Proceedings of NeurIPS, 2009, vol. 106, pp. 603-1158.
+[401] T. Avery, K. Johnson, D. Murphy, S. Patel. Lightweight approaches to swarm coordination. npj Computational Materials, 2017, vol. 44, pp. 343-1336.
+[402] T. Avery, F. Costa, R. Nakamura, O. Lindgren. Hypersonic approaches to composite airframes. Applied Physics Letters, 2014, vol. 102, pp. 213-1232.
+[403] T. Avery, N. Ahmed, I. Kaplan, D. Murphy. Reusable approaches to swarm coordination. Proceedings of NeurIPS, 2015, vol. 39, pp. 605-1199.
+[404] T. Avery, P. O'Brien, L. Rossi, V. Sorensen. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2021, vol. 38, pp. 97-1798.
+[405] T. Avery, M. Alvarez, E. Fischer, K. Johnson. Fault-tolerant approaches to composite airframes. AIAA Journal, 2018, vol. 39, pp. 647-1632.
+[406] T. Avery, S. Patel, I. Kaplan, B. Svensson. Autonomous approaches to composite airframes. AIAA Journal, 2008, vol. 116, pp. 573-1020.
+[407] T. Avery, A. Novak, O. Lindgren, T. Okonkwo. Fault-tolerant approaches to swarm coordination. ACS Nano, 2020, vol. 89, pp. 846-1789.
+[408] T. Avery, G. Weber, O. Lindgren, R. Nakamura. Reusable approaches to propulsion combustion. ACS Nano, 2005, vol. 63, pp. 641-1726.
+[409] T. Avery, C. Dubois, O. Lindgren, H. Abara. Fault-tolerant approaches to composite airframes. Journal of the American Chemical Society, 2004, vol. 49, pp. 640-1204.
+[410] T. Avery, N. Ahmed, D. Murphy, C. Dubois. Fault-tolerant approaches to propulsion combustion. AIAA Journal, 2018, vol. 61, pp. 718-977.
+[411] T. Avery, L. Rossi, J. Kim, B. Svensson. Fault-tolerant approaches to vehicle guidance. Acta Materialia, 2020, vol. 17, pp. 402-1378.
+[412] T. Avery, O. Lindgren, K. Johnson, B. Svensson. Reusable approaches to composite airframes. Science Robotics, 2021, vol. 102, pp. 292-1789.
+[413] T. Avery, V. Sorensen, N. Ahmed, S. Patel. Lightweight approaches to composite airframes. Science Robotics, 2010, vol. 115, pp. 39-1490.
+[414] T. Avery, V. Sorensen, L. Rossi, O. Lindgren. Fault-tolerant approaches to composite airframes. Nature Communications, 2007, vol. 13, pp. 622-1590.
+[415] T. Avery, K. Johnson, V. Sorensen, P. O'Brien. Autonomous approaches to swarm coordination. Optica, 2016, vol. 81, pp. 350-1353.
+[416] T. Avery, D. Murphy, B. Svensson, K. Johnson. Autonomous approaches to composite airframes. Advanced Materials, 2015, vol. 48, pp. 384-1006.
+[417] T. Avery, J. Kim, V. Sorensen, D. Murphy. Hypersonic approaches to propulsion combustion. Science Robotics, 2009, vol. 128, pp. 167-1181.
+[418] T. Avery, K. Johnson, P. O'Brien, R. Nakamura. Autonomous approaches to propulsion combustion. npj Computational Materials, 2025, vol. 73, pp. 824-1748.
+[419] T. Avery, M. Alvarez, L. Rossi, K. Johnson. Lightweight approaches to composite airframes. Applied Physics Letters, 2013, vol. 36, pp. 54-1307.
+[420] T. Avery, E. Fischer, P. O'Brien, A. Novak. Fault-tolerant approaches to propulsion combustion. Nature Communications, 2007, vol. 89, pp. 459-1146.
+[421] T. Avery, F. Costa, P. O'Brien, A. Novak. Reusable approaches to propulsion combustion. Optica, 2018, vol. 73, pp. 291-1413.
+[422] T. Avery, G. Weber, I. Kaplan, P. O'Brien. Hypersonic approaches to swarm coordination. npj Computational Materials, 2022, vol. 76, pp. 688-1089.
+[423] T. Avery, J. Kim, O. Lindgren, B. Svensson. Autonomous approaches to vehicle guidance. Optica, 2013, vol. 14, pp. 655-1707.
+[424] T. Avery, M. Alvarez, O. Lindgren, K. Johnson. Fault-tolerant approaches to swarm coordination. Optica, 2017, vol. 48, pp. 157-1256.
+[425] T. Avery, H. Abara, S. Patel, E. Fischer. Hypersonic approaches to propulsion combustion. Proceedings of NeurIPS, 2022, vol. 19, pp. 280-1372.
+[426] T. Avery, S. Patel, P. O'Brien, V. Sorensen. Hypersonic approaches to composite airframes. Physical Review B, 2008, vol. 46, pp. 541-1403.
+[427] T. Avery, B. Svensson, H. Abara, D. Murphy. Reusable approaches to composite airframes. Acta Materialia, 2015, vol. 60, pp. 113-907.
+[428] T. Avery, I. Kaplan, H. Abara, O. Lindgren. Fault-tolerant approaches to composite airframes. Physical Review B, 2017, vol. 21, pp. 751-1348.
+[429] T. Avery, R. Nakamura, O. Lindgren, K. Johnson. Reusable approaches to propulsion combustion. Acta Materialia, 2008, vol. 123, pp. 535-1118.
+[430] T. Avery, I. Kaplan, L. Rossi, O. Lindgren. Reusable approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2007, vol. 90, pp. 435-1593.
+[431] T. Avery, H. Abara, J. Kim, S. Patel. Hypersonic approaches to vehicle guidance. ACS Nano, 2022, vol. 132, pp. 354-1136.
+[432] T. Avery, D. Murphy, M. Alvarez, H. Abara. Autonomous approaches to vehicle guidance. Acta Materialia, 2005, vol. 85, pp. 711-1518.
+[433] T. Avery, J. Kim, G. Weber, I. Kaplan. Lightweight approaches to composite airframes. Optica, 2025, vol. 71, pp. 751-1366.
+[434] T. Avery, J. Kim, V. Sorensen, G. Weber. Lightweight approaches to composite airframes. Advanced Materials, 2010, vol. 66, pp. 690-1419.
+[435] T. Avery, J. Kim, F. Costa, R. Nakamura. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2004, vol. 48, pp. 657-1680.
+[436] T. Avery, P. O'Brien, F. Costa, O. Lindgren. Hypersonic approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2012, vol. 114, pp. 20-1642.
+[437] T. Avery, V. Sorensen, A. Novak, T. Okonkwo. Hypersonic approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2009, vol. 51, pp. 41-928.
+[438] T. Avery, O. Lindgren, I. Kaplan, E. Fischer. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2020, vol. 96, pp. 632-1712.
+[439] T. Avery, T. Okonkwo, L. Rossi, M. Alvarez. Autonomous approaches to composite airframes. Nature Communications, 2020, vol. 83, pp. 843-1520.
+[440] T. Avery, P. O'Brien, N. Ahmed, O. Lindgren. Autonomous approaches to vehicle guidance. Physical Review B, 2021, vol. 29, pp. 888-1610.
+[441] T. Avery, V. Sorensen, C. Dubois, J. Kim. Fault-tolerant approaches to propulsion combustion. AIAA Journal, 2012, vol. 44, pp. 822-1572.
+[442] T. Avery, O. Lindgren, J. Kim, C. Dubois. Hypersonic approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2010, vol. 140, pp. 351-1027.
+[443] T. Avery, F. Costa, K. Johnson, S. Patel. Reusable approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2005, vol. 12, pp. 30-1404.
+[444] T. Avery, E. Fischer, G. Weber, D. Murphy. Reusable approaches to composite airframes. Physical Review B, 2009, vol. 103, pp. 541-1377.
+[445] T. Avery, D. Murphy, T. Okonkwo, F. Costa. Autonomous approaches to vehicle guidance. ACS Nano, 2023, vol. 63, pp. 900-951.
+[446] T. Avery, D. Murphy, G. Weber, P. O'Brien. Autonomous approaches to propulsion combustion. Nature Communications, 2015, vol. 133, pp. 237-1527.
+[447] T. Avery, H. Abara, P. O'Brien, S. Patel. Reusable approaches to composite airframes. Science Robotics, 2005, vol. 24, pp. 583-1027.
+[448] T. Avery, F. Costa, T. Okonkwo, D. Murphy. Fault-tolerant approaches to swarm coordination. Proceedings of NeurIPS, 2011, vol. 37, pp. 213-1023.
+[449] T. Avery, T. Okonkwo, S. Patel, J. Kim. Fault-tolerant approaches to vehicle guidance. Proceedings of NeurIPS, 2009, vol. 17, pp. 613-1155.
+[450] T. Avery, H. Abara, F. Costa, L. Rossi. Fault-tolerant approaches to composite airframes. Proceedings of NeurIPS, 2012, vol. 95, pp. 874-1530.
+[451] T. Avery, R. Nakamura, L. Rossi, K. Johnson. Fault-tolerant approaches to vehicle guidance. npj Computational Materials, 2025, vol. 67, pp. 419-1261.
+[452] T. Avery, O. Lindgren, G. Weber, L. Rossi. Fault-tolerant approaches to propulsion combustion. ACS Nano, 2014, vol. 48, pp. 348-1693.
+[453] T. Avery, B. Svensson, L. Rossi, V. Sorensen. Hypersonic approaches to composite airframes. Acta Materialia, 2012, vol. 100, pp. 304-972.
+[454] T. Avery, E. Fischer, S. Patel, J. Kim. Lightweight approaches to composite airframes. IEEE Transactions on Signal Processing, 2024, vol. 14, pp. 431-1317.
+[455] T. Avery, M. Alvarez, S. Patel, K. Johnson. Fault-tolerant approaches to swarm coordination. ACS Nano, 2008, vol. 103, pp. 137-1636.
+[456] T. Avery, A. Novak, R. Nakamura, M. Alvarez. Autonomous approaches to swarm coordination. Advanced Materials, 2014, vol. 47, pp. 722-1537.
+[457] T. Avery, M. Alvarez, C. Dubois, B. Svensson. Lightweight approaches to swarm coordination. Applied Physics Letters, 2019, vol. 40, pp. 774-1134.
+[458] T. Avery, R. Nakamura, M. Alvarez, C. Dubois. Reusable approaches to swarm coordination. IEEE Transactions on Signal Processing, 2025, vol. 91, pp. 632-1694.
+[459] T. Avery, O. Lindgren, J. Kim, K. Johnson. Fault-tolerant approaches to composite airframes. ACS Nano, 2019, vol. 99, pp. 429-1290.
+[460] T. Avery, J. Kim, O. Lindgren, V. Sorensen. Fault-tolerant approaches to swarm coordination. Journal of the American Chemical Society, 2011, vol. 70, pp. 405-1559.
+[461] T. Avery, E. Fischer, O. Lindgren, G. Weber. Reusable approaches to vehicle guidance. npj Computational Materials, 2014, vol. 131, pp. 346-1676.
+[462] T. Avery, B. Svensson, R. Nakamura, C. Dubois. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2017, vol. 96, pp. 41-1727.
+[463] T. Avery, A. Novak, B. Svensson, K. Johnson. Fault-tolerant approaches to propulsion combustion. Nature Communications, 2014, vol. 115, pp. 337-1252.
+[464] T. Avery, I. Kaplan, L. Rossi, E. Fischer. Hypersonic approaches to composite airframes. Physical Review B, 2017, vol. 63, pp. 19-943.
+[465] T. Avery, S. Patel, B. Svensson, M. Alvarez. Autonomous approaches to composite airframes. Science Robotics, 2021, vol. 92, pp. 228-1277.
+[466] T. Avery, G. Weber, D. Murphy, E. Fischer. Fault-tolerant approaches to composite airframes. Acta Materialia, 2007, vol. 102, pp. 528-1664.
+[467] T. Avery, J. Kim, C. Dubois, E. Fischer. Reusable approaches to composite airframes. Proceedings of NeurIPS, 2018, vol. 31, pp. 9-1406.
+[468] T. Avery, T. Okonkwo, V. Sorensen, D. Murphy. Reusable approaches to swarm coordination. Journal of the American Chemical Society, 2011, vol. 127, pp. 815-1745.
+[469] T. Avery, P. O'Brien, V. Sorensen, R. Nakamura. Autonomous approaches to propulsion combustion. Science Robotics, 2005, vol. 134, pp. 797-1614.
+[470] T. Avery, D. Murphy, T. Okonkwo, B. Svensson. Lightweight approaches to swarm coordination. Proceedings of NeurIPS, 2024, vol. 42, pp. 89-910.
+[471] T. Avery, O. Lindgren, R. Nakamura, H. Abara. Hypersonic approaches to composite airframes. Physical Review B, 2004, vol. 54, pp. 779-1422.
+[472] T. Avery, A. Novak, O. Lindgren, K. Johnson. Hypersonic approaches to vehicle guidance. Science Robotics, 2014, vol. 52, pp. 257-1283.
+[473] T. Avery, K. Johnson, H. Abara, F. Costa. Autonomous approaches to swarm coordination. ACS Nano, 2012, vol. 27, pp. 2-1578.
+[474] T. Avery, C. Dubois, D. Murphy, E. Fischer. Lightweight approaches to composite airframes. Advanced Materials, 2006, vol. 118, pp. 688-1115.
+[475] T. Avery, E. Fischer, F. Costa, O. Lindgren. Reusable approaches to vehicle guidance. Proceedings of NeurIPS, 2007, vol. 64, pp. 86-1737.
+[476] T. Avery, K. Johnson, M. Alvarez, L. Rossi. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2013, vol. 69, pp. 438-1279.
+[477] T. Avery, H. Abara, O. Lindgren, J. Kim. Hypersonic approaches to propulsion combustion. Acta Materialia, 2018, vol. 108, pp. 362-1307.
+[478] T. Avery, C. Dubois, J. Kim, R. Nakamura. Lightweight approaches to swarm coordination. Optica, 2009, vol. 100, pp. 779-1033.
+[479] T. Avery, G. Weber, E. Fischer, I. Kaplan. Autonomous approaches to swarm coordination. Physical Review B, 2012, vol. 121, pp. 677-916.
+[480] T. Avery, T. Okonkwo, P. O'Brien, M. Alvarez. Lightweight approaches to composite airframes. Physical Review B, 2018, vol. 13, pp. 834-1657.
+[481] T. Avery, I. Kaplan, F. Costa, H. Abara. Hypersonic approaches to propulsion combustion. Journal of the American Chemical Society, 2023, vol. 82, pp. 334-1363.
+[482] T. Avery, B. Svensson, H. Abara, D. Murphy. Autonomous approaches to propulsion combustion. Science Robotics, 2004, vol. 42, pp. 467-1629.
+[483] T. Avery, G. Weber, V. Sorensen, K. Johnson. Reusable approaches to vehicle guidance. Nature Communications, 2023, vol. 131, pp. 811-1523.
+[484] T. Avery, O. Lindgren, G. Weber, F. Costa. Autonomous approaches to vehicle guidance. ACS Nano, 2006, vol. 42, pp. 231-1632.
+[485] T. Avery, H. Abara, L. Rossi, M. Alvarez. Hypersonic approaches to swarm coordination. Acta Materialia, 2013, vol. 62, pp. 109-1418.
+[486] T. Avery, H. Abara, V. Sorensen, K. Johnson. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2025, vol. 26, pp. 320-1066.
+[487] T. Avery, O. Lindgren, A. Novak, E. Fischer. Autonomous approaches to composite airframes. Science Robotics, 2004, vol. 53, pp. 701-1766.
+[488] T. Avery, I. Kaplan, G. Weber, B. Svensson. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2009, vol. 37, pp. 742-961.
+[489] T. Avery, I. Kaplan, A. Novak, C. Dubois. Autonomous approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2021, vol. 72, pp. 562-1735.
+[490] T. Avery, K. Johnson, N. Ahmed, B. Svensson. Lightweight approaches to composite airframes. Nature Communications, 2022, vol. 51, pp. 298-1234.
+[491] T. Avery, F. Costa, T. Okonkwo, E. Fischer. Fault-tolerant approaches to swarm coordination. Proceedings of NeurIPS, 2012, vol. 115, pp. 785-1554.
+[492] T. Avery, N. Ahmed, G. Weber, H. Abara. Lightweight approaches to swarm coordination. Applied Physics Letters, 2025, vol. 77, pp. 813-1735.
+[493] T. Avery, I. Kaplan, F. Costa, H. Abara. Reusable approaches to propulsion combustion. Applied Physics Letters, 2014, vol. 103, pp. 325-1454.
+[494] T. Avery, I. Kaplan, E. Fischer, A. Novak. Hypersonic approaches to swarm coordination. Nature Communications, 2023, vol. 52, pp. 836-1322.
+[495] T. Avery, S. Patel, A. Novak, C. Dubois. Reusable approaches to swarm coordination. Nature Communications, 2017, vol. 90, pp. 106-1186.
+[496] T. Avery, E. Fischer, H. Abara, M. Alvarez. Autonomous approaches to swarm coordination. IEEE Transactions on Signal Processing, 2021, vol. 57, pp. 300-1212.
+[497] T. Avery, F. Costa, I. Kaplan, T. Okonkwo. Reusable approaches to composite airframes. Nature Communications, 2014, vol. 26, pp. 481-968.
+[498] T. Avery, O. Lindgren, C. Dubois, N. Ahmed. Reusable approaches to vehicle guidance. ACS Nano, 2015, vol. 76, pp. 801-991.
+[499] T. Avery, O. Lindgren, R. Nakamura, A. Novak. Hypersonic approaches to swarm coordination. Journal of the American Chemical Society, 2006, vol. 50, pp. 742-1425.
+[500] T. Avery, O. Lindgren, P. O'Brien, K. Johnson. Fault-tolerant approaches to composite airframes. npj Computational Materials, 2025, vol. 126, pp. 229-905.
+[501] T. Avery, I. Kaplan, F. Costa, B. Svensson. Autonomous approaches to propulsion combustion. Optica, 2007, vol. 124, pp. 436-1182.
+[502] T. Avery, D. Murphy, T. Okonkwo, K. Johnson. Lightweight approaches to vehicle guidance. Physical Review B, 2025, vol. 124, pp. 7-1247.
+[503] T. Avery, D. Murphy, G. Weber, A. Novak. Fault-tolerant approaches to propulsion combustion. Proceedings of NeurIPS, 2006, vol. 51, pp. 719-919.
+[504] T. Avery, L. Rossi, R. Nakamura, C. Dubois. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2008, vol. 137, pp. 352-1020.
+[505] T. Avery, B. Svensson, S. Patel, M. Alvarez. Hypersonic approaches to composite airframes. Applied Physics Letters, 2008, vol. 137, pp. 842-1190.
+[506] T. Avery, J. Kim, V. Sorensen, C. Dubois. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2020, vol. 94, pp. 835-1343.
+[507] T. Avery, N. Ahmed, G. Weber, L. Rossi. Fault-tolerant approaches to swarm coordination. Proceedings of NeurIPS, 2025, vol. 68, pp. 247-1199.
+[508] T. Avery, M. Alvarez, I. Kaplan, S. Patel. Lightweight approaches to vehicle guidance. Journal of the American Chemical Society, 2010, vol. 111, pp. 587-964.
+[509] T. Avery, R. Nakamura, D. Murphy, J. Kim. Autonomous approaches to swarm coordination. Nature Communications, 2017, vol. 138, pp. 516-1161.
+[510] T. Avery, K. Johnson, L. Rossi, I. Kaplan. Fault-tolerant approaches to composite airframes. IEEE Transactions on Signal Processing, 2005, vol. 86, pp. 643-1419.
+[511] T. Avery, N. Ahmed, T. Okonkwo, K. Johnson. Reusable approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2022, vol. 14, pp. 555-1283.
+[512] T. Avery, B. Svensson, C. Dubois, S. Patel. Hypersonic approaches to propulsion combustion. Nature Communications, 2018, vol. 14, pp. 35-1663.
+[513] T. Avery, H. Abara, S. Patel, P. O'Brien. Reusable approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2010, vol. 129, pp. 575-1243.
+[514] T. Avery, O. Lindgren, S. Patel, B. Svensson. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2018, vol. 65, pp. 516-1436.
+[515] T. Avery, B. Svensson, H. Abara, A. Novak. Autonomous approaches to composite airframes. Nature Communications, 2008, vol. 64, pp. 231-1662.
+[516] T. Avery, C. Dubois, H. Abara, P. O'Brien. Fault-tolerant approaches to composite airframes. Journal of the American Chemical Society, 2017, vol. 24, pp. 713-1395.
+[517] T. Avery, I. Kaplan, T. Okonkwo, P. O'Brien. Hypersonic approaches to swarm coordination. Nature Communications, 2023, vol. 67, pp. 653-1269.
+[518] T. Avery, P. O'Brien, V. Sorensen, F. Costa. Fault-tolerant approaches to composite airframes. Physical Review B, 2005, vol. 134, pp. 389-1379.
+[519] T. Avery, B. Svensson, N. Ahmed, M. Alvarez. Hypersonic approaches to composite airframes. Nature Communications, 2012, vol. 119, pp. 340-1135.
+[520] T. Avery, N. Ahmed, A. Novak, C. Dubois. Hypersonic approaches to composite airframes. npj Computational Materials, 2007, vol. 67, pp. 254-1486.
+[521] T. Avery, N. Ahmed, L. Rossi, A. Novak. Autonomous approaches to propulsion combustion. npj Computational Materials, 2014, vol. 136, pp. 359-1098.
+[522] T. Avery, L. Rossi, O. Lindgren, I. Kaplan. Lightweight approaches to vehicle guidance. npj Computational Materials, 2006, vol. 117, pp. 636-1664.
+[523] T. Avery, I. Kaplan, G. Weber, D. Murphy. Lightweight approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2019, vol. 111, pp. 653-932.
+[524] T. Avery, C. Dubois, I. Kaplan, V. Sorensen. Fault-tolerant approaches to swarm coordination. Optica, 2005, vol. 132, pp. 17-1013.
+[525] T. Avery, J. Kim, L. Rossi, K. Johnson. Autonomous approaches to vehicle guidance. npj Computational Materials, 2008, vol. 103, pp. 570-1488.
+[526] T. Avery, F. Costa, J. Kim, H. Abara. Autonomous approaches to composite airframes. Nature Communications, 2015, vol. 18, pp. 829-1102.
+[527] T. Avery, P. O'Brien, E. Fischer, M. Alvarez. Reusable approaches to composite airframes. Proceedings of NeurIPS, 2017, vol. 31, pp. 692-999.
+[528] T. Avery, L. Rossi, N. Ahmed, M. Alvarez. Lightweight approaches to propulsion combustion. Advanced Materials, 2025, vol. 120, pp. 463-1735.
+[529] T. Avery, L. Rossi, T. Okonkwo, V. Sorensen. Autonomous approaches to swarm coordination. Science Robotics, 2010, vol. 47, pp. 630-1392.
+[530] T. Avery, F. Costa, C. Dubois, T. Okonkwo. Fault-tolerant approaches to swarm coordination. npj Computational Materials, 2019, vol. 76, pp. 342-1609.
+[531] T. Avery, G. Weber, V. Sorensen, L. Rossi. Hypersonic approaches to swarm coordination. Science Robotics, 2019, vol. 25, pp. 636-1641.
+[532] T. Avery, B. Svensson, R. Nakamura, L. Rossi. Fault-tolerant approaches to swarm coordination. Science Robotics, 2022, vol. 52, pp. 658-1187.
+[533] T. Avery, L. Rossi, I. Kaplan, D. Murphy. Lightweight approaches to vehicle guidance. ACS Nano, 2012, vol. 32, pp. 493-1639.
+[534] T. Avery, A. Novak, R. Nakamura, M. Alvarez. Autonomous approaches to propulsion combustion. ACS Nano, 2005, vol. 44, pp. 343-1247.
+[535] T. Avery, B. Svensson, F. Costa, K. Johnson. Autonomous approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2005, vol. 31, pp. 189-1709.
+[536] T. Avery, F. Costa, O. Lindgren, I. Kaplan. Autonomous approaches to propulsion combustion. Proceedings of NeurIPS, 2009, vol. 27, pp. 577-1213.
+[537] T. Avery, B. Svensson, P. O'Brien, K. Johnson. Hypersonic approaches to composite airframes. npj Computational Materials, 2012, vol. 131, pp. 520-1453.
+[538] T. Avery, V. Sorensen, R. Nakamura, J. Kim. Fault-tolerant approaches to propulsion combustion. Nature Communications, 2005, vol. 37, pp. 588-995.
+[539] T. Avery, D. Murphy, H. Abara, J. Kim. Lightweight approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2010, vol. 94, pp. 835-1503.
+[540] T. Avery, T. Okonkwo, D. Murphy, R. Nakamura. Fault-tolerant approaches to swarm coordination. Nature Communications, 2005, vol. 92, pp. 3-1530.
+[541] T. Avery, E. Fischer, F. Costa, D. Murphy. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2010, vol. 65, pp. 80-1509.
+[542] T. Avery, K. Johnson, I. Kaplan, M. Alvarez. Fault-tolerant approaches to composite airframes. Journal of the American Chemical Society, 2014, vol. 32, pp. 6-1120.
+[543] T. Avery, E. Fischer, P. O'Brien, V. Sorensen. Hypersonic approaches to swarm coordination. Science Robotics, 2014, vol. 43, pp. 746-1259.
+[544] T. Avery, I. Kaplan, C. Dubois, M. Alvarez. Autonomous approaches to swarm coordination. Advanced Materials, 2019, vol. 71, pp. 125-1490.
+[545] T. Avery, H. Abara, L. Rossi, I. Kaplan. Autonomous approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2021, vol. 37, pp. 114-1431.
+[546] T. Avery, N. Ahmed, T. Okonkwo, B. Svensson. Autonomous approaches to composite airframes. AIAA Journal, 2016, vol. 31, pp. 398-1491.
+[547] T. Avery, E. Fischer, P. O'Brien, R. Nakamura. Autonomous approaches to propulsion combustion. IEEE Journal of Solid-State Circuits, 2018, vol. 132, pp. 381-1725.
+[548] T. Avery, S. Patel, M. Alvarez, E. Fischer. Autonomous approaches to propulsion combustion. npj Computational Materials, 2011, vol. 46, pp. 863-1154.
+[549] T. Avery, C. Dubois, H. Abara, L. Rossi. Reusable approaches to swarm coordination. Nature Communications, 2022, vol. 25, pp. 653-1306.
+[550] T. Avery, H. Abara, D. Murphy, N. Ahmed. Lightweight approaches to composite airframes. Applied Physics Letters, 2015, vol. 33, pp. 494-1056.
+[551] T. Avery, R. Nakamura, I. Kaplan, N. Ahmed. Reusable approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2018, vol. 46, pp. 428-1165.
+[552] T. Avery, T. Okonkwo, V. Sorensen, B. Svensson. Lightweight approaches to vehicle guidance. npj Computational Materials, 2020, vol. 104, pp. 247-990.
+[553] T. Avery, E. Fischer, G. Weber, V. Sorensen. Reusable approaches to vehicle guidance. Science Robotics, 2006, vol. 65, pp. 306-1272.
+[554] T. Avery, E. Fischer, I. Kaplan, R. Nakamura. Autonomous approaches to propulsion combustion. Acta Materialia, 2007, vol. 127, pp. 93-1680.
+[555] T. Avery, O. Lindgren, H. Abara, T. Okonkwo. Hypersonic approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2015, vol. 131, pp. 219-1679.
+[556] T. Avery, S. Patel, C. Dubois, J. Kim. Reusable approaches to vehicle guidance. ACS Nano, 2008, vol. 114, pp. 586-1163.
+[557] T. Avery, G. Weber, B. Svensson, I. Kaplan. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2010, vol. 140, pp. 394-1548.
+[558] T. Avery, A. Novak, E. Fischer, S. Patel. Lightweight approaches to composite airframes. Physical Review B, 2010, vol. 18, pp. 759-1664.
+[559] T. Avery, G. Weber, K. Johnson, J. Kim. Hypersonic approaches to propulsion combustion. Optica, 2008, vol. 48, pp. 24-1675.
+[560] T. Avery, T. Okonkwo, R. Nakamura, I. Kaplan. Hypersonic approaches to vehicle guidance. Physical Review B, 2012, vol. 65, pp. 29-1111.
+[561] T. Avery, P. O'Brien, D. Murphy, K. Johnson. Hypersonic approaches to composite airframes. Advanced Materials, 2021, vol. 86, pp. 491-1614.
+[562] T. Avery, G. Weber, A. Novak, T. Okonkwo. Hypersonic approaches to swarm coordination. Optica, 2022, vol. 45, pp. 870-1790.
+[563] T. Avery, E. Fischer, G. Weber, O. Lindgren. Lightweight approaches to composite airframes. Science Robotics, 2014, vol. 108, pp. 786-1688.
+[564] T. Avery, F. Costa, H. Abara, M. Alvarez. Reusable approaches to swarm coordination. Nature Communications, 2008, vol. 71, pp. 843-999.
+[565] T. Avery, H. Abara, N. Ahmed, C. Dubois. Reusable approaches to propulsion combustion. Acta Materialia, 2011, vol. 84, pp. 637-931.
+[566] T. Avery, R. Nakamura, L. Rossi, C. Dubois. Fault-tolerant approaches to swarm coordination. Applied Physics Letters, 2023, vol. 91, pp. 32-1538.
+[567] T. Avery, K. Johnson, J. Kim, E. Fischer. Reusable approaches to propulsion combustion. Proceedings of NeurIPS, 2021, vol. 42, pp. 749-1193.
+[568] T. Avery, B. Svensson, N. Ahmed, T. Okonkwo. Reusable approaches to swarm coordination. Applied Physics Letters, 2025, vol. 115, pp. 97-1232.
+[569] T. Avery, P. O'Brien, M. Alvarez, R. Nakamura. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2021, vol. 101, pp. 56-1046.
+[570] T. Avery, B. Svensson, H. Abara, R. Nakamura. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2005, vol. 117, pp. 590-1688.
+[571] T. Avery, L. Rossi, I. Kaplan, E. Fischer. Lightweight approaches to propulsion combustion. Proceedings of NeurIPS, 2007, vol. 16, pp. 79-927.
+[572] T. Avery, T. Okonkwo, D. Murphy, K. Johnson. Hypersonic approaches to vehicle guidance. ACS Nano, 2015, vol. 98, pp. 316-1676.
+[573] T. Avery, T. Okonkwo, L. Rossi, M. Alvarez. Reusable approaches to vehicle guidance. Applied Physics Letters, 2016, vol. 129, pp. 642-1447.
+[574] T. Avery, S. Patel, O. Lindgren, K. Johnson. Fault-tolerant approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2018, vol. 28, pp. 200-1788.
+[575] T. Avery, S. Patel, T. Okonkwo, B. Svensson. Autonomous approaches to propulsion combustion. Nature Communications, 2020, vol. 133, pp. 147-1715.
+[576] T. Avery, H. Abara, L. Rossi, I. Kaplan. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2018, vol. 108, pp. 147-1362.
+[577] T. Avery, R. Nakamura, J. Kim, S. Patel. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2014, vol. 82, pp. 792-1071.
+[578] T. Avery, S. Patel, E. Fischer, H. Abara. Autonomous approaches to swarm coordination. Science Robotics, 2011, vol. 91, pp. 686-1410.
+[579] T. Avery, H. Abara, I. Kaplan, C. Dubois. Reusable approaches to swarm coordination. Physical Review B, 2025, vol. 35, pp. 330-1033.
+[580] T. Avery, S. Patel, N. Ahmed, E. Fischer. Reusable approaches to vehicle guidance. Physical Review B, 2006, vol. 73, pp. 39-1053.
+[581] T. Avery, C. Dubois, O. Lindgren, V. Sorensen. Fault-tolerant approaches to propulsion combustion. Science Robotics, 2016, vol. 41, pp. 68-1378.
+[582] T. Avery, F. Costa, D. Murphy, P. O'Brien. Autonomous approaches to vehicle guidance. Nature Communications, 2010, vol. 71, pp. 45-1249.
+[583] T. Avery, T. Okonkwo, J. Kim, E. Fischer. Fault-tolerant approaches to vehicle guidance. Acta Materialia, 2011, vol. 138, pp. 87-1233.
+[584] T. Avery, T. Okonkwo, J. Kim, G. Weber. Fault-tolerant approaches to vehicle guidance. Advanced Materials, 2020, vol. 77, pp. 147-1270.
+[585] T. Avery, E. Fischer, I. Kaplan, O. Lindgren. Reusable approaches to swarm coordination. Acta Materialia, 2019, vol. 91, pp. 568-1027.
+[586] T. Avery, T. Okonkwo, A. Novak, G. Weber. Fault-tolerant approaches to propulsion combustion. AIAA Journal, 2004, vol. 60, pp. 261-1268.
+[587] T. Avery, K. Johnson, D. Murphy, N. Ahmed. Lightweight approaches to propulsion combustion. Applied Physics Letters, 2010, vol. 49, pp. 590-1195.
+[588] T. Avery, D. Murphy, I. Kaplan, B. Svensson. Hypersonic approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2017, vol. 95, pp. 631-1686.
+[589] T. Avery, J. Kim, D. Murphy, I. Kaplan. Fault-tolerant approaches to composite airframes. Optica, 2007, vol. 49, pp. 253-1766.
+[590] T. Avery, E. Fischer, M. Alvarez, O. Lindgren. Lightweight approaches to propulsion combustion. Applied Physics Letters, 2005, vol. 32, pp. 149-1576.
+[591] T. Avery, B. Svensson, G. Weber, D. Murphy. Hypersonic approaches to composite airframes. ACS Nano, 2010, vol. 96, pp. 698-1233.
+[592] T. Avery, O. Lindgren, M. Alvarez, I. Kaplan. Lightweight approaches to vehicle guidance. Physical Review B, 2023, vol. 49, pp. 313-1707.
+[593] T. Avery, J. Kim, S. Patel, G. Weber. Reusable approaches to composite airframes. Optica, 2010, vol. 119, pp. 201-1676.
+[594] T. Avery, S. Patel, V. Sorensen, B. Svensson. Lightweight approaches to composite airframes. AIAA Journal, 2021, vol. 46, pp. 402-1023.
+[595] T. Avery, I. Kaplan, M. Alvarez, V. Sorensen. Lightweight approaches to composite airframes. AIAA Journal, 2012, vol. 114, pp. 237-1647.
+[596] T. Avery, K. Johnson, N. Ahmed, S. Patel. Autonomous approaches to vehicle guidance. Acta Materialia, 2021, vol. 119, pp. 16-1632.
+[597] T. Avery, J. Kim, P. O'Brien, E. Fischer. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2010, vol. 84, pp. 6-1238.
+[598] T. Avery, E. Fischer, C. Dubois, T. Okonkwo. Lightweight approaches to propulsion combustion. Advanced Materials, 2018, vol. 131, pp. 848-1300.
+[599] T. Avery, A. Novak, K. Johnson, R. Nakamura. Lightweight approaches to composite airframes. ACS Nano, 2012, vol. 135, pp. 535-946.
+[600] T. Avery, K. Johnson, S. Patel, B. Svensson. Fault-tolerant approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2011, vol. 95, pp. 314-1436.
+[601] T. Avery, D. Murphy, B. Svensson, M. Alvarez. Hypersonic approaches to propulsion combustion. Physical Review B, 2012, vol. 17, pp. 882-934.
+[602] T. Avery, L. Rossi, H. Abara, G. Weber. Fault-tolerant approaches to composite airframes. Nature Communications, 2012, vol. 122, pp. 419-1355.
+[603] T. Avery, N. Ahmed, A. Novak, M. Alvarez. Lightweight approaches to composite airframes. IEEE Transactions on Signal Processing, 2010, vol. 119, pp. 268-1374.
+[604] T. Avery, V. Sorensen, D. Murphy, I. Kaplan. Lightweight approaches to swarm coordination. ACS Nano, 2018, vol. 118, pp. 490-1064.
+[605] T. Avery, I. Kaplan, H. Abara, E. Fischer. Reusable approaches to vehicle guidance. Physical Review B, 2006, vol. 59, pp. 757-1105.
+[606] T. Avery, I. Kaplan, H. Abara, B. Svensson. Hypersonic approaches to composite airframes. Acta Materialia, 2018, vol. 26, pp. 67-1388.
+[607] T. Avery, M. Alvarez, J. Kim, P. O'Brien. Autonomous approaches to swarm coordination. Optica, 2019, vol. 57, pp. 287-1412.
+[608] T. Avery, F. Costa, T. Okonkwo, L. Rossi. Autonomous approaches to vehicle guidance. Physical Review B, 2008, vol. 88, pp. 18-1651.
+[609] T. Avery, V. Sorensen, R. Nakamura, K. Johnson. Reusable approaches to swarm coordination. AIAA Journal, 2020, vol. 44, pp. 493-1496.
+[610] T. Avery, G. Weber, E. Fischer, O. Lindgren. Fault-tolerant approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2019, vol. 114, pp. 521-1661.
+[611] T. Avery, L. Rossi, E. Fischer, T. Okonkwo. Autonomous approaches to propulsion combustion. Nature Communications, 2005, vol. 20, pp. 254-1485.
+[612] T. Avery, V. Sorensen, K. Johnson, D. Murphy. Lightweight approaches to swarm coordination. Applied Physics Letters, 2014, vol. 100, pp. 667-1196.
+[613] T. Avery, I. Kaplan, N. Ahmed, M. Alvarez. Hypersonic approaches to propulsion combustion. Optica, 2014, vol. 140, pp. 529-1532.
+[614] T. Avery, D. Murphy, O. Lindgren, A. Novak. Autonomous approaches to vehicle guidance. npj Computational Materials, 2025, vol. 97, pp. 437-1009.
+[615] T. Avery, P. O'Brien, M. Alvarez, C. Dubois. Autonomous approaches to composite airframes. Advanced Materials, 2018, vol. 17, pp. 357-1426.
+[616] T. Avery, G. Weber, P. O'Brien, C. Dubois. Autonomous approaches to propulsion combustion. Nature Communications, 2008, vol. 110, pp. 471-1287.
+[617] T. Avery, J. Kim, G. Weber, I. Kaplan. Reusable approaches to propulsion combustion. npj Computational Materials, 2009, vol. 60, pp. 220-1537.
+[618] T. Avery, N. Ahmed, L. Rossi, C. Dubois. Reusable approaches to vehicle guidance. Acta Materialia, 2012, vol. 86, pp. 186-1164.
+[619] T. Avery, J. Kim, P. O'Brien, R. Nakamura. Hypersonic approaches to vehicle guidance. Science Robotics, 2014, vol. 131, pp. 27-1105.
+[620] T. Avery, M. Alvarez, E. Fischer, S. Patel. Lightweight approaches to vehicle guidance. IEEE Transactions on Signal Processing, 2004, vol. 95, pp. 313-942.
+[621] T. Avery, L. Rossi, D. Murphy, S. Patel. Hypersonic approaches to vehicle guidance. Physical Review B, 2024, vol. 114, pp. 704-1449.
+[622] T. Avery, E. Fischer, K. Johnson, T. Okonkwo. Lightweight approaches to vehicle guidance. Acta Materialia, 2022, vol. 73, pp. 546-1482.
+[623] T. Avery, R. Nakamura, T. Okonkwo, P. O'Brien. Lightweight approaches to vehicle guidance. Applied Physics Letters, 2023, vol. 136, pp. 629-1070.
+[624] T. Avery, J. Kim, P. O'Brien, S. Patel. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2006, vol. 37, pp. 30-978.
+[625] T. Avery, B. Svensson, I. Kaplan, S. Patel. Reusable approaches to composite airframes. AIAA Journal, 2009, vol. 135, pp. 766-1716.
+[626] T. Avery, E. Fischer, J. Kim, L. Rossi. Fault-tolerant approaches to vehicle guidance. Nature Communications, 2016, vol. 41, pp. 864-1132.
+[627] T. Avery, A. Novak, N. Ahmed, T. Okonkwo. Fault-tolerant approaches to vehicle guidance. npj Computational Materials, 2007, vol. 37, pp. 645-1336.
+[628] T. Avery, D. Murphy, M. Alvarez, I. Kaplan. Hypersonic approaches to composite airframes. npj Computational Materials, 2013, vol. 80, pp. 188-1516.
+[629] T. Avery, R. Nakamura, O. Lindgren, N. Ahmed. Lightweight approaches to vehicle guidance. Optica, 2004, vol. 100, pp. 312-1739.
+[630] T. Avery, J. Kim, I. Kaplan, C. Dubois. Autonomous approaches to swarm coordination. Nature Communications, 2025, vol. 125, pp. 895-1438.
+[631] T. Avery, K. Johnson, T. Okonkwo, R. Nakamura. Autonomous approaches to swarm coordination. Science Robotics, 2021, vol. 78, pp. 693-1695.
+[632] T. Avery, A. Novak, N. Ahmed, L. Rossi. Reusable approaches to vehicle guidance. Journal of the American Chemical Society, 2009, vol. 60, pp. 794-1476.
+[633] T. Avery, N. Ahmed, C. Dubois, R. Nakamura. Reusable approaches to propulsion combustion. ACS Nano, 2011, vol. 48, pp. 732-1634.
+[634] T. Avery, D. Murphy, R. Nakamura, A. Novak. Autonomous approaches to swarm coordination. Proceedings of NeurIPS, 2018, vol. 38, pp. 489-1134.
+[635] T. Avery, J. Kim, T. Okonkwo, M. Alvarez. Autonomous approaches to swarm coordination. Advanced Materials, 2014, vol. 74, pp. 126-1565.
+[636] T. Avery, H. Abara, P. O'Brien, G. Weber. Lightweight approaches to composite airframes. Acta Materialia, 2006, vol. 24, pp. 88-1754.
+[637] T. Avery, P. O'Brien, J. Kim, L. Rossi. Reusable approaches to vehicle guidance. Acta Materialia, 2025, vol. 59, pp. 505-1772.
+[638] T. Avery, F. Costa, H. Abara, L. Rossi. Lightweight approaches to swarm coordination. Proceedings of NeurIPS, 2025, vol. 32, pp. 532-1261.
+[639] T. Avery, T. Okonkwo, F. Costa, K. Johnson. Reusable approaches to vehicle guidance. Advanced Materials, 2011, vol. 70, pp. 124-1708.
+[640] T. Avery, T. Okonkwo, N. Ahmed, V. Sorensen. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2009, vol. 108, pp. 808-952.
+[641] T. Avery, J. Kim, P. O'Brien, A. Novak. Lightweight approaches to vehicle guidance. Applied Physics Letters, 2017, vol. 40, pp. 201-1634.
+[642] T. Avery, T. Okonkwo, N. Ahmed, A. Novak. Fault-tolerant approaches to composite airframes. Advanced Materials, 2014, vol. 139, pp. 562-1307.
+[643] T. Avery, V. Sorensen, D. Murphy, K. Johnson. Hypersonic approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2025, vol. 12, pp. 272-1090.
+[644] T. Avery, D. Murphy, O. Lindgren, N. Ahmed. Reusable approaches to swarm coordination. Physical Review B, 2019, vol. 65, pp. 564-1456.
+[645] T. Avery, E. Fischer, G. Weber, P. O'Brien. Reusable approaches to composite airframes. npj Computational Materials, 2020, vol. 62, pp. 247-1505.
+[646] T. Avery, N. Ahmed, H. Abara, T. Okonkwo. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2024, vol. 33, pp. 356-940.
+[647] T. Avery, F. Costa, G. Weber, R. Nakamura. Autonomous approaches to propulsion combustion. Advanced Materials, 2015, vol. 14, pp. 418-984.
+[648] T. Avery, S. Patel, T. Okonkwo, O. Lindgren. Lightweight approaches to propulsion combustion. AIAA Journal, 2014, vol. 69, pp. 254-1477.
+[649] T. Avery, C. Dubois, G. Weber, O. Lindgren. Reusable approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2019, vol. 27, pp. 51-1345.
+[650] T. Avery, B. Svensson, I. Kaplan, D. Murphy. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2006, vol. 135, pp. 11-1089.
+[651] T. Avery, A. Novak, N. Ahmed, B. Svensson. Lightweight approaches to composite airframes. ACS Nano, 2010, vol. 61, pp. 897-1003.
+[652] T. Avery, M. Alvarez, C. Dubois, R. Nakamura. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2024, vol. 57, pp. 276-1405.
+[653] T. Avery, C. Dubois, M. Alvarez, D. Murphy. Reusable approaches to vehicle guidance. Journal of the American Chemical Society, 2020, vol. 61, pp. 878-912.
+[654] T. Avery, D. Murphy, N. Ahmed, C. Dubois. Fault-tolerant approaches to propulsion combustion. Optica, 2013, vol. 88, pp. 241-1715.
+[655] T. Avery, G. Weber, R. Nakamura, J. Kim. Fault-tolerant approaches to composite airframes. Physical Review B, 2014, vol. 138, pp. 488-1387.
+[656] T. Avery, M. Alvarez, S. Patel, A. Novak. Reusable approaches to composite airframes. ACS Nano, 2010, vol. 15, pp. 1-1411.
+
+Service and Invited Talks
+Invited talk, University of Maryland, 2022.
+Invited talk, Massachusetts Institute of Technology, 2013.
+Invited talk, University of Illinois Urbana-Champaign, 2016.
+Invited talk, Carnegie Mellon University, 2009.
+Invited talk, Cornell University, 2012.
+Invited talk, Duke University, 2018.
+Invited talk, Massachusetts Institute of Technology, 2018.
+Invited talk, Carnegie Mellon University, 2023.
+Invited talk, University of Illinois Urbana-Champaign, 2014.
+Invited talk, University of Maryland, 2013.
+Invited talk, Cornell University, 2014.
+Invited talk, University of Maryland, 2015.
+Invited talk, Stanford University, 2013.
+Invited talk, Northwestern University, 2011.
+Invited talk, Massachusetts Institute of Technology, 2013.
+Invited talk, Massachusetts Institute of Technology, 2013.
+Invited talk, Cornell University, 2023.
+Invited talk, Massachusetts Institute of Technology, 2020.
+Invited talk, Massachusetts Institute of Technology, 2011.
+Invited talk, Massachusetts Institute of Technology, 2008.
+Invited talk, Carnegie Mellon University, 2025.
+Invited talk, Northwestern University, 2010.
+Invited talk, Duke University, 2012.
+Invited talk, Northwestern University, 2021.
+Invited talk, Northwestern University, 2013.
+Invited talk, University of Maryland, 2011.
+Invited talk, University of Illinois Urbana-Champaign, 2015.
+Invited talk, Massachusetts Institute of Technology, 2022.
+Invited talk, Stanford University, 2017.
+Invited talk, Cornell University, 2025.
+Invited talk, University of Illinois Urbana-Champaign, 2012.
+Invited talk, University of Illinois Urbana-Champaign, 2024.
+Invited talk, Carnegie Mellon University, 2008.
+Invited talk, Northwestern University, 2009.
+Invited talk, University of Illinois Urbana-Champaign, 2013.
+Invited talk, University of Illinois Urbana-Champaign, 2015.
+Invited talk, Massachusetts Institute of Technology, 2015.
+Invited talk, University of Maryland, 2015.
+Invited talk, Duke University, 2013.
+Invited talk, University of Maryland, 2014.
+
+Other Professional Activities
+2024-present  Part-time Professor, Northwestern Polytechnical University
+
+Complete Publication List (continued)
+[657] T. Avery, K. Johnson, H. Abara, I. Kaplan. Lightweight approaches to swarm coordination. ACS Nano, 2010, vol. 124, pp. 235-1581.
+[658] T. Avery, B. Svensson, R. Nakamura, A. Novak. Hypersonic approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2018, vol. 113, pp. 767-1097.
+[659] T. Avery, F. Costa, O. Lindgren, G. Weber. Hypersonic approaches to propulsion combustion. AIAA Journal, 2005, vol. 23, pp. 639-1047.
+[660] T. Avery, M. Alvarez, P. O'Brien, R. Nakamura. Fault-tolerant approaches to composite airframes. Journal of the American Chemical Society, 2012, vol. 30, pp. 245-920.
+[661] T. Avery, N. Ahmed, T. Okonkwo, V. Sorensen. Reusable approaches to swarm coordination. Nature Communications, 2014, vol. 46, pp. 204-1547.
+[662] T. Avery, N. Ahmed, F. Costa, A. Novak. Fault-tolerant approaches to vehicle guidance. Science Robotics, 2006, vol. 16, pp. 252-1703.
+[663] T. Avery, F. Costa, L. Rossi, J. Kim. Lightweight approaches to swarm coordination. npj Computational Materials, 2010, vol. 78, pp. 362-1027.
+[664] T. Avery, N. Ahmed, H. Abara, F. Costa. Fault-tolerant approaches to vehicle guidance. Optica, 2013, vol. 137, pp. 258-1311.
+[665] T. Avery, P. O'Brien, E. Fischer, T. Okonkwo. Hypersonic approaches to composite airframes. Science Robotics, 2004, vol. 117, pp. 679-1797.
+[666] T. Avery, T. Okonkwo, L. Rossi, G. Weber. Lightweight approaches to propulsion combustion. Science Robotics, 2010, vol. 40, pp. 795-1364.
+[667] T. Avery, E. Fischer, A. Novak, R. Nakamura. Hypersonic approaches to swarm coordination. IEEE Transactions on Signal Processing, 2016, vol. 25, pp. 564-902.
+[668] T. Avery, H. Abara, M. Alvarez, E. Fischer. Reusable approaches to swarm coordination. Nature Communications, 2005, vol. 34, pp. 887-1457.
+[669] T. Avery, L. Rossi, T. Okonkwo, M. Alvarez. Hypersonic approaches to composite airframes. Advanced Materials, 2015, vol. 24, pp. 702-982.
+[670] T. Avery, H. Abara, E. Fischer, O. Lindgren. Fault-tolerant approaches to propulsion combustion. Acta Materialia, 2013, vol. 52, pp. 708-1039.
+[671] T. Avery, E. Fischer, H. Abara, K. Johnson. Autonomous approaches to propulsion combustion. ACS Nano, 2025, vol. 132, pp. 148-978.
+[672] T. Avery, V. Sorensen, H. Abara, N. Ahmed. Reusable approaches to swarm coordination. Applied Physics Letters, 2018, vol. 130, pp. 621-1435.
+[673] T. Avery, G. Weber, L. Rossi, R. Nakamura. Fault-tolerant approaches to propulsion combustion. ACS Nano, 2005, vol. 122, pp. 305-1242.
+[674] T. Avery, M. Alvarez, J. Kim, D. Murphy. Lightweight approaches to swarm coordination. Nature Communications, 2019, vol. 53, pp. 859-1739.
+[675] T. Avery, A. Novak, L. Rossi, K. Johnson. Reusable approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2004, vol. 135, pp. 839-1099.
+[676] T. Avery, L. Rossi, M. Alvarez, R. Nakamura. Fault-tolerant approaches to composite airframes. Applied Physics Letters, 2025, vol. 34, pp. 404-963.
+[677] T. Avery, C. Dubois, R. Nakamura, S. Patel. Lightweight approaches to propulsion combustion. Advanced Materials, 2017, vol. 78, pp. 290-1493.
+[678] T. Avery, N. Ahmed, J. Kim, T. Okonkwo. Reusable approaches to propulsion combustion. Proceedings of NeurIPS, 2024, vol. 23, pp. 39-1549.
+[679] T. Avery, A. Novak, I. Kaplan, K. Johnson. Autonomous approaches to propulsion combustion. Physical Review B, 2009, vol. 105, pp. 127-1707.
+[680] T. Avery, B. Svensson, O. Lindgren, H. Abara. Hypersonic approaches to vehicle guidance. Acta Materialia, 2017, vol. 24, pp. 497-1658.
+[681] T. Avery, V. Sorensen, H. Abara, P. O'Brien. Reusable approaches to vehicle guidance. Nature Communications, 2010, vol. 129, pp. 647-1700.
+[682] T. Avery, C. Dubois, E. Fischer, M. Alvarez. Autonomous approaches to vehicle guidance. Nature Communications, 2023, vol. 37, pp. 758-1009.
+[683] T. Avery, O. Lindgren, J. Kim, K. Johnson. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2011, vol. 123, pp. 208-1761.
+[684] T. Avery, D. Murphy, C. Dubois, S. Patel. Reusable approaches to swarm coordination. Advanced Materials, 2024, vol. 136, pp. 645-1314.
+[685] T. Avery, T. Okonkwo, B. Svensson, G. Weber. Autonomous approaches to propulsion combustion. npj Computational Materials, 2025, vol. 74, pp. 109-1019.
+[686] T. Avery, D. Murphy, R. Nakamura, I. Kaplan. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2017, vol. 94, pp. 532-1089.
+[687] T. Avery, S. Patel, G. Weber, M. Alvarez. Reusable approaches to propulsion combustion. Proceedings of NeurIPS, 2022, vol. 67, pp. 834-1513.
+[688] T. Avery, M. Alvarez, D. Murphy, S. Patel. Hypersonic approaches to vehicle guidance. ACS Nano, 2020, vol. 75, pp. 455-1368.
+[689] T. Avery, A. Novak, I. Kaplan, S. Patel. Reusable approaches to swarm coordination. npj Computational Materials, 2007, vol. 42, pp. 871-1142.
+[690] T. Avery, G. Weber, F. Costa, M. Alvarez. Fault-tolerant approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2012, vol. 78, pp. 616-974.
+[691] T. Avery, M. Alvarez, F. Costa, P. O'Brien. Autonomous approaches to vehicle guidance. npj Computational Materials, 2007, vol. 55, pp. 177-1344.
+[692] T. Avery, L. Rossi, B. Svensson, O. Lindgren. Lightweight approaches to vehicle guidance. AIAA Journal, 2021, vol. 23, pp. 74-1496.
+[693] T. Avery, V. Sorensen, N. Ahmed, L. Rossi. Autonomous approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2016, vol. 59, pp. 743-1181.
+[694] T. Avery, A. Novak, M. Alvarez, I. Kaplan. Lightweight approaches to composite airframes. npj Computational Materials, 2022, vol. 93, pp. 595-986.
+[695] T. Avery, R. Nakamura, B. Svensson, H. Abara. Reusable approaches to composite airframes. IEEE Transactions on Signal Processing, 2022, vol. 107, pp. 281-1731.
+[696] T. Avery, G. Weber, J. Kim, M. Alvarez. Reusable approaches to composite airframes. npj Computational Materials, 2007, vol. 75, pp. 340-925.
+[697] T. Avery, T. Okonkwo, E. Fischer, S. Patel. Fault-tolerant approaches to swarm coordination. Advanced Materials, 2009, vol. 60, pp. 112-993.
+[698] T. Avery, R. Nakamura, P. O'Brien, K. Johnson. Lightweight approaches to swarm coordination. Nature Communications, 2012, vol. 46, pp. 225-1254.
+[699] T. Avery, T. Okonkwo, L. Rossi, R. Nakamura. Lightweight approaches to composite airframes. Applied Physics Letters, 2018, vol. 128, pp. 806-1241.
+[700] T. Avery, O. Lindgren, T. Okonkwo, P. O'Brien. Reusable approaches to swarm coordination. Advanced Materials, 2007, vol. 95, pp. 151-1349.
+[701] T. Avery, V. Sorensen, M. Alvarez, L. Rossi. Fault-tolerant approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2013, vol. 102, pp. 874-1186.
+[702] T. Avery, A. Novak, D. Murphy, P. O'Brien. Fault-tolerant approaches to propulsion combustion. Applied Physics Letters, 2022, vol. 42, pp. 819-1420.
+[703] T. Avery, J. Kim, K. Johnson, T. Okonkwo. Hypersonic approaches to propulsion combustion. Acta Materialia, 2023, vol. 118, pp. 434-1191.
+[704] T. Avery, A. Novak, E. Fischer, F. Costa. Autonomous approaches to composite airframes. ACS Nano, 2015, vol. 61, pp. 832-1300.
+[705] T. Avery, K. Johnson, I. Kaplan, E. Fischer. Reusable approaches to composite airframes. Nature Communications, 2011, vol. 136, pp. 422-1264.
+[706] T. Avery, C. Dubois, P. O'Brien, L. Rossi. Fault-tolerant approaches to propulsion combustion. Proceedings of NeurIPS, 2025, vol. 93, pp. 296-1154.
+[707] T. Avery, R. Nakamura, L. Rossi, V. Sorensen. Hypersonic approaches to composite airframes. Advanced Materials, 2006, vol. 109, pp. 686-1421.
+[708] T. Avery, D. Murphy, G. Weber, P. O'Brien. Autonomous approaches to swarm coordination. Physical Review B, 2007, vol. 96, pp. 793-1710.
+[709] T. Avery, I. Kaplan, K. Johnson, C. Dubois. Hypersonic approaches to composite airframes. AIAA Journal, 2006, vol. 20, pp. 370-1454.
+[710] T. Avery, S. Patel, J. Kim, E. Fischer. Fault-tolerant approaches to composite airframes. Journal of the American Chemical Society, 2015, vol. 132, pp. 730-1691.
+[711] T. Avery, A. Novak, D. Murphy, B. Svensson. Fault-tolerant approaches to swarm coordination. npj Computational Materials, 2024, vol. 107, pp. 10-1318.
+[712] T. Avery, G. Weber, H. Abara, L. Rossi. Lightweight approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2023, vol. 124, pp. 42-1316.
+[713] T. Avery, G. Weber, N. Ahmed, B. Svensson. Autonomous approaches to propulsion combustion. Journal of the American Chemical Society, 2004, vol. 133, pp. 710-1746.
+[714] T. Avery, R. Nakamura, G. Weber, H. Abara. Hypersonic approaches to propulsion combustion. ACS Nano, 2004, vol. 13, pp. 604-1060.
+[715] T. Avery, I. Kaplan, D. Murphy, C. Dubois. Hypersonic approaches to composite airframes. npj Computational Materials, 2007, vol. 92, pp. 432-1780.
+[716] T. Avery, P. O'Brien, E. Fischer, T. Okonkwo. Reusable approaches to propulsion combustion. Physical Review B, 2023, vol. 105, pp. 49-1596.
+[717] T. Avery, A. Novak, V. Sorensen, I. Kaplan. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2005, vol. 107, pp. 683-1031.
+[718] T. Avery, G. Weber, A. Novak, J. Kim. Fault-tolerant approaches to swarm coordination. Science Robotics, 2012, vol. 26, pp. 356-943.
+[719] T. Avery, A. Novak, M. Alvarez, E. Fischer. Lightweight approaches to propulsion combustion. Science Robotics, 2009, vol. 27, pp. 311-1496.
+[720] T. Avery, D. Murphy, A. Novak, H. Abara. Hypersonic approaches to composite airframes. Science Robotics, 2010, vol. 74, pp. 353-990.
+[721] T. Avery, H. Abara, I. Kaplan, R. Nakamura. Reusable approaches to swarm coordination. IEEE Transactions on Signal Processing, 2005, vol. 56, pp. 34-1319.
+[722] T. Avery, T. Okonkwo, N. Ahmed, O. Lindgren. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2022, vol. 61, pp. 424-1544.
+[723] T. Avery, H. Abara, B. Svensson, S. Patel. Hypersonic approaches to composite airframes. Journal of the American Chemical Society, 2007, vol. 42, pp. 271-1032.
+[724] T. Avery, P. O'Brien, I. Kaplan, J. Kim. Fault-tolerant approaches to swarm coordination. Science Robotics, 2023, vol. 84, pp. 361-1617.
+[725] T. Avery, P. O'Brien, N. Ahmed, O. Lindgren. Autonomous approaches to swarm coordination. IEEE Transactions on Signal Processing, 2013, vol. 37, pp. 739-1381.
+[726] T. Avery, D. Murphy, I. Kaplan, E. Fischer. Hypersonic approaches to vehicle guidance. Nature Communications, 2014, vol. 62, pp. 822-1447.
+[727] T. Avery, M. Alvarez, O. Lindgren, G. Weber. Reusable approaches to vehicle guidance. Advanced Materials, 2011, vol. 22, pp. 41-1577.
+[728] T. Avery, K. Johnson, O. Lindgren, L. Rossi. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2014, vol. 85, pp. 609-1341.
+[729] T. Avery, B. Svensson, I. Kaplan, A. Novak. Reusable approaches to composite airframes. Physical Review B, 2012, vol. 124, pp. 427-1075.
+[730] T. Avery, A. Novak, C. Dubois, D. Murphy. Autonomous approaches to vehicle guidance. Proceedings of NeurIPS, 2017, vol. 29, pp. 449-1107.
+[731] T. Avery, O. Lindgren, S. Patel, D. Murphy. Reusable approaches to composite airframes. AIAA Journal, 2009, vol. 74, pp. 749-1684.
+[732] T. Avery, K. Johnson, H. Abara, S. Patel. Fault-tolerant approaches to propulsion combustion. npj Computational Materials, 2023, vol. 88, pp. 392-1572.
+[733] T. Avery, S. Patel, N. Ahmed, T. Okonkwo. Reusable approaches to swarm coordination. Optica, 2023, vol. 92, pp. 291-1659.
+[734] T. Avery, H. Abara, R. Nakamura, J. Kim. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2015, vol. 16, pp. 870-1582.
+[735] T. Avery, H. Abara, G. Weber, B. Svensson. Hypersonic approaches to composite airframes. Optica, 2007, vol. 59, pp. 571-1602.
+[736] T. Avery, B. Svensson, A. Novak, I. Kaplan. Lightweight approaches to propulsion combustion. Acta Materialia, 2020, vol. 94, pp. 613-1352.
+[737] T. Avery, S. Patel, R. Nakamura, J. Kim. Fault-tolerant approaches to vehicle guidance. Physical Review B, 2007, vol. 49, pp. 533-948.
+[738] T. Avery, P. O'Brien, S. Patel, L. Rossi. Hypersonic approaches to propulsion combustion. Applied Physics Letters, 2017, vol. 130, pp. 832-1008.
+[739] T. Avery, N. Ahmed, S. Patel, R. Nakamura. Lightweight approaches to composite airframes. Proceedings of NeurIPS, 2018, vol. 136, pp. 305-1150.
+[740] T. Avery, F. Costa, H. Abara, T. Okonkwo. Hypersonic approaches to propulsion combustion. Science Robotics, 2011, vol. 56, pp. 304-1120.
+[741] T. Avery, G. Weber, H. Abara, I. Kaplan. Lightweight approaches to swarm coordination. Journal of the American Chemical Society, 2019, vol. 102, pp. 706-1566.
+[742] T. Avery, B. Svensson, A. Novak, G. Weber. Hypersonic approaches to propulsion combustion. ACS Nano, 2014, vol. 32, pp. 426-1133.
+[743] T. Avery, M. Alvarez, C. Dubois, N. Ahmed. Hypersonic approaches to composite airframes. Optica, 2012, vol. 62, pp. 783-1321.
+[744] T. Avery, K. Johnson, M. Alvarez, R. Nakamura. Lightweight approaches to vehicle guidance. npj Computational Materials, 2011, vol. 78, pp. 28-1603.
+[745] T. Avery, V. Sorensen, M. Alvarez, H. Abara. Lightweight approaches to propulsion combustion. ACS Nano, 2010, vol. 78, pp. 664-1678.
+[746] T. Avery, E. Fischer, V. Sorensen, R. Nakamura. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2021, vol. 138, pp. 583-1105.
+[747] T. Avery, R. Nakamura, J. Kim, P. O'Brien. Lightweight approaches to vehicle guidance. Applied Physics Letters, 2020, vol. 113, pp. 164-1320.
+[748] T. Avery, C. Dubois, K. Johnson, F. Costa. Lightweight approaches to propulsion combustion. Physical Review B, 2005, vol. 104, pp. 487-1561.
+[749] T. Avery, T. Okonkwo, D. Murphy, F. Costa. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2019, vol. 68, pp. 900-1621.
+[750] T. Avery, A. Novak, L. Rossi, T. Okonkwo. Autonomous approaches to propulsion combustion. Advanced Materials, 2008, vol. 50, pp. 597-942.
+[751] T. Avery, K. Johnson, H. Abara, I. Kaplan. Reusable approaches to composite airframes. Optica, 2020, vol. 59, pp. 548-1178.
+[752] T. Avery, J. Kim, G. Weber, B. Svensson. Fault-tolerant approaches to composite airframes. Advanced Materials, 2014, vol. 92, pp. 17-1629.
+[753] T. Avery, B. Svensson, D. Murphy, S. Patel. Hypersonic approaches to swarm coordination. Physical Review B, 2010, vol. 109, pp. 79-945.
+[754] T. Avery, I. Kaplan, V. Sorensen, J. Kim. Lightweight approaches to composite airframes. Science Robotics, 2007, vol. 48, pp. 624-1121.
+[755] T. Avery, R. Nakamura, A. Novak, K. Johnson. Autonomous approaches to propulsion combustion. AIAA Journal, 2012, vol. 94, pp. 492-1747.
+[756] T. Avery, P. O'Brien, V. Sorensen, G. Weber. Hypersonic approaches to propulsion combustion. AIAA Journal, 2005, vol. 16, pp. 334-1418.
+[757] T. Avery, E. Fischer, H. Abara, S. Patel. Lightweight approaches to propulsion combustion. Science Robotics, 2007, vol. 61, pp. 751-1727.
+[758] T. Avery, L. Rossi, J. Kim, S. Patel. Lightweight approaches to vehicle guidance. Advanced Materials, 2017, vol. 65, pp. 96-1729.
+[759] T. Avery, F. Costa, H. Abara, N. Ahmed. Lightweight approaches to swarm coordination. Proceedings of NeurIPS, 2012, vol. 97, pp. 497-1302.
+[760] T. Avery, K. Johnson, M. Alvarez, A. Novak. Autonomous approaches to composite airframes. ACS Nano, 2009, vol. 118, pp. 121-1187.
+[761] T. Avery, L. Rossi, M. Alvarez, T. Okonkwo. Fault-tolerant approaches to swarm coordination. IEEE Transactions on Signal Processing, 2009, vol. 32, pp. 840-992.
+[762] T. Avery, M. Alvarez, P. O'Brien, D. Murphy. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2019, vol. 11, pp. 369-1140.
+[763] T. Avery, K. Johnson, S. Patel, F. Costa. Reusable approaches to propulsion combustion. npj Computational Materials, 2019, vol. 69, pp. 690-1037.
+[764] T. Avery, V. Sorensen, E. Fischer, N. Ahmed. Hypersonic approaches to propulsion combustion. AIAA Journal, 2014, vol. 39, pp. 611-1763.
+[765] T. Avery, V. Sorensen, K. Johnson, E. Fischer. Fault-tolerant approaches to propulsion combustion. Advanced Materials, 2011, vol. 113, pp. 454-1781.
+[766] T. Avery, M. Alvarez, P. O'Brien, A. Novak. Hypersonic approaches to propulsion combustion. Science Robotics, 2004, vol. 44, pp. 335-1611.
+[767] T. Avery, O. Lindgren, S. Patel, B. Svensson. Reusable approaches to vehicle guidance. Science Robotics, 2006, vol. 104, pp. 240-997.
+[768] T. Avery, J. Kim, F. Costa, D. Murphy. Lightweight approaches to composite airframes. Acta Materialia, 2010, vol. 140, pp. 876-1092.
+[769] T. Avery, E. Fischer, J. Kim, T. Okonkwo. Reusable approaches to swarm coordination. IEEE Transactions on Signal Processing, 2006, vol. 47, pp. 239-1179.
+[770] T. Avery, H. Abara, D. Murphy, L. Rossi. Hypersonic approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2019, vol. 68, pp. 353-1030.
+[771] T. Avery, H. Abara, F. Costa, P. O'Brien. Reusable approaches to vehicle guidance. Journal of the American Chemical Society, 2013, vol. 51, pp. 75-1387.
+[772] T. Avery, C. Dubois, G. Weber, O. Lindgren. Reusable approaches to vehicle guidance. Advanced Materials, 2008, vol. 128, pp. 544-1294.
+[773] T. Avery, O. Lindgren, M. Alvarez, L. Rossi. Autonomous approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2024, vol. 127, pp. 591-975.
+[774] T. Avery, C. Dubois, D. Murphy, P. O'Brien. Reusable approaches to propulsion combustion. Acta Materialia, 2007, vol. 110, pp. 139-1464.
+[775] T. Avery, L. Rossi, D. Murphy, R. Nakamura. Fault-tolerant approaches to composite airframes. Nature Communications, 2025, vol. 117, pp. 364-1669.
+[776] T. Avery, K. Johnson, R. Nakamura, C. Dubois. Autonomous approaches to composite airframes. Advanced Materials, 2007, vol. 107, pp. 337-1497.
+[777] T. Avery, T. Okonkwo, K. Johnson, R. Nakamura. Reusable approaches to swarm coordination. Physical Review B, 2022, vol. 59, pp. 319-1770.
+[778] T. Avery, T. Okonkwo, L. Rossi, J. Kim. Autonomous approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2024, vol. 28, pp. 782-1125.
+[779] T. Avery, R. Nakamura, S. Patel, J. Kim. Hypersonic approaches to vehicle guidance. Journal of the American Chemical Society, 2014, vol. 112, pp. 451-1044.
+[780] T. Avery, G. Weber, B. Svensson, J. Kim. Reusable approaches to vehicle guidance. Nature Communications, 2005, vol. 81, pp. 351-1476.
+[781] T. Avery, A. Novak, B. Svensson, G. Weber. Autonomous approaches to swarm coordination. Proceedings of NeurIPS, 2024, vol. 30, pp. 157-1221.
+[782] T. Avery, A. Novak, E. Fischer, T. Okonkwo. Autonomous approaches to composite airframes. Science Robotics, 2005, vol. 45, pp. 333-1101.
+[783] T. Avery, I. Kaplan, M. Alvarez, T. Okonkwo. Autonomous approaches to vehicle guidance. AIAA Journal, 2013, vol. 40, pp. 670-1378.
+[784] T. Avery, H. Abara, N. Ahmed, F. Costa. Autonomous approaches to swarm coordination. Proceedings of NeurIPS, 2007, vol. 72, pp. 79-1131.
+[785] T. Avery, K. Johnson, G. Weber, P. O'Brien. Fault-tolerant approaches to propulsion combustion. Proceedings of NeurIPS, 2020, vol. 16, pp. 253-1193.
+[786] T. Avery, C. Dubois, D. Murphy, S. Patel. Reusable approaches to vehicle guidance. Journal of the American Chemical Society, 2024, vol. 98, pp. 142-1567.
+[787] T. Avery, N. Ahmed, C. Dubois, G. Weber. Hypersonic approaches to composite airframes. npj Computational Materials, 2023, vol. 103, pp. 698-1344.
+[788] T. Avery, J. Kim, O. Lindgren, B. Svensson. Autonomous approaches to vehicle guidance. Optica, 2017, vol. 136, pp. 651-1204.
+[789] T. Avery, M. Alvarez, K. Johnson, H. Abara. Lightweight approaches to composite airframes. AIAA Journal, 2007, vol. 123, pp. 501-1250.
+[790] T. Avery, J. Kim, F. Costa, L. Rossi. Lightweight approaches to composite airframes. AIAA Journal, 2007, vol. 62, pp. 304-997.
+[791] T. Avery, N. Ahmed, F. Costa, J. Kim. Hypersonic approaches to composite airframes. Proceedings of NeurIPS, 2007, vol. 59, pp. 9-1188.
+[792] T. Avery, F. Costa, S. Patel, J. Kim. Lightweight approaches to vehicle guidance. ACS Nano, 2014, vol. 45, pp. 512-1002.
+[793] T. Avery, M. Alvarez, N. Ahmed, D. Murphy. Lightweight approaches to vehicle guidance. Proceedings of NeurIPS, 2015, vol. 91, pp. 163-1147.
+[794] T. Avery, P. O'Brien, S. Patel, C. Dubois. Reusable approaches to swarm coordination. Applied Physics Letters, 2025, vol. 100, pp. 710-1755.
+[795] T. Avery, K. Johnson, R. Nakamura, G. Weber. Fault-tolerant approaches to propulsion combustion. Applied Physics Letters, 2014, vol. 82, pp. 701-1583.
+[796] T. Avery, C. Dubois, D. Murphy, R. Nakamura. Hypersonic approaches to vehicle guidance. Physical Review B, 2012, vol. 68, pp. 630-973.
+[797] T. Avery, C. Dubois, O. Lindgren, N. Ahmed. Hypersonic approaches to composite airframes. AIAA Journal, 2012, vol. 55, pp. 870-1003.
+[798] T. Avery, E. Fischer, K. Johnson, L. Rossi. Fault-tolerant approaches to vehicle guidance. ACS Nano, 2019, vol. 111, pp. 423-1515.
+[799] T. Avery, P. O'Brien, T. Okonkwo, J. Kim. Fault-tolerant approaches to composite airframes. Acta Materialia, 2004, vol. 14, pp. 859-1056.
+[800] T. Avery, C. Dubois, V. Sorensen, F. Costa. Reusable approaches to composite airframes. Applied Physics Letters, 2008, vol. 109, pp. 599-1534.
+[801] T. Avery, V. Sorensen, E. Fischer, K. Johnson. Lightweight approaches to composite airframes. npj Computational Materials, 2017, vol. 130, pp. 756-1741.
+[802] T. Avery, A. Novak, V. Sorensen, H. Abara. Lightweight approaches to vehicle guidance. Proceedings of NeurIPS, 2008, vol. 70, pp. 427-1514.
+[803] T. Avery, K. Johnson, O. Lindgren, I. Kaplan. Fault-tolerant approaches to swarm coordination. Nature Communications, 2005, vol. 17, pp. 469-1565.
+[804] T. Avery, B. Svensson, M. Alvarez, G. Weber. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2017, vol. 69, pp. 743-1798.
+[805] T. Avery, H. Abara, A. Novak, F. Costa. Lightweight approaches to propulsion combustion. Physical Review B, 2013, vol. 19, pp. 293-1346.
+[806] T. Avery, K. Johnson, O. Lindgren, N. Ahmed. Reusable approaches to swarm coordination. Optica, 2012, vol. 46, pp. 607-1557.
+[807] T. Avery, A. Novak, K. Johnson, L. Rossi. Lightweight approaches to swarm coordination. Applied Physics Letters, 2010, vol. 32, pp. 841-1109.
+[808] T. Avery, O. Lindgren, E. Fischer, V. Sorensen. Fault-tolerant approaches to vehicle guidance. AIAA Journal, 2022, vol. 57, pp. 462-1018.
+[809] T. Avery, I. Kaplan, T. Okonkwo, C. Dubois. Lightweight approaches to swarm coordination. Nature Communications, 2008, vol. 43, pp. 303-1353.
+[810] T. Avery, L. Rossi, P. O'Brien, S. Patel. Lightweight approaches to swarm coordination. Acta Materialia, 2025, vol. 28, pp. 389-1167.
+[811] T. Avery, N. Ahmed, B. Svensson, M. Alvarez. Autonomous approaches to vehicle guidance. Science Robotics, 2023, vol. 118, pp. 361-1614.
+[812] T. Avery, E. Fischer, R. Nakamura, B. Svensson. Fault-tolerant approaches to composite airframes. ACS Nano, 2011, vol. 74, pp. 411-1183.
+[813] T. Avery, B. Svensson, D. Murphy, E. Fischer. Fault-tolerant approaches to swarm coordination. Acta Materialia, 2024, vol. 66, pp. 757-1064.
+[814] T. Avery, O. Lindgren, L. Rossi, J. Kim. Hypersonic approaches to vehicle guidance. npj Computational Materials, 2021, vol. 140, pp. 280-1083.
+[815] T. Avery, V. Sorensen, O. Lindgren, L. Rossi. Lightweight approaches to composite airframes. ACS Nano, 2007, vol. 118, pp. 734-1388.
+[816] T. Avery, P. O'Brien, T. Okonkwo, R. Nakamura. Reusable approaches to composite airframes. Journal of the American Chemical Society, 2022, vol. 101, pp. 640-1332.
+[817] T. Avery, L. Rossi, F. Costa, K. Johnson. Hypersonic approaches to vehicle guidance. Nature Communications, 2011, vol. 49, pp. 763-1088.
+[818] T. Avery, A. Novak, D. Murphy, H. Abara. Hypersonic approaches to vehicle guidance. npj Computational Materials, 2005, vol. 130, pp. 89-1754.
+[819] T. Avery, L. Rossi, D. Murphy, T. Okonkwo. Hypersonic approaches to propulsion combustion. Physical Review B, 2017, vol. 49, pp. 496-1606.
+[820] T. Avery, T. Okonkwo, O. Lindgren, S. Patel. Fault-tolerant approaches to vehicle guidance. Applied Physics Letters, 2005, vol. 14, pp. 180-1644.
+[821] T. Avery, P. O'Brien, I. Kaplan, F. Costa. Reusable approaches to vehicle guidance. Applied Physics Letters, 2012, vol. 132, pp. 70-1104.
+[822] T. Avery, D. Murphy, V. Sorensen, P. O'Brien. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2013, vol. 60, pp. 126-911.
+[823] T. Avery, P. O'Brien, R. Nakamura, T. Okonkwo. Reusable approaches to vehicle guidance. npj Computational Materials, 2013, vol. 24, pp. 728-1400.
+[824] T. Avery, B. Svensson, G. Weber, J. Kim. Fault-tolerant approaches to composite airframes. Proceedings of NeurIPS, 2017, vol. 100, pp. 622-1436.
+[825] T. Avery, I. Kaplan, K. Johnson, V. Sorensen. Hypersonic approaches to vehicle guidance. Applied Physics Letters, 2005, vol. 52, pp. 161-1135.
+[826] T. Avery, H. Abara, B. Svensson, G. Weber. Autonomous approaches to vehicle guidance. Applied Physics Letters, 2006, vol. 49, pp. 182-1492.
+[827] T. Avery, V. Sorensen, R. Nakamura, G. Weber. Reusable approaches to composite airframes. Physical Review B, 2004, vol. 39, pp. 294-1449.
+[828] T. Avery, O. Lindgren, A. Novak, N. Ahmed. Reusable approaches to vehicle guidance. Nature Communications, 2025, vol. 64, pp. 581-1170.
+[829] T. Avery, T. Okonkwo, C. Dubois, J. Kim. Reusable approaches to propulsion combustion. ACS Nano, 2016, vol. 108, pp. 233-1699.
+[830] T. Avery, V. Sorensen, R. Nakamura, C. Dubois. Autonomous approaches to vehicle guidance. Physical Review B, 2008, vol. 47, pp. 14-944.
+[831] T. Avery, R. Nakamura, E. Fischer, O. Lindgren. Hypersonic approaches to vehicle guidance. Proceedings of NeurIPS, 2013, vol. 16, pp. 540-1735.
+[832] T. Avery, O. Lindgren, L. Rossi, R. Nakamura. Lightweight approaches to swarm coordination. Applied Physics Letters, 2009, vol. 40, pp. 434-1081.
+[833] T. Avery, H. Abara, P. O'Brien, M. Alvarez. Hypersonic approaches to vehicle guidance. Acta Materialia, 2008, vol. 113, pp. 261-1661.
+[834] T. Avery, K. Johnson, O. Lindgren, D. Murphy. Hypersonic approaches to propulsion combustion. Acta Materialia, 2009, vol. 75, pp. 689-954.
+[835] T. Avery, D. Murphy, M. Alvarez, J. Kim. Lightweight approaches to composite airframes. IEEE Journal of Solid-State Circuits, 2008, vol. 116, pp. 164-1102.
+[836] T. Avery, K. Johnson, P. O'Brien, D. Murphy. Reusable approaches to vehicle guidance. Physical Review B, 2023, vol. 105, pp. 38-1155.
+[837] T. Avery, D. Murphy, G. Weber, V. Sorensen. Autonomous approaches to swarm coordination. IEEE Transactions on Signal Processing, 2007, vol. 28, pp. 436-1379.
+[838] T. Avery, M. Alvarez, T. Okonkwo, H. Abara. Autonomous approaches to swarm coordination. Optica, 2004, vol. 39, pp. 80-1514.
+[839] T. Avery, C. Dubois, E. Fischer, L. Rossi. Hypersonic approaches to swarm coordination. Applied Physics Letters, 2011, vol. 46, pp. 863-1103.
+[840] T. Avery, R. Nakamura, N. Ahmed, I. Kaplan. Lightweight approaches to propulsion combustion. Physical Review B, 2025, vol. 102, pp. 68-1446.
+[841] T. Avery, B. Svensson, S. Patel, P. O'Brien. Lightweight approaches to vehicle guidance. IEEE Journal of Solid-State Circuits, 2019, vol. 77, pp. 234-1541.
+[842] T. Avery, M. Alvarez, E. Fischer, K. Johnson. Reusable approaches to composite airframes. Advanced Materials, 2019, vol. 30, pp. 762-1677.
+[843] T. Avery, S. Patel, G. Weber, H. Abara. Autonomous approaches to vehicle guidance. Proceedings of NeurIPS, 2018, vol. 71, pp. 645-1538.
+[844] T. Avery, K. Johnson, P. O'Brien, H. Abara. Lightweight approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2023, vol. 129, pp. 14-1357.
+[845] T. Avery, A. Novak, P. O'Brien, V. Sorensen. Hypersonic approaches to swarm coordination. Applied Physics Letters, 2004, vol. 51, pp. 351-1366.
+[846] T. Avery, V. Sorensen, A. Novak, K. Johnson. Reusable approaches to propulsion combustion. Acta Materialia, 2023, vol. 122, pp. 381-1185.
+[847] T. Avery, H. Abara, N. Ahmed, P. O'Brien. Reusable approaches to composite airframes. IEEE Transactions on Signal Processing, 2018, vol. 36, pp. 248-1372.
+[848] T. Avery, O. Lindgren, D. Murphy, P. O'Brien. Fault-tolerant approaches to propulsion combustion. AIAA Journal, 2008, vol. 100, pp. 1-1485.
+[849] T. Avery, K. Johnson, J. Kim, E. Fischer. Hypersonic approaches to vehicle guidance. Science Robotics, 2011, vol. 79, pp. 381-1780.
+[850] T. Avery, L. Rossi, S. Patel, K. Johnson. Autonomous approaches to propulsion combustion. Advanced Materials, 2019, vol. 133, pp. 357-1161.
+[851] T. Avery, D. Murphy, S. Patel, C. Dubois. Fault-tolerant approaches to vehicle guidance. Journal of the American Chemical Society, 2008, vol. 24, pp. 199-1011.
+[852] T. Avery, G. Weber, R. Nakamura, D. Murphy. Lightweight approaches to propulsion combustion. ACS Nano, 2009, vol. 82, pp. 167-1464.
+[853] T. Avery, J. Kim, O. Lindgren, L. Rossi. Autonomous approaches to vehicle guidance. AIAA Journal, 2010, vol. 129, pp. 112-1768.
+[854] T. Avery, R. Nakamura, K. Johnson, F. Costa. Reusable approaches to composite airframes. Optica, 2007, vol. 42, pp. 646-1374.
+[855] T. Avery, H. Abara, C. Dubois, M. Alvarez. Hypersonic approaches to propulsion combustion. npj Computational Materials, 2006, vol. 46, pp. 809-1758.
+[856] T. Avery, A. Novak, I. Kaplan, H. Abara. Autonomous approaches to swarm coordination. Journal of the American Chemical Society, 2005, vol. 75, pp. 344-930.
+[857] T. Avery, E. Fischer, M. Alvarez, N. Ahmed. Fault-tolerant approaches to swarm coordination. Advanced Materials, 2015, vol. 30, pp. 386-1008.
+[858] T. Avery, R. Nakamura, C. Dubois, L. Rossi. Lightweight approaches to propulsion combustion. Science Robotics, 2008, vol. 57, pp. 470-904.
+[859] T. Avery, B. Svensson, H. Abara, I. Kaplan. Autonomous approaches to swarm coordination. Acta Materialia, 2022, vol. 96, pp. 887-1053.
+[860] T. Avery, K. Johnson, I. Kaplan, A. Novak. Lightweight approaches to composite airframes. Nature Communications, 2004, vol. 113, pp. 511-1374.
+[861] T. Avery, G. Weber, H. Abara, T. Okonkwo. Hypersonic approaches to swarm coordination. Proceedings of NeurIPS, 2006, vol. 73, pp. 118-1227.
+[862] T. Avery, P. O'Brien, F. Costa, M. Alvarez. Hypersonic approaches to propulsion combustion. Nature Communications, 2023, vol. 114, pp. 665-1280.
+[863] T. Avery, V. Sorensen, K. Johnson, R. Nakamura. Reusable approaches to swarm coordination. Journal of the American Chemical Society, 2004, vol. 107, pp. 37-1655.
+[864] T. Avery, K. Johnson, N. Ahmed, R. Nakamura. Hypersonic approaches to composite airframes. Proceedings of NeurIPS, 2009, vol. 51, pp. 660-1333.
+[865] T. Avery, N. Ahmed, A. Novak, P. O'Brien. Lightweight approaches to swarm coordination. Advanced Materials, 2005, vol. 100, pp. 671-1448.
+[866] T. Avery, J. Kim, T. Okonkwo, S. Patel. Autonomous approaches to swarm coordination. npj Computational Materials, 2012, vol. 76, pp. 548-1399.
+[867] T. Avery, I. Kaplan, A. Novak, E. Fischer. Fault-tolerant approaches to composite airframes. Applied Physics Letters, 2020, vol. 103, pp. 736-1403.
+[868] T. Avery, R. Nakamura, P. O'Brien, A. Novak. Autonomous approaches to swarm coordination. IEEE Journal of Solid-State Circuits, 2013, vol. 42, pp. 201-1136.
+[869] T. Avery, N. Ahmed, A. Novak, J. Kim. Lightweight approaches to propulsion combustion. IEEE Transactions on Signal Processing, 2023, vol. 32, pp. 160-1713.
+[870] T. Avery, H. Abara, K. Johnson, I. Kaplan. Autonomous approaches to propulsion combustion. Science Robotics, 2021, vol. 98, pp. 515-1250.
+[871] T. Avery, G. Weber, H. Abara, I. Kaplan. Reusable approaches to swarm coordination. Optica, 2014, vol. 118, pp. 818-1706.
+[872] T. Avery, O. Lindgren, J. Kim, K. Johnson. Autonomous approaches to propulsion combustion. Applied Physics Letters, 2007, vol. 85, pp. 589-1372.
+[873] T. Avery, N. Ahmed, E. Fischer, O. Lindgren. Hypersonic approaches to composite airframes. Journal of the American Chemical Society, 2021, vol. 41, pp. 191-1059.
+[874] T. Avery, M. Alvarez, T. Okonkwo, P. O'Brien. Autonomous approaches to composite airframes. Advanced Materials, 2011, vol. 112, pp. 688-929.
+[875] T. Avery, D. Murphy, N. Ahmed, K. Johnson. Autonomous approaches to composite airframes. Journal of the American Chemical Society, 2006, vol. 93, pp. 40-1776.
+[876] T. Avery, O. Lindgren, N. Ahmed, S. Patel. Fault-tolerant approaches to composite airframes. Advanced Materials, 2023, vol. 64, pp. 69-1050.
+[877] T. Avery, T. Okonkwo, O. Lindgren, H. Abara. Hypersonic approaches to swarm coordination. npj Computational Materials, 2016, vol. 57, pp. 408-1760.
+[878] T. Avery, J. Kim, T. Okonkwo, S. Patel. Lightweight approaches to composite airframes. Optica, 2021, vol. 114, pp. 813-1043.
+[879] T. Avery, S. Patel, A. Novak, K. Johnson. Reusable approaches to propulsion combustion. Acta Materialia, 2006, vol. 132, pp. 157-1745.
+[880] T. Avery, J. Kim, R. Nakamura, H. Abara. Reusable approaches to swarm coordination. ACS Nano, 2011, vol. 20, pp. 538-1562.
+[881] T. Avery, L. Rossi, T. Okonkwo, D. Murphy. Autonomous approaches to composite airframes. Nature Communications, 2012, vol. 62, pp. 25-1062.
+[882] T. Avery, O. Lindgren, P. O'Brien, L. Rossi. Hypersonic approaches to vehicle guidance. npj Computational Materials, 2015, vol. 80, pp. 400-1176.
+[883] T. Avery, F. Costa, O. Lindgren, H. Abara. Lightweight approaches to composite airframes. Nature Communications, 2014, vol. 89, pp. 140-1179.
+[884] T. Avery, O. Lindgren, B. Svensson, H. Abara. Autonomous approaches to propulsion combustion. Nature Communications, 2008, vol. 104, pp. 528-1064.
+[885] T. Avery, S. Patel, A. Novak, B. Svensson. Lightweight approaches to composite airframes. IEEE Transactions on Signal Processing, 2013, vol. 80, pp. 567-1107.

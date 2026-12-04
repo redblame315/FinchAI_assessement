@@ -1,0 +1,10 @@
+Document type: paper
+Title: Fault-tolerant approaches to composite airframes
+Venue: IEEE Transactions on Signal Processing
+Published: 2023-06-21
+Authors: E. Petrova^1, G. Weber^2
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 Chair of Aerodynamics, Technical University of Munich, Garching, Germany
+Abstract: We report fault-tolerant approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303. Additional support came from the Deutsche Forschungsgemeinschaft (project 442183076).

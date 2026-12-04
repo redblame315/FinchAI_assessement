@@ -1,0 +1,10 @@
+Document type: paper
+Title: Engineered approaches to drug delivery
+Venue: Acta Materialia
+Published: 2025-05-15
+Authors: A. Bello^1, K. Johnson^2
+Affiliations:
+1 Department of Bioengineering, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report engineered approaches to biosensors, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2143612.

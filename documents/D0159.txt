@@ -1,0 +1,2 @@
+Document type: bio
+Fatima Haddad is a Professor in the Department of Computer Science at Georgia Institute of Technology. Dr. Haddad works on federated learning on edge devices and graph neural network training. 

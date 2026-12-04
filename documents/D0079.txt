@@ -1,0 +1,10 @@
+Document type: paper
+Title: Fault-tolerant approaches to vehicle guidance
+Venue: Optica
+Published: 2024-03-04
+Authors: I. Haugen^1, B. Svensson^2
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report reusable approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

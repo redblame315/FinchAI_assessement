@@ -1,0 +1,10 @@
+Document type: paper
+Title: Self-healing approaches to solid electrolytes
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2025-05-13
+Authors: W. Chen^1, B. Svensson^2, V. Sorensen^1
+Affiliations:
+1 Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report self-healing approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2112169.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: Human-aware approaches to motion planning
+Venue: Science Robotics
+Published: 2023-03-26
+Authors: A. Mehta^1, C. Dubois^2, S. Patel^3
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report legged approaches to manipulation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.

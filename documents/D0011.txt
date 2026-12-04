@@ -1,0 +1,11 @@
+Document type: paper
+Title: Fault-tolerant approaches to propulsion combustion
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-11-17
+Authors: B. Carter^1, E. Fischer^2, O. Lindgren^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report autonomous approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

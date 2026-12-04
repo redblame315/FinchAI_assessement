@@ -1,0 +1,11 @@
+Document type: paper
+Title: Topological approaches to excitations in frustrated lattices
+Venue: ACS Nano
+Received: 2022-10-04
+Published: 2023-02-20
+Authors: L. Zhou^1,2
+Affiliations:
+1 Department of Physics and Astronomy, University of Texas at Austin, Austin, TX, USA
+2 Department of Physics, HKUST, Clear Water Bay, Kowloon, Hong Kong
+Abstract: We report spin-resolved approaches to excitations in frustrated lattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2166107.

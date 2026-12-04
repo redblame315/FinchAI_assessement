@@ -1,0 +1,11 @@
+Document type: paper
+Title: Human-aware approaches to visual servoing
+Venue: Physical Review B
+Published: 2023-09-06
+Authors: A. Mehta^1, O. Lindgren^2, J. Kim^3
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report compliant approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Correlated approaches to excitations in frustrated lattices
+Venue: Physical Review B
+Published: 2025-02-11
+Authors: H. Kowalski^1, J. Kim^2
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+Abstract: We report ultrafast approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

@@ -1,0 +1,2 @@
+Document type: bio
+Jun Li is a Professor in the Department of Computer Science at University of Michigan. Dr. Li works on graph neural network training and program synthesis. 

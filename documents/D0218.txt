@@ -1,0 +1,10 @@
+Document type: paper
+Title: Learning-based approaches to locomotion
+Venue: Journal of the American Chemical Society
+Published: 2024-03-06
+Authors: G. Holloway^1, O. Lindgren^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report human-aware approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

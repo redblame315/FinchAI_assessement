@@ -1,0 +1,10 @@
+Document type: paper
+Title: Private approaches to program synthesis
+Venue: AIAA Journal
+Published: 2025-04-20
+Authors: S. Osei^1, B. Svensson^1, E. Fischer^2
+Affiliations:
+1 Department of Computer Science, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report verifiable approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1915606.

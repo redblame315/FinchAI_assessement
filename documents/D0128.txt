@@ -1,0 +1,11 @@
+Document type: paper
+Title: Implantable approaches to biosensors
+Venue: Advanced Materials
+Published: 2024-08-25
+Authors: A. Bello^1, P. O'Brien^2, K. Johnson^3
+Affiliations:
+1 Department of Bioengineering, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+3 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report microfluidic approaches to neural interfaces, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2143612.

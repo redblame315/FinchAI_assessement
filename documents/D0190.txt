@@ -1,0 +1,10 @@
+Document type: paper
+Title: Photocatalytic approaches to polymer upcycling
+Venue: Proceedings of NeurIPS
+Published: 2024-11-26
+Authors: R. Delgado^1, R. Nakamura^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report selective approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

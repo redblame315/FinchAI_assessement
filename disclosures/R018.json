@@ -1,0 +1,26 @@
+{
+  "researcher_id": "R018",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "Rutgers University",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "ECCS-2143612",
+      "title": "Wearable approaches to tissue scaffolds",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

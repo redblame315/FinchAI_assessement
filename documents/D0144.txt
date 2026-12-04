@@ -1,0 +1,9 @@
+Document type: paper
+Title: Lightweight approaches to propulsion combustion
+Venue: Advanced Materials
+Published: 2022-11-18
+Authors: I. Haugen^1
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+Abstract: We report reusable approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700. I. H. was supported by the Recruitment Program of Global Experts.

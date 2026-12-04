@@ -1,0 +1,10 @@
+Document type: paper
+Title: Private approaches to federated learning on edge devices
+Venue: Proceedings of NeurIPS
+Published: 2022-02-24
+Authors: F. Haddad^1, H. Abara^2, M. Alvarez^1
+Affiliations:
+1 Department of Computer Science, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report robust approaches to graph neural network training, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2034612.

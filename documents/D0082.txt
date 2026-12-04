@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to metal-organic frameworks
+Venue: Journal of the American Chemical Society
+Published: 2022-07-13
+Authors: R. Delgado^1, H. Abara^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report photocatalytic approaches to c-h activation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

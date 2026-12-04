@@ -1,0 +1,18 @@
+Document type: cv
+Curriculum Vitae: Samuel Osei
+Department of Computer Science, University of Wisconsin-Madison
+
+Appointments
+2014-present  Professor, University of Wisconsin-Madison
+
+Funding
+National Science Foundation CHE-1915606, 2021-2025
+
+Selected Publications
+[1] Distributed approaches to query optimization for streaming data (2024)
+[2] Verifiable approaches to query optimization for streaming data (2024)
+[3] Private approaches to program synthesis (2025)
+[4] Distributed approaches to federated learning on edge devices (2024)
+[5] Efficient approaches to query optimization for streaming data (2022)
+[6] Robust approaches to query optimization for streaming data (2023)
+[7] Verifiable approaches to federated learning on edge devices (2025)

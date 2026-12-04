@@ -1,0 +1,18 @@
+Document type: cv
+Curriculum Vitae: Liang Zhou
+Department of Physics and Astronomy, University of Texas at Austin
+
+Appointments
+2014-present  Professor, University of Texas at Austin
+
+Funding
+National Science Foundation CNS-2166107, 2021-2025
+
+Selected Publications
+[1] Ultrafast approaches to coherence in trapped-ion arrays (2022)
+[2] Spin-resolved approaches to transport in moire superlattices (2024)
+[3] Quantum approaches to transport in moire superlattices (2024)
+[4] Spin-resolved approaches to excitations in frustrated lattices (2024)
+[5] Correlated approaches to excitations in frustrated lattices (2025)
+[6] Quantum approaches to excitations in frustrated lattices (2023)
+[7] Topological approaches to excitations in frustrated lattices (2023)

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Photocatalytic approaches to metal-organic frameworks
+Venue: Journal of the American Chemical Society
+Published: 2023-10-01
+Authors: R. Moreno^1, B. Svensson^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+Abstract: We report asymmetric approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2084714.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: Hypersonic approaches to vehicle guidance
+Venue: Physical Review B
+Published: 2023-09-12
+Authors: T. Avery^1, O. Lindgren^2, G. Weber^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report lightweight approaches to propulsion combustion, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2236642.

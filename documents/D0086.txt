@@ -1,0 +1,10 @@
+Document type: paper
+Title: Wearable approaches to tissue scaffolds
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2025-04-03
+Authors: A. Bello^1, B. Svensson^2
+Affiliations:
+1 Department of Bioengineering, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report microfluidic approaches to drug delivery, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2143612.

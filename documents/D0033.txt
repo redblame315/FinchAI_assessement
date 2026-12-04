@@ -1,0 +1,21 @@
+Document type: cv
+Curriculum Vitae: Grace Holloway
+Robotics Institute, University of Minnesota
+
+Appointments
+2014-present  Professor, University of Minnesota
+
+Funding
+National Science Foundation IIS-2388064, 2021-2025
+
+Selected Publications
+[1] Legged approaches to locomotion (2024)
+[2] Human-aware approaches to visual servoing (2024)
+[3] Compliant approaches to visual servoing (2023)
+[4] Learning-based approaches to locomotion (2024)
+[5] Learning-based approaches to motion planning (2023)
+[6] Legged approaches to visual servoing (2024)
+[7] Human-aware approaches to visual servoing (2024)
+[8] Multi-agent approaches to visual servoing (2023)
+[9] Compliant approaches to motion planning (2024)
+[10] Learning-based approaches to motion planning (2023)

@@ -1,0 +1,9 @@
+Document type: paper
+Title: Radiation-hardened approaches to mmWave transceivers
+Venue: npj Computational Materials
+Published: 2024-07-20
+Authors: M. Bell^1, O. Lindgren^1
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Wisconsin-Madison, Madison, WI, USA
+Abstract: We report wideband approaches to analog in-memory computing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-1932409.

@@ -1,0 +1,943 @@
+Document type: cv
+Curriculum Vitae: Nora Fitzgerald
+Department of Bioengineering, University of California San Diego
+
+Appointments
+2014-present  Professor, University of California San Diego
+
+Funding
+National Science Foundation IIS-2241474, 2021-2025
+
+Selected Publications
+[1] Wearable approaches to biosensors (2022)
+[2] Microfluidic approaches to tissue scaffolds (2024)
+[3] Implantable approaches to tissue scaffolds (2022)
+[4] Microfluidic approaches to tissue scaffolds (2023)
+[5] Wearable approaches to tissue scaffolds (2024)
+[6] Wearable approaches to tissue scaffolds (2023)
+
+Complete Publication List
+[7] N. Fitzgerald, E. Fischer, M. Alvarez, C. Dubois. Implantable approaches to drug delivery. ACS Nano, 2006, vol. 36, pp. 705-1071.
+[8] N. Fitzgerald, P. O'Brien, C. Dubois, F. Costa. Implantable approaches to drug delivery. Optica, 2011, vol. 39, pp. 485-1311.
+[9] N. Fitzgerald, N. Ahmed, J. Kim, F. Costa. Wearable approaches to neural interfaces. ACS Nano, 2023, vol. 24, pp. 234-1516.
+[10] N. Fitzgerald, F. Costa, O. Lindgren, I. Kaplan. Microfluidic approaches to tissue scaffolds. Journal of the American Chemical Society, 2014, vol. 114, pp. 563-1653.
+[11] N. Fitzgerald, F. Costa, M. Alvarez, J. Kim. Microfluidic approaches to neural interfaces. npj Computational Materials, 2015, vol. 36, pp. 54-1229.
+[12] N. Fitzgerald, C. Dubois, N. Ahmed, S. Patel. Implantable approaches to neural interfaces. Physical Review B, 2011, vol. 70, pp. 841-1355.
+[13] N. Fitzgerald, M. Alvarez, G. Weber, O. Lindgren. Implantable approaches to biosensors. Applied Physics Letters, 2006, vol. 126, pp. 855-1457.
+[14] N. Fitzgerald, O. Lindgren, A. Novak, D. Murphy. Microfluidic approaches to neural interfaces. Physical Review B, 2004, vol. 21, pp. 205-954.
+[15] N. Fitzgerald, N. Ahmed, I. Kaplan, B. Svensson. Implantable approaches to neural interfaces. Acta Materialia, 2016, vol. 119, pp. 189-1685.
+[16] N. Fitzgerald, E. Fischer, S. Patel, C. Dubois. Implantable approaches to neural interfaces. Journal of the American Chemical Society, 2014, vol. 72, pp. 706-1354.
+[17] N. Fitzgerald, L. Rossi, E. Fischer, D. Murphy. Microfluidic approaches to tissue scaffolds. Optica, 2021, vol. 56, pp. 253-1355.
+[18] N. Fitzgerald, E. Fischer, A. Novak, M. Alvarez. Microfluidic approaches to neural interfaces. Nature Communications, 2011, vol. 45, pp. 898-1534.
+[19] N. Fitzgerald, K. Johnson, M. Alvarez, N. Ahmed. Engineered approaches to neural interfaces. Acta Materialia, 2004, vol. 111, pp. 745-1016.
+[20] N. Fitzgerald, M. Alvarez, V. Sorensen, P. O'Brien. Engineered approaches to biosensors. Advanced Materials, 2022, vol. 84, pp. 835-1734.
+[21] N. Fitzgerald, T. Okonkwo, H. Abara, S. Patel. Implantable approaches to drug delivery. Advanced Materials, 2009, vol. 91, pp. 860-945.
+[22] N. Fitzgerald, R. Nakamura, G. Weber, N. Ahmed. Microfluidic approaches to neural interfaces. ACS Nano, 2013, vol. 14, pp. 267-993.
+[23] N. Fitzgerald, D. Murphy, V. Sorensen, K. Johnson. Engineered approaches to biosensors. Acta Materialia, 2014, vol. 131, pp. 496-1600.
+[24] N. Fitzgerald, C. Dubois, K. Johnson, M. Alvarez. Biodegradable approaches to neural interfaces. npj Computational Materials, 2006, vol. 110, pp. 68-1238.
+[25] N. Fitzgerald, I. Kaplan, N. Ahmed, J. Kim. Microfluidic approaches to drug delivery. Applied Physics Letters, 2010, vol. 135, pp. 399-1278.
+[26] N. Fitzgerald, H. Abara, T. Okonkwo, A. Novak. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2023, vol. 81, pp. 522-1479.
+[27] N. Fitzgerald, B. Svensson, R. Nakamura, V. Sorensen. Implantable approaches to biosensors. Acta Materialia, 2022, vol. 14, pp. 884-1568.
+[28] N. Fitzgerald, I. Kaplan, V. Sorensen, L. Rossi. Biodegradable approaches to tissue scaffolds. ACS Nano, 2015, vol. 96, pp. 707-1031.
+[29] N. Fitzgerald, K. Johnson, D. Murphy, F. Costa. Engineered approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2020, vol. 10, pp. 6-1242.
+[30] N. Fitzgerald, T. Okonkwo, N. Ahmed, J. Kim. Microfluidic approaches to tissue scaffolds. AIAA Journal, 2023, vol. 122, pp. 63-1258.
+[31] N. Fitzgerald, S. Patel, A. Novak, T. Okonkwo. Engineered approaches to biosensors. Acta Materialia, 2022, vol. 73, pp. 612-1198.
+[32] N. Fitzgerald, J. Kim, P. O'Brien, H. Abara. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2024, vol. 48, pp. 116-1533.
+[33] N. Fitzgerald, M. Alvarez, B. Svensson, L. Rossi. Engineered approaches to neural interfaces. Nature Communications, 2010, vol. 104, pp. 801-1747.
+[34] N. Fitzgerald, L. Rossi, M. Alvarez, H. Abara. Biodegradable approaches to tissue scaffolds. Applied Physics Letters, 2007, vol. 126, pp. 272-952.
+[35] N. Fitzgerald, B. Svensson, L. Rossi, H. Abara. Biodegradable approaches to tissue scaffolds. Advanced Materials, 2008, vol. 62, pp. 538-1031.
+[36] N. Fitzgerald, E. Fischer, P. O'Brien, J. Kim. Microfluidic approaches to biosensors. Science Robotics, 2011, vol. 51, pp. 743-962.
+[37] N. Fitzgerald, R. Nakamura, K. Johnson, D. Murphy. Engineered approaches to drug delivery. npj Computational Materials, 2017, vol. 92, pp. 485-1626.
+[38] N. Fitzgerald, V. Sorensen, G. Weber, O. Lindgren. Microfluidic approaches to neural interfaces. Nature Communications, 2008, vol. 63, pp. 779-996.
+[39] N. Fitzgerald, I. Kaplan, V. Sorensen, B. Svensson. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2021, vol. 138, pp. 888-1539.
+[40] N. Fitzgerald, C. Dubois, S. Patel, P. O'Brien. Microfluidic approaches to biosensors. Advanced Materials, 2023, vol. 41, pp. 833-1473.
+[41] N. Fitzgerald, B. Svensson, T. Okonkwo, M. Alvarez. Engineered approaches to biosensors. Advanced Materials, 2025, vol. 95, pp. 307-1605.
+[42] N. Fitzgerald, D. Murphy, S. Patel, A. Novak. Wearable approaches to biosensors. npj Computational Materials, 2022, vol. 38, pp. 733-1419.
+[43] N. Fitzgerald, J. Kim, V. Sorensen, P. O'Brien. Microfluidic approaches to neural interfaces. Nature Communications, 2011, vol. 67, pp. 757-1561.
+[44] N. Fitzgerald, S. Patel, V. Sorensen, B. Svensson. Implantable approaches to biosensors. Physical Review B, 2011, vol. 31, pp. 296-1087.
+[45] N. Fitzgerald, S. Patel, V. Sorensen, N. Ahmed. Wearable approaches to neural interfaces. Acta Materialia, 2025, vol. 107, pp. 852-928.
+[46] N. Fitzgerald, S. Patel, P. O'Brien, B. Svensson. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2007, vol. 135, pp. 861-1698.
+[47] N. Fitzgerald, D. Murphy, O. Lindgren, A. Novak. Implantable approaches to biosensors. IEEE Transactions on Signal Processing, 2019, vol. 66, pp. 47-1379.
+[48] N. Fitzgerald, N. Ahmed, K. Johnson, V. Sorensen. Wearable approaches to drug delivery. Science Robotics, 2020, vol. 133, pp. 137-1665.
+[49] N. Fitzgerald, J. Kim, L. Rossi, M. Alvarez. Biodegradable approaches to drug delivery. Science Robotics, 2018, vol. 28, pp. 518-1522.
+[50] N. Fitzgerald, D. Murphy, G. Weber, N. Ahmed. Microfluidic approaches to neural interfaces. AIAA Journal, 2004, vol. 57, pp. 384-1410.
+[51] N. Fitzgerald, V. Sorensen, T. Okonkwo, O. Lindgren. Biodegradable approaches to tissue scaffolds. Journal of the American Chemical Society, 2024, vol. 83, pp. 271-936.
+[52] N. Fitzgerald, O. Lindgren, N. Ahmed, H. Abara. Engineered approaches to drug delivery. Nature Communications, 2017, vol. 50, pp. 252-1740.
+[53] N. Fitzgerald, B. Svensson, D. Murphy, A. Novak. Implantable approaches to neural interfaces. Optica, 2007, vol. 12, pp. 757-1070.
+[54] N. Fitzgerald, S. Patel, T. Okonkwo, N. Ahmed. Wearable approaches to drug delivery. Advanced Materials, 2008, vol. 50, pp. 272-1634.
+[55] N. Fitzgerald, J. Kim, N. Ahmed, D. Murphy. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2019, vol. 78, pp. 512-1564.
+[56] N. Fitzgerald, B. Svensson, L. Rossi, O. Lindgren. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2012, vol. 21, pp. 291-1508.
+[57] N. Fitzgerald, O. Lindgren, A. Novak, N. Ahmed. Engineered approaches to biosensors. IEEE Journal of Solid-State Circuits, 2007, vol. 81, pp. 862-1480.
+[58] N. Fitzgerald, P. O'Brien, B. Svensson, J. Kim. Biodegradable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2023, vol. 137, pp. 562-1754.
+[59] N. Fitzgerald, C. Dubois, E. Fischer, V. Sorensen. Biodegradable approaches to drug delivery. Science Robotics, 2010, vol. 33, pp. 766-998.
+[60] N. Fitzgerald, B. Svensson, H. Abara, V. Sorensen. Implantable approaches to biosensors. Optica, 2017, vol. 135, pp. 90-951.
+[61] N. Fitzgerald, N. Ahmed, V. Sorensen, M. Alvarez. Wearable approaches to biosensors. Applied Physics Letters, 2014, vol. 50, pp. 261-1369.
+[62] N. Fitzgerald, F. Costa, N. Ahmed, V. Sorensen. Engineered approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2012, vol. 132, pp. 885-1028.
+[63] N. Fitzgerald, H. Abara, O. Lindgren, G. Weber. Implantable approaches to drug delivery. AIAA Journal, 2017, vol. 35, pp. 527-993.
+[64] N. Fitzgerald, S. Patel, M. Alvarez, N. Ahmed. Microfluidic approaches to drug delivery. Applied Physics Letters, 2022, vol. 103, pp. 243-1191.
+[65] N. Fitzgerald, A. Novak, S. Patel, C. Dubois. Implantable approaches to drug delivery. ACS Nano, 2018, vol. 89, pp. 235-1210.
+[66] N. Fitzgerald, A. Novak, T. Okonkwo, M. Alvarez. Microfluidic approaches to biosensors. npj Computational Materials, 2005, vol. 73, pp. 189-959.
+[67] N. Fitzgerald, R. Nakamura, S. Patel, V. Sorensen. Microfluidic approaches to drug delivery. Physical Review B, 2004, vol. 52, pp. 799-1658.
+[68] N. Fitzgerald, O. Lindgren, D. Murphy, K. Johnson. Biodegradable approaches to neural interfaces. Science Robotics, 2017, vol. 91, pp. 27-976.
+[69] N. Fitzgerald, L. Rossi, O. Lindgren, P. O'Brien. Biodegradable approaches to biosensors. npj Computational Materials, 2005, vol. 140, pp. 404-1016.
+[70] N. Fitzgerald, D. Murphy, K. Johnson, V. Sorensen. Engineered approaches to drug delivery. ACS Nano, 2011, vol. 81, pp. 666-1034.
+[71] N. Fitzgerald, D. Murphy, N. Ahmed, A. Novak. Biodegradable approaches to biosensors. Physical Review B, 2007, vol. 111, pp. 686-988.
+[72] N. Fitzgerald, V. Sorensen, B. Svensson, P. O'Brien. Biodegradable approaches to drug delivery. IEEE Transactions on Signal Processing, 2006, vol. 39, pp. 220-1648.
+[73] N. Fitzgerald, L. Rossi, P. O'Brien, C. Dubois. Microfluidic approaches to biosensors. IEEE Journal of Solid-State Circuits, 2014, vol. 108, pp. 671-936.
+[74] N. Fitzgerald, I. Kaplan, V. Sorensen, T. Okonkwo. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2024, vol. 94, pp. 528-1640.
+[75] N. Fitzgerald, F. Costa, A. Novak, G. Weber. Implantable approaches to neural interfaces. Applied Physics Letters, 2020, vol. 58, pp. 610-1294.
+[76] N. Fitzgerald, D. Murphy, J. Kim, N. Ahmed. Engineered approaches to drug delivery. Science Robotics, 2014, vol. 103, pp. 865-1324.
+[77] N. Fitzgerald, H. Abara, J. Kim, P. O'Brien. Engineered approaches to drug delivery. Science Robotics, 2018, vol. 137, pp. 378-1110.
+[78] N. Fitzgerald, D. Murphy, L. Rossi, N. Ahmed. Microfluidic approaches to neural interfaces. Proceedings of NeurIPS, 2021, vol. 140, pp. 236-1037.
+[79] N. Fitzgerald, N. Ahmed, F. Costa, S. Patel. Wearable approaches to drug delivery. ACS Nano, 2024, vol. 113, pp. 651-1467.
+[80] N. Fitzgerald, C. Dubois, V. Sorensen, O. Lindgren. Biodegradable approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2017, vol. 77, pp. 346-1496.
+[81] N. Fitzgerald, G. Weber, H. Abara, B. Svensson. Implantable approaches to drug delivery. Applied Physics Letters, 2009, vol. 52, pp. 895-1668.
+[82] N. Fitzgerald, S. Patel, B. Svensson, G. Weber. Biodegradable approaches to neural interfaces. AIAA Journal, 2006, vol. 96, pp. 787-1601.
+[83] N. Fitzgerald, T. Okonkwo, G. Weber, N. Ahmed. Engineered approaches to tissue scaffolds. Proceedings of NeurIPS, 2012, vol. 54, pp. 689-940.
+[84] N. Fitzgerald, T. Okonkwo, I. Kaplan, L. Rossi. Wearable approaches to biosensors. Journal of the American Chemical Society, 2011, vol. 104, pp. 418-1294.
+[85] N. Fitzgerald, L. Rossi, C. Dubois, O. Lindgren. Engineered approaches to drug delivery. npj Computational Materials, 2006, vol. 105, pp. 767-1655.
+[86] N. Fitzgerald, I. Kaplan, G. Weber, P. O'Brien. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2017, vol. 17, pp. 747-1653.
+[87] N. Fitzgerald, R. Nakamura, A. Novak, P. O'Brien. Biodegradable approaches to tissue scaffolds. Proceedings of NeurIPS, 2016, vol. 15, pp. 113-1303.
+[88] N. Fitzgerald, G. Weber, S. Patel, N. Ahmed. Microfluidic approaches to biosensors. Optica, 2006, vol. 89, pp. 37-1502.
+[89] N. Fitzgerald, K. Johnson, J. Kim, C. Dubois. Engineered approaches to tissue scaffolds. ACS Nano, 2011, vol. 138, pp. 701-1613.
+[90] N. Fitzgerald, B. Svensson, M. Alvarez, V. Sorensen. Implantable approaches to biosensors. npj Computational Materials, 2021, vol. 65, pp. 243-1783.
+[91] N. Fitzgerald, O. Lindgren, K. Johnson, M. Alvarez. Implantable approaches to biosensors. npj Computational Materials, 2017, vol. 126, pp. 508-1234.
+[92] N. Fitzgerald, H. Abara, M. Alvarez, D. Murphy. Engineered approaches to drug delivery. Nature Communications, 2017, vol. 71, pp. 502-1345.
+[93] N. Fitzgerald, T. Okonkwo, K. Johnson, C. Dubois. Implantable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2018, vol. 95, pp. 623-991.
+[94] N. Fitzgerald, B. Svensson, F. Costa, T. Okonkwo. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2024, vol. 109, pp. 840-1288.
+[95] N. Fitzgerald, F. Costa, I. Kaplan, S. Patel. Implantable approaches to drug delivery. Optica, 2014, vol. 86, pp. 269-1019.
+[96] N. Fitzgerald, L. Rossi, C. Dubois, B. Svensson. Implantable approaches to drug delivery. Nature Communications, 2008, vol. 95, pp. 427-938.
+[97] N. Fitzgerald, O. Lindgren, G. Weber, S. Patel. Biodegradable approaches to drug delivery. Proceedings of NeurIPS, 2019, vol. 81, pp. 24-1783.
+[98] N. Fitzgerald, O. Lindgren, K. Johnson, R. Nakamura. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2011, vol. 62, pp. 490-1165.
+[99] N. Fitzgerald, O. Lindgren, J. Kim, F. Costa. Microfluidic approaches to biosensors. AIAA Journal, 2023, vol. 78, pp. 877-1752.
+[100] N. Fitzgerald, D. Murphy, S. Patel, P. O'Brien. Engineered approaches to drug delivery. Proceedings of NeurIPS, 2021, vol. 19, pp. 397-1051.
+[101] N. Fitzgerald, D. Murphy, K. Johnson, H. Abara. Biodegradable approaches to neural interfaces. npj Computational Materials, 2004, vol. 68, pp. 610-1508.
+[102] N. Fitzgerald, J. Kim, S. Patel, L. Rossi. Implantable approaches to biosensors. Proceedings of NeurIPS, 2005, vol. 116, pp. 772-1041.
+[103] N. Fitzgerald, P. O'Brien, F. Costa, D. Murphy. Microfluidic approaches to biosensors. Acta Materialia, 2015, vol. 122, pp. 139-1237.
+[104] N. Fitzgerald, N. Ahmed, M. Alvarez, R. Nakamura. Implantable approaches to tissue scaffolds. Advanced Materials, 2009, vol. 129, pp. 799-1384.
+[105] N. Fitzgerald, A. Novak, J. Kim, L. Rossi. Engineered approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2015, vol. 64, pp. 217-1669.
+[106] N. Fitzgerald, G. Weber, L. Rossi, C. Dubois. Biodegradable approaches to tissue scaffolds. Proceedings of NeurIPS, 2021, vol. 121, pp. 277-1266.
+[107] N. Fitzgerald, N. Ahmed, T. Okonkwo, A. Novak. Implantable approaches to drug delivery. Science Robotics, 2005, vol. 33, pp. 504-1468.
+[108] N. Fitzgerald, C. Dubois, M. Alvarez, K. Johnson. Wearable approaches to drug delivery. AIAA Journal, 2005, vol. 50, pp. 670-1565.
+[109] N. Fitzgerald, V. Sorensen, R. Nakamura, A. Novak. Wearable approaches to tissue scaffolds. Optica, 2014, vol. 57, pp. 406-1639.
+[110] N. Fitzgerald, O. Lindgren, D. Murphy, M. Alvarez. Engineered approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2006, vol. 102, pp. 342-1646.
+[111] N. Fitzgerald, F. Costa, L. Rossi, K. Johnson. Engineered approaches to neural interfaces. IEEE Transactions on Signal Processing, 2015, vol. 46, pp. 173-1447.
+[112] N. Fitzgerald, H. Abara, N. Ahmed, K. Johnson. Microfluidic approaches to neural interfaces. Science Robotics, 2006, vol. 12, pp. 652-1482.
+[113] N. Fitzgerald, M. Alvarez, G. Weber, E. Fischer. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2016, vol. 123, pp. 794-1677.
+[114] N. Fitzgerald, N. Ahmed, M. Alvarez, O. Lindgren. Wearable approaches to biosensors. npj Computational Materials, 2007, vol. 77, pp. 503-1375.
+[115] N. Fitzgerald, H. Abara, T. Okonkwo, O. Lindgren. Wearable approaches to biosensors. Optica, 2004, vol. 11, pp. 767-1429.
+[116] N. Fitzgerald, V. Sorensen, P. O'Brien, L. Rossi. Biodegradable approaches to tissue scaffolds. ACS Nano, 2018, vol. 77, pp. 501-1077.
+[117] N. Fitzgerald, A. Novak, V. Sorensen, S. Patel. Engineered approaches to biosensors. ACS Nano, 2010, vol. 11, pp. 325-1368.
+[118] N. Fitzgerald, I. Kaplan, V. Sorensen, O. Lindgren. Wearable approaches to tissue scaffolds. Optica, 2019, vol. 95, pp. 142-1495.
+[119] N. Fitzgerald, A. Novak, F. Costa, T. Okonkwo. Biodegradable approaches to tissue scaffolds. Physical Review B, 2009, vol. 74, pp. 631-1757.
+[120] N. Fitzgerald, F. Costa, D. Murphy, G. Weber. Biodegradable approaches to drug delivery. Optica, 2022, vol. 61, pp. 270-1068.
+[121] N. Fitzgerald, F. Costa, A. Novak, V. Sorensen. Engineered approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2021, vol. 39, pp. 111-1041.
+[122] N. Fitzgerald, C. Dubois, L. Rossi, R. Nakamura. Implantable approaches to biosensors. Advanced Materials, 2006, vol. 77, pp. 260-1245.
+[123] N. Fitzgerald, J. Kim, G. Weber, M. Alvarez. Wearable approaches to drug delivery. Science Robotics, 2024, vol. 35, pp. 94-1311.
+[124] N. Fitzgerald, J. Kim, M. Alvarez, I. Kaplan. Biodegradable approaches to neural interfaces. Science Robotics, 2019, vol. 118, pp. 712-1619.
+[125] N. Fitzgerald, A. Novak, T. Okonkwo, B. Svensson. Microfluidic approaches to neural interfaces. Advanced Materials, 2008, vol. 107, pp. 648-1705.
+[126] N. Fitzgerald, V. Sorensen, K. Johnson, M. Alvarez. Engineered approaches to neural interfaces. Physical Review B, 2011, vol. 65, pp. 479-1428.
+[127] N. Fitzgerald, P. O'Brien, V. Sorensen, B. Svensson. Wearable approaches to neural interfaces. Nature Communications, 2013, vol. 80, pp. 702-1574.
+[128] N. Fitzgerald, C. Dubois, P. O'Brien, F. Costa. Wearable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2012, vol. 82, pp. 91-1031.
+[129] N. Fitzgerald, C. Dubois, H. Abara, V. Sorensen. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2020, vol. 36, pp. 386-1218.
+[130] N. Fitzgerald, M. Alvarez, S. Patel, V. Sorensen. Wearable approaches to biosensors. IEEE Transactions on Signal Processing, 2017, vol. 43, pp. 561-1781.
+[131] N. Fitzgerald, R. Nakamura, M. Alvarez, G. Weber. Implantable approaches to drug delivery. Advanced Materials, 2024, vol. 12, pp. 575-1642.
+[132] N. Fitzgerald, V. Sorensen, D. Murphy, M. Alvarez. Wearable approaches to biosensors. Physical Review B, 2007, vol. 81, pp. 774-1626.
+[133] N. Fitzgerald, S. Patel, D. Murphy, G. Weber. Implantable approaches to drug delivery. IEEE Transactions on Signal Processing, 2024, vol. 44, pp. 722-1193.
+[134] N. Fitzgerald, A. Novak, F. Costa, C. Dubois. Microfluidic approaches to neural interfaces. ACS Nano, 2012, vol. 53, pp. 57-1379.
+[135] N. Fitzgerald, L. Rossi, M. Alvarez, I. Kaplan. Microfluidic approaches to neural interfaces. Advanced Materials, 2022, vol. 113, pp. 72-1495.
+[136] N. Fitzgerald, J. Kim, I. Kaplan, F. Costa. Wearable approaches to biosensors. npj Computational Materials, 2011, vol. 89, pp. 228-1602.
+[137] N. Fitzgerald, D. Murphy, C. Dubois, K. Johnson. Wearable approaches to drug delivery. npj Computational Materials, 2024, vol. 60, pp. 81-1030.
+[138] N. Fitzgerald, L. Rossi, N. Ahmed, T. Okonkwo. Microfluidic approaches to tissue scaffolds. Optica, 2025, vol. 131, pp. 661-1596.
+[139] N. Fitzgerald, M. Alvarez, S. Patel, T. Okonkwo. Microfluidic approaches to drug delivery. npj Computational Materials, 2017, vol. 126, pp. 89-1144.
+[140] N. Fitzgerald, S. Patel, L. Rossi, I. Kaplan. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2013, vol. 54, pp. 95-1085.
+[141] N. Fitzgerald, I. Kaplan, A. Novak, K. Johnson. Implantable approaches to neural interfaces. Acta Materialia, 2018, vol. 120, pp. 314-1418.
+[142] N. Fitzgerald, P. O'Brien, B. Svensson, M. Alvarez. Microfluidic approaches to biosensors. Optica, 2019, vol. 114, pp. 574-1073.
+[143] N. Fitzgerald, O. Lindgren, J. Kim, G. Weber. Biodegradable approaches to biosensors. Physical Review B, 2007, vol. 114, pp. 302-1321.
+[144] N. Fitzgerald, B. Svensson, T. Okonkwo, C. Dubois. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2019, vol. 78, pp. 211-1261.
+[145] N. Fitzgerald, F. Costa, S. Patel, J. Kim. Microfluidic approaches to neural interfaces. IEEE Transactions on Signal Processing, 2006, vol. 35, pp. 701-1525.
+[146] N. Fitzgerald, C. Dubois, G. Weber, P. O'Brien. Microfluidic approaches to neural interfaces. Proceedings of NeurIPS, 2005, vol. 134, pp. 880-1278.
+[147] N. Fitzgerald, H. Abara, N. Ahmed, E. Fischer. Wearable approaches to neural interfaces. Acta Materialia, 2004, vol. 38, pp. 52-1322.
+[148] N. Fitzgerald, L. Rossi, J. Kim, G. Weber. Wearable approaches to tissue scaffolds. Physical Review B, 2006, vol. 102, pp. 737-1618.
+[149] N. Fitzgerald, E. Fischer, N. Ahmed, D. Murphy. Implantable approaches to biosensors. Applied Physics Letters, 2009, vol. 16, pp. 601-1782.
+[150] N. Fitzgerald, P. O'Brien, F. Costa, D. Murphy. Implantable approaches to drug delivery. Journal of the American Chemical Society, 2013, vol. 64, pp. 88-1622.
+[151] N. Fitzgerald, F. Costa, E. Fischer, N. Ahmed. Biodegradable approaches to tissue scaffolds. Science Robotics, 2023, vol. 116, pp. 719-1124.
+[152] N. Fitzgerald, L. Rossi, H. Abara, N. Ahmed. Implantable approaches to tissue scaffolds. Acta Materialia, 2021, vol. 72, pp. 888-1230.
+[153] N. Fitzgerald, V. Sorensen, T. Okonkwo, O. Lindgren. Implantable approaches to neural interfaces. ACS Nano, 2018, vol. 17, pp. 35-1685.
+[154] N. Fitzgerald, N. Ahmed, E. Fischer, S. Patel. Wearable approaches to neural interfaces. Nature Communications, 2005, vol. 105, pp. 630-1691.
+[155] N. Fitzgerald, M. Alvarez, K. Johnson, C. Dubois. Wearable approaches to biosensors. npj Computational Materials, 2018, vol. 40, pp. 400-1326.
+[156] N. Fitzgerald, D. Murphy, I. Kaplan, B. Svensson. Microfluidic approaches to drug delivery. Acta Materialia, 2020, vol. 23, pp. 421-1354.
+[157] N. Fitzgerald, S. Patel, N. Ahmed, V. Sorensen. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2009, vol. 43, pp. 824-1515.
+[158] N. Fitzgerald, S. Patel, V. Sorensen, H. Abara. Biodegradable approaches to neural interfaces. ACS Nano, 2013, vol. 111, pp. 8-1449.
+[159] N. Fitzgerald, P. O'Brien, T. Okonkwo, L. Rossi. Microfluidic approaches to biosensors. IEEE Transactions on Signal Processing, 2018, vol. 29, pp. 871-1648.
+[160] N. Fitzgerald, R. Nakamura, B. Svensson, A. Novak. Wearable approaches to drug delivery. Optica, 2004, vol. 92, pp. 99-987.
+[161] N. Fitzgerald, L. Rossi, R. Nakamura, P. O'Brien. Implantable approaches to biosensors. Acta Materialia, 2015, vol. 112, pp. 539-1578.
+[162] N. Fitzgerald, B. Svensson, V. Sorensen, E. Fischer. Biodegradable approaches to drug delivery. Optica, 2023, vol. 32, pp. 367-1052.
+[163] N. Fitzgerald, V. Sorensen, D. Murphy, L. Rossi. Microfluidic approaches to biosensors. Optica, 2024, vol. 126, pp. 213-1486.
+[164] N. Fitzgerald, K. Johnson, C. Dubois, D. Murphy. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2015, vol. 113, pp. 794-1761.
+[165] N. Fitzgerald, P. O'Brien, T. Okonkwo, V. Sorensen. Biodegradable approaches to drug delivery. IEEE Transactions on Signal Processing, 2007, vol. 11, pp. 796-1118.
+[166] N. Fitzgerald, I. Kaplan, F. Costa, E. Fischer. Wearable approaches to neural interfaces. Journal of the American Chemical Society, 2015, vol. 117, pp. 59-1405.
+[167] N. Fitzgerald, B. Svensson, G. Weber, A. Novak. Biodegradable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2006, vol. 98, pp. 450-1596.
+[168] N. Fitzgerald, N. Ahmed, H. Abara, C. Dubois. Engineered approaches to drug delivery. Nature Communications, 2018, vol. 136, pp. 119-982.
+[169] N. Fitzgerald, I. Kaplan, J. Kim, D. Murphy. Wearable approaches to neural interfaces. ACS Nano, 2006, vol. 101, pp. 605-946.
+[170] N. Fitzgerald, G. Weber, H. Abara, E. Fischer. Microfluidic approaches to drug delivery. Advanced Materials, 2018, vol. 129, pp. 674-1724.
+[171] N. Fitzgerald, P. O'Brien, T. Okonkwo, E. Fischer. Implantable approaches to biosensors. npj Computational Materials, 2015, vol. 112, pp. 305-1386.
+[172] N. Fitzgerald, V. Sorensen, R. Nakamura, J. Kim. Wearable approaches to drug delivery. Nature Communications, 2023, vol. 34, pp. 814-1138.
+[173] N. Fitzgerald, I. Kaplan, P. O'Brien, G. Weber. Engineered approaches to tissue scaffolds. Optica, 2013, vol. 44, pp. 772-1695.
+[174] N. Fitzgerald, F. Costa, N. Ahmed, T. Okonkwo. Engineered approaches to neural interfaces. AIAA Journal, 2017, vol. 111, pp. 413-1617.
+[175] N. Fitzgerald, B. Svensson, A. Novak, O. Lindgren. Biodegradable approaches to neural interfaces. Applied Physics Letters, 2022, vol. 38, pp. 177-1741.
+[176] N. Fitzgerald, R. Nakamura, J. Kim, M. Alvarez. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2008, vol. 97, pp. 343-1364.
+[177] N. Fitzgerald, O. Lindgren, A. Novak, D. Murphy. Wearable approaches to tissue scaffolds. Optica, 2012, vol. 115, pp. 760-1335.
+[178] N. Fitzgerald, C. Dubois, N. Ahmed, I. Kaplan. Microfluidic approaches to biosensors. AIAA Journal, 2024, vol. 54, pp. 93-1748.
+[179] N. Fitzgerald, O. Lindgren, F. Costa, L. Rossi. Microfluidic approaches to tissue scaffolds. Applied Physics Letters, 2021, vol. 37, pp. 669-1121.
+[180] N. Fitzgerald, F. Costa, M. Alvarez, D. Murphy. Engineered approaches to biosensors. IEEE Transactions on Signal Processing, 2006, vol. 106, pp. 312-1070.
+[181] N. Fitzgerald, N. Ahmed, K. Johnson, G. Weber. Biodegradable approaches to neural interfaces. Optica, 2010, vol. 65, pp. 431-970.
+[182] N. Fitzgerald, N. Ahmed, G. Weber, M. Alvarez. Microfluidic approaches to drug delivery. Physical Review B, 2017, vol. 31, pp. 579-1375.
+[183] N. Fitzgerald, K. Johnson, G. Weber, P. O'Brien. Engineered approaches to biosensors. Journal of the American Chemical Society, 2020, vol. 128, pp. 55-975.
+[184] N. Fitzgerald, B. Svensson, S. Patel, G. Weber. Wearable approaches to tissue scaffolds. Proceedings of NeurIPS, 2019, vol. 112, pp. 302-1620.
+[185] N. Fitzgerald, N. Ahmed, A. Novak, H. Abara. Biodegradable approaches to neural interfaces. ACS Nano, 2015, vol. 47, pp. 291-1360.
+[186] N. Fitzgerald, K. Johnson, L. Rossi, P. O'Brien. Biodegradable approaches to biosensors. Science Robotics, 2016, vol. 44, pp. 641-1245.
+[187] N. Fitzgerald, I. Kaplan, M. Alvarez, J. Kim. Biodegradable approaches to biosensors. Science Robotics, 2017, vol. 128, pp. 102-1503.
+[188] N. Fitzgerald, R. Nakamura, N. Ahmed, A. Novak. Wearable approaches to biosensors. npj Computational Materials, 2022, vol. 85, pp. 193-1105.
+[189] N. Fitzgerald, I. Kaplan, O. Lindgren, N. Ahmed. Biodegradable approaches to drug delivery. AIAA Journal, 2009, vol. 110, pp. 56-1696.
+[190] N. Fitzgerald, F. Costa, V. Sorensen, I. Kaplan. Wearable approaches to biosensors. Applied Physics Letters, 2005, vol. 65, pp. 240-1239.
+[191] N. Fitzgerald, R. Nakamura, J. Kim, H. Abara. Microfluidic approaches to biosensors. Nature Communications, 2018, vol. 92, pp. 684-1081.
+[192] N. Fitzgerald, P. O'Brien, L. Rossi, E. Fischer. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2022, vol. 119, pp. 728-1086.
+[193] N. Fitzgerald, N. Ahmed, R. Nakamura, F. Costa. Wearable approaches to drug delivery. Applied Physics Letters, 2018, vol. 60, pp. 171-1064.
+[194] N. Fitzgerald, F. Costa, V. Sorensen, D. Murphy. Implantable approaches to neural interfaces. ACS Nano, 2011, vol. 57, pp. 855-1107.
+[195] N. Fitzgerald, M. Alvarez, E. Fischer, F. Costa. Wearable approaches to tissue scaffolds. Acta Materialia, 2016, vol. 58, pp. 370-1250.
+[196] N. Fitzgerald, V. Sorensen, G. Weber, D. Murphy. Engineered approaches to neural interfaces. Applied Physics Letters, 2024, vol. 21, pp. 410-1050.
+[197] N. Fitzgerald, G. Weber, O. Lindgren, D. Murphy. Engineered approaches to neural interfaces. ACS Nano, 2009, vol. 122, pp. 341-1390.
+[198] N. Fitzgerald, O. Lindgren, P. O'Brien, C. Dubois. Engineered approaches to tissue scaffolds. Physical Review B, 2014, vol. 71, pp. 222-1485.
+[199] N. Fitzgerald, I. Kaplan, C. Dubois, P. O'Brien. Microfluidic approaches to tissue scaffolds. Optica, 2016, vol. 112, pp. 580-1320.
+[200] N. Fitzgerald, S. Patel, B. Svensson, C. Dubois. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2011, vol. 57, pp. 334-1076.
+[201] N. Fitzgerald, O. Lindgren, A. Novak, E. Fischer. Engineered approaches to neural interfaces. npj Computational Materials, 2020, vol. 126, pp. 212-1197.
+[202] N. Fitzgerald, P. O'Brien, H. Abara, B. Svensson. Biodegradable approaches to tissue scaffolds. Physical Review B, 2024, vol. 47, pp. 830-1540.
+[203] N. Fitzgerald, F. Costa, T. Okonkwo, J. Kim. Microfluidic approaches to biosensors. Proceedings of NeurIPS, 2014, vol. 70, pp. 147-1529.
+[204] N. Fitzgerald, D. Murphy, S. Patel, H. Abara. Microfluidic approaches to biosensors. Optica, 2014, vol. 59, pp. 899-1763.
+[205] N. Fitzgerald, J. Kim, G. Weber, A. Novak. Biodegradable approaches to biosensors. Physical Review B, 2006, vol. 47, pp. 588-1459.
+[206] N. Fitzgerald, C. Dubois, N. Ahmed, S. Patel. Wearable approaches to drug delivery. ACS Nano, 2005, vol. 89, pp. 802-1744.
+[207] N. Fitzgerald, K. Johnson, H. Abara, M. Alvarez. Biodegradable approaches to drug delivery. Optica, 2021, vol. 128, pp. 264-1071.
+[208] N. Fitzgerald, E. Fischer, F. Costa, D. Murphy. Wearable approaches to biosensors. Nature Communications, 2013, vol. 118, pp. 66-1781.
+[209] N. Fitzgerald, T. Okonkwo, R. Nakamura, C. Dubois. Biodegradable approaches to drug delivery. Advanced Materials, 2007, vol. 37, pp. 737-1212.
+[210] N. Fitzgerald, F. Costa, P. O'Brien, C. Dubois. Wearable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2018, vol. 14, pp. 591-1307.
+[211] N. Fitzgerald, I. Kaplan, B. Svensson, H. Abara. Wearable approaches to drug delivery. Applied Physics Letters, 2012, vol. 70, pp. 604-1217.
+[212] N. Fitzgerald, H. Abara, A. Novak, G. Weber. Microfluidic approaches to biosensors. Advanced Materials, 2020, vol. 27, pp. 801-1470.
+[213] N. Fitzgerald, T. Okonkwo, K. Johnson, R. Nakamura. Biodegradable approaches to drug delivery. Applied Physics Letters, 2004, vol. 71, pp. 147-968.
+[214] N. Fitzgerald, D. Murphy, S. Patel, A. Novak. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2017, vol. 128, pp. 850-1231.
+[215] N. Fitzgerald, M. Alvarez, F. Costa, I. Kaplan. Implantable approaches to neural interfaces. AIAA Journal, 2009, vol. 64, pp. 223-1622.
+[216] N. Fitzgerald, V. Sorensen, I. Kaplan, L. Rossi. Implantable approaches to tissue scaffolds. Science Robotics, 2013, vol. 21, pp. 750-1300.
+[217] N. Fitzgerald, D. Murphy, B. Svensson, G. Weber. Microfluidic approaches to tissue scaffolds. AIAA Journal, 2017, vol. 77, pp. 39-1757.
+[218] N. Fitzgerald, T. Okonkwo, N. Ahmed, C. Dubois. Microfluidic approaches to tissue scaffolds. Nature Communications, 2018, vol. 82, pp. 488-1414.
+[219] N. Fitzgerald, N. Ahmed, O. Lindgren, B. Svensson. Implantable approaches to tissue scaffolds. Nature Communications, 2024, vol. 111, pp. 777-1525.
+[220] N. Fitzgerald, F. Costa, N. Ahmed, H. Abara. Wearable approaches to neural interfaces. Optica, 2015, vol. 101, pp. 187-1260.
+[221] N. Fitzgerald, H. Abara, P. O'Brien, I. Kaplan. Wearable approaches to neural interfaces. npj Computational Materials, 2005, vol. 135, pp. 400-979.
+[222] N. Fitzgerald, B. Svensson, K. Johnson, I. Kaplan. Microfluidic approaches to drug delivery. AIAA Journal, 2023, vol. 33, pp. 699-1064.
+[223] N. Fitzgerald, R. Nakamura, H. Abara, K. Johnson. Biodegradable approaches to drug delivery. Applied Physics Letters, 2008, vol. 112, pp. 216-950.
+[224] N. Fitzgerald, F. Costa, B. Svensson, C. Dubois. Implantable approaches to drug delivery. Science Robotics, 2012, vol. 130, pp. 310-1543.
+[225] N. Fitzgerald, V. Sorensen, L. Rossi, A. Novak. Engineered approaches to tissue scaffolds. Optica, 2004, vol. 54, pp. 301-1133.
+[226] N. Fitzgerald, T. Okonkwo, I. Kaplan, O. Lindgren. Implantable approaches to neural interfaces. Acta Materialia, 2024, vol. 58, pp. 86-1330.
+[227] N. Fitzgerald, J. Kim, G. Weber, H. Abara. Microfluidic approaches to tissue scaffolds. ACS Nano, 2006, vol. 61, pp. 519-1403.
+[228] N. Fitzgerald, H. Abara, F. Costa, I. Kaplan. Microfluidic approaches to neural interfaces. Nature Communications, 2016, vol. 103, pp. 373-1204.
+[229] N. Fitzgerald, I. Kaplan, H. Abara, O. Lindgren. Wearable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2023, vol. 32, pp. 245-1246.
+[230] N. Fitzgerald, F. Costa, C. Dubois, V. Sorensen. Implantable approaches to biosensors. Advanced Materials, 2007, vol. 77, pp. 401-1457.
+[231] N. Fitzgerald, F. Costa, K. Johnson, R. Nakamura. Biodegradable approaches to neural interfaces. Acta Materialia, 2023, vol. 83, pp. 138-1800.
+[232] N. Fitzgerald, R. Nakamura, P. O'Brien, B. Svensson. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2017, vol. 84, pp. 16-1723.
+[233] N. Fitzgerald, K. Johnson, I. Kaplan, R. Nakamura. Engineered approaches to tissue scaffolds. ACS Nano, 2012, vol. 40, pp. 763-1458.
+[234] N. Fitzgerald, I. Kaplan, P. O'Brien, H. Abara. Engineered approaches to biosensors. Optica, 2004, vol. 84, pp. 805-1687.
+[235] N. Fitzgerald, M. Alvarez, R. Nakamura, A. Novak. Engineered approaches to tissue scaffolds. Applied Physics Letters, 2024, vol. 92, pp. 199-1358.
+[236] N. Fitzgerald, V. Sorensen, R. Nakamura, G. Weber. Implantable approaches to neural interfaces. Proceedings of NeurIPS, 2005, vol. 80, pp. 634-1114.
+[237] N. Fitzgerald, I. Kaplan, A. Novak, J. Kim. Implantable approaches to biosensors. npj Computational Materials, 2011, vol. 83, pp. 845-1459.
+[238] N. Fitzgerald, H. Abara, S. Patel, T. Okonkwo. Wearable approaches to tissue scaffolds. Science Robotics, 2008, vol. 53, pp. 816-1178.
+[239] N. Fitzgerald, J. Kim, E. Fischer, T. Okonkwo. Engineered approaches to drug delivery. AIAA Journal, 2024, vol. 139, pp. 231-1739.
+[240] N. Fitzgerald, T. Okonkwo, R. Nakamura, K. Johnson. Microfluidic approaches to tissue scaffolds. Nature Communications, 2025, vol. 109, pp. 761-1640.
+[241] N. Fitzgerald, E. Fischer, H. Abara, L. Rossi. Engineered approaches to drug delivery. AIAA Journal, 2014, vol. 116, pp. 493-1396.
+[242] N. Fitzgerald, B. Svensson, T. Okonkwo, I. Kaplan. Microfluidic approaches to drug delivery. Nature Communications, 2019, vol. 115, pp. 189-1135.
+[243] N. Fitzgerald, M. Alvarez, K. Johnson, L. Rossi. Engineered approaches to biosensors. AIAA Journal, 2009, vol. 66, pp. 54-1240.
+[244] N. Fitzgerald, A. Novak, L. Rossi, B. Svensson. Implantable approaches to biosensors. npj Computational Materials, 2015, vol. 115, pp. 421-1624.
+[245] N. Fitzgerald, M. Alvarez, S. Patel, C. Dubois. Engineered approaches to neural interfaces. Optica, 2018, vol. 129, pp. 880-1147.
+[246] N. Fitzgerald, M. Alvarez, N. Ahmed, P. O'Brien. Implantable approaches to tissue scaffolds. Optica, 2005, vol. 21, pp. 255-970.
+[247] N. Fitzgerald, M. Alvarez, A. Novak, L. Rossi. Engineered approaches to neural interfaces. Acta Materialia, 2010, vol. 110, pp. 428-1023.
+[248] N. Fitzgerald, D. Murphy, L. Rossi, I. Kaplan. Engineered approaches to neural interfaces. Nature Communications, 2011, vol. 63, pp. 249-1263.
+[249] N. Fitzgerald, C. Dubois, R. Nakamura, G. Weber. Implantable approaches to drug delivery. IEEE Transactions on Signal Processing, 2008, vol. 81, pp. 325-1660.
+[250] N. Fitzgerald, A. Novak, N. Ahmed, R. Nakamura. Wearable approaches to tissue scaffolds. Advanced Materials, 2024, vol. 132, pp. 47-1009.
+[251] N. Fitzgerald, H. Abara, F. Costa, C. Dubois. Biodegradable approaches to biosensors. ACS Nano, 2023, vol. 39, pp. 159-1425.
+[252] N. Fitzgerald, O. Lindgren, K. Johnson, D. Murphy. Wearable approaches to tissue scaffolds. Science Robotics, 2008, vol. 99, pp. 370-1525.
+[253] N. Fitzgerald, C. Dubois, S. Patel, B. Svensson. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2008, vol. 25, pp. 121-1778.
+[254] N. Fitzgerald, J. Kim, M. Alvarez, N. Ahmed. Engineered approaches to drug delivery. AIAA Journal, 2019, vol. 70, pp. 611-1232.
+[255] N. Fitzgerald, V. Sorensen, L. Rossi, O. Lindgren. Implantable approaches to neural interfaces. Advanced Materials, 2014, vol. 51, pp. 70-1181.
+[256] N. Fitzgerald, E. Fischer, D. Murphy, R. Nakamura. Microfluidic approaches to biosensors. npj Computational Materials, 2017, vol. 140, pp. 654-1415.
+[257] N. Fitzgerald, O. Lindgren, S. Patel, C. Dubois. Implantable approaches to drug delivery. Physical Review B, 2020, vol. 117, pp. 476-1161.
+[258] N. Fitzgerald, C. Dubois, B. Svensson, F. Costa. Wearable approaches to drug delivery. IEEE Transactions on Signal Processing, 2006, vol. 129, pp. 687-1324.
+[259] N. Fitzgerald, S. Patel, K. Johnson, P. O'Brien. Biodegradable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2013, vol. 120, pp. 263-1064.
+[260] N. Fitzgerald, H. Abara, C. Dubois, M. Alvarez. Microfluidic approaches to neural interfaces. ACS Nano, 2019, vol. 17, pp. 450-1493.
+[261] N. Fitzgerald, G. Weber, T. Okonkwo, R. Nakamura. Implantable approaches to tissue scaffolds. Journal of the American Chemical Society, 2017, vol. 97, pp. 797-1404.
+[262] N. Fitzgerald, A. Novak, I. Kaplan, O. Lindgren. Microfluidic approaches to tissue scaffolds. Optica, 2022, vol. 112, pp. 194-979.
+[263] N. Fitzgerald, M. Alvarez, G. Weber, P. O'Brien. Implantable approaches to drug delivery. Applied Physics Letters, 2021, vol. 120, pp. 440-1237.
+[264] N. Fitzgerald, L. Rossi, H. Abara, S. Patel. Implantable approaches to biosensors. Advanced Materials, 2014, vol. 27, pp. 143-1181.
+[265] N. Fitzgerald, G. Weber, P. O'Brien, I. Kaplan. Wearable approaches to tissue scaffolds. Optica, 2004, vol. 11, pp. 302-982.
+[266] N. Fitzgerald, C. Dubois, L. Rossi, D. Murphy. Biodegradable approaches to biosensors. Proceedings of NeurIPS, 2021, vol. 123, pp. 89-1531.
+[267] N. Fitzgerald, K. Johnson, C. Dubois, V. Sorensen. Wearable approaches to drug delivery. AIAA Journal, 2017, vol. 40, pp. 722-1642.
+[268] N. Fitzgerald, H. Abara, V. Sorensen, R. Nakamura. Wearable approaches to drug delivery. Optica, 2017, vol. 96, pp. 212-1792.
+[269] N. Fitzgerald, T. Okonkwo, D. Murphy, O. Lindgren. Implantable approaches to neural interfaces. Science Robotics, 2010, vol. 48, pp. 448-1478.
+[270] N. Fitzgerald, E. Fischer, A. Novak, G. Weber. Implantable approaches to drug delivery. Physical Review B, 2009, vol. 48, pp. 623-1626.
+[271] N. Fitzgerald, T. Okonkwo, H. Abara, I. Kaplan. Microfluidic approaches to drug delivery. ACS Nano, 2009, vol. 54, pp. 780-1104.
+[272] N. Fitzgerald, D. Murphy, N. Ahmed, O. Lindgren. Implantable approaches to drug delivery. Applied Physics Letters, 2020, vol. 117, pp. 561-921.
+[273] N. Fitzgerald, F. Costa, N. Ahmed, B. Svensson. Microfluidic approaches to drug delivery. Proceedings of NeurIPS, 2021, vol. 16, pp. 108-1297.
+[274] N. Fitzgerald, C. Dubois, N. Ahmed, I. Kaplan. Implantable approaches to drug delivery. Journal of the American Chemical Society, 2007, vol. 13, pp. 690-1771.
+[275] N. Fitzgerald, E. Fischer, C. Dubois, N. Ahmed. Microfluidic approaches to biosensors. Acta Materialia, 2021, vol. 73, pp. 127-1389.
+[276] N. Fitzgerald, P. O'Brien, C. Dubois, O. Lindgren. Wearable approaches to neural interfaces. ACS Nano, 2022, vol. 108, pp. 238-1514.
+[277] N. Fitzgerald, N. Ahmed, D. Murphy, E. Fischer. Engineered approaches to drug delivery. Applied Physics Letters, 2022, vol. 85, pp. 332-1738.
+[278] N. Fitzgerald, R. Nakamura, I. Kaplan, S. Patel. Microfluidic approaches to drug delivery. Acta Materialia, 2010, vol. 134, pp. 19-1722.
+[279] N. Fitzgerald, K. Johnson, D. Murphy, P. O'Brien. Biodegradable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2010, vol. 120, pp. 772-932.
+[280] N. Fitzgerald, B. Svensson, F. Costa, A. Novak. Implantable approaches to drug delivery. Applied Physics Letters, 2013, vol. 132, pp. 875-1543.
+[281] N. Fitzgerald, C. Dubois, F. Costa, P. O'Brien. Implantable approaches to drug delivery. Advanced Materials, 2004, vol. 99, pp. 70-1359.
+[282] N. Fitzgerald, J. Kim, E. Fischer, F. Costa. Implantable approaches to tissue scaffolds. Acta Materialia, 2022, vol. 95, pp. 229-1489.
+[283] N. Fitzgerald, P. O'Brien, C. Dubois, N. Ahmed. Wearable approaches to tissue scaffolds. Acta Materialia, 2023, vol. 133, pp. 800-1554.
+[284] N. Fitzgerald, S. Patel, F. Costa, D. Murphy. Biodegradable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2025, vol. 93, pp. 159-908.
+[285] N. Fitzgerald, C. Dubois, A. Novak, I. Kaplan. Engineered approaches to biosensors. AIAA Journal, 2004, vol. 35, pp. 414-1149.
+[286] N. Fitzgerald, R. Nakamura, K. Johnson, D. Murphy. Implantable approaches to neural interfaces. IEEE Transactions on Signal Processing, 2023, vol. 105, pp. 127-1688.
+[287] N. Fitzgerald, K. Johnson, O. Lindgren, C. Dubois. Biodegradable approaches to drug delivery. IEEE Transactions on Signal Processing, 2014, vol. 117, pp. 375-1340.
+[288] N. Fitzgerald, E. Fischer, I. Kaplan, B. Svensson. Implantable approaches to drug delivery. Advanced Materials, 2018, vol. 102, pp. 468-1319.
+[289] N. Fitzgerald, S. Patel, L. Rossi, R. Nakamura. Implantable approaches to neural interfaces. Proceedings of NeurIPS, 2020, vol. 19, pp. 407-1659.
+[290] N. Fitzgerald, T. Okonkwo, I. Kaplan, H. Abara. Implantable approaches to tissue scaffolds. Physical Review B, 2017, vol. 15, pp. 301-1749.
+[291] N. Fitzgerald, J. Kim, R. Nakamura, E. Fischer. Microfluidic approaches to neural interfaces. npj Computational Materials, 2015, vol. 81, pp. 79-1668.
+[292] N. Fitzgerald, N. Ahmed, L. Rossi, B. Svensson. Microfluidic approaches to biosensors. Acta Materialia, 2021, vol. 57, pp. 200-1144.
+[293] N. Fitzgerald, D. Murphy, K. Johnson, E. Fischer. Implantable approaches to neural interfaces. npj Computational Materials, 2008, vol. 89, pp. 277-1165.
+[294] N. Fitzgerald, D. Murphy, C. Dubois, T. Okonkwo. Biodegradable approaches to drug delivery. ACS Nano, 2010, vol. 37, pp. 288-1229.
+[295] N. Fitzgerald, H. Abara, A. Novak, V. Sorensen. Biodegradable approaches to tissue scaffolds. Advanced Materials, 2006, vol. 120, pp. 349-1433.
+[296] N. Fitzgerald, S. Patel, V. Sorensen, T. Okonkwo. Biodegradable approaches to biosensors. Science Robotics, 2023, vol. 114, pp. 165-1795.
+[297] N. Fitzgerald, K. Johnson, J. Kim, F. Costa. Wearable approaches to tissue scaffolds. Journal of the American Chemical Society, 2019, vol. 43, pp. 599-1409.
+[298] N. Fitzgerald, N. Ahmed, T. Okonkwo, E. Fischer. Engineered approaches to tissue scaffolds. Proceedings of NeurIPS, 2012, vol. 117, pp. 377-1445.
+[299] N. Fitzgerald, H. Abara, K. Johnson, R. Nakamura. Engineered approaches to neural interfaces. Physical Review B, 2022, vol. 75, pp. 643-1623.
+[300] N. Fitzgerald, K. Johnson, H. Abara, B. Svensson. Microfluidic approaches to biosensors. Advanced Materials, 2015, vol. 20, pp. 658-1206.
+[301] N. Fitzgerald, A. Novak, V. Sorensen, C. Dubois. Microfluidic approaches to neural interfaces. Proceedings of NeurIPS, 2025, vol. 35, pp. 145-1657.
+[302] N. Fitzgerald, R. Nakamura, G. Weber, N. Ahmed. Implantable approaches to biosensors. IEEE Transactions on Signal Processing, 2017, vol. 71, pp. 40-1091.
+[303] N. Fitzgerald, C. Dubois, H. Abara, I. Kaplan. Biodegradable approaches to neural interfaces. Nature Communications, 2005, vol. 41, pp. 75-903.
+[304] N. Fitzgerald, P. O'Brien, G. Weber, J. Kim. Wearable approaches to drug delivery. IEEE Transactions on Signal Processing, 2017, vol. 133, pp. 95-1503.
+[305] N. Fitzgerald, D. Murphy, C. Dubois, S. Patel. Implantable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2015, vol. 128, pp. 58-1108.
+[306] N. Fitzgerald, F. Costa, E. Fischer, K. Johnson. Wearable approaches to biosensors. Science Robotics, 2015, vol. 26, pp. 744-1322.
+[307] N. Fitzgerald, H. Abara, J. Kim, L. Rossi. Implantable approaches to tissue scaffolds. ACS Nano, 2009, vol. 71, pp. 777-1606.
+[308] N. Fitzgerald, I. Kaplan, K. Johnson, A. Novak. Microfluidic approaches to neural interfaces. AIAA Journal, 2012, vol. 54, pp. 40-1435.
+[309] N. Fitzgerald, A. Novak, G. Weber, H. Abara. Engineered approaches to drug delivery. Physical Review B, 2012, vol. 86, pp. 786-1157.
+[310] N. Fitzgerald, R. Nakamura, I. Kaplan, G. Weber. Implantable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2015, vol. 39, pp. 484-1415.
+[311] N. Fitzgerald, F. Costa, D. Murphy, C. Dubois. Engineered approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2005, vol. 104, pp. 474-1668.
+[312] N. Fitzgerald, R. Nakamura, T. Okonkwo, M. Alvarez. Engineered approaches to neural interfaces. Science Robotics, 2023, vol. 35, pp. 532-1106.
+[313] N. Fitzgerald, B. Svensson, M. Alvarez, E. Fischer. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2024, vol. 103, pp. 645-1760.
+[314] N. Fitzgerald, T. Okonkwo, D. Murphy, K. Johnson. Microfluidic approaches to biosensors. Proceedings of NeurIPS, 2018, vol. 25, pp. 40-1703.
+[315] N. Fitzgerald, F. Costa, S. Patel, P. O'Brien. Engineered approaches to neural interfaces. Advanced Materials, 2016, vol. 55, pp. 619-1222.
+[316] N. Fitzgerald, A. Novak, T. Okonkwo, R. Nakamura. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2019, vol. 133, pp. 809-1299.
+[317] N. Fitzgerald, K. Johnson, H. Abara, R. Nakamura. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2016, vol. 75, pp. 370-1787.
+[318] N. Fitzgerald, C. Dubois, A. Novak, K. Johnson. Microfluidic approaches to tissue scaffolds. Proceedings of NeurIPS, 2008, vol. 44, pp. 535-1314.
+[319] N. Fitzgerald, I. Kaplan, R. Nakamura, M. Alvarez. Engineered approaches to neural interfaces. Applied Physics Letters, 2008, vol. 79, pp. 506-1424.
+[320] N. Fitzgerald, P. O'Brien, R. Nakamura, L. Rossi. Implantable approaches to drug delivery. Acta Materialia, 2008, vol. 35, pp. 692-1027.
+[321] N. Fitzgerald, F. Costa, P. O'Brien, E. Fischer. Engineered approaches to drug delivery. Advanced Materials, 2014, vol. 48, pp. 480-1263.
+[322] N. Fitzgerald, P. O'Brien, I. Kaplan, J. Kim. Wearable approaches to tissue scaffolds. AIAA Journal, 2017, vol. 84, pp. 134-996.
+[323] N. Fitzgerald, I. Kaplan, T. Okonkwo, A. Novak. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2014, vol. 36, pp. 275-1021.
+[324] N. Fitzgerald, G. Weber, E. Fischer, I. Kaplan. Engineered approaches to neural interfaces. Acta Materialia, 2020, vol. 15, pp. 111-1403.
+[325] N. Fitzgerald, C. Dubois, L. Rossi, V. Sorensen. Wearable approaches to biosensors. Proceedings of NeurIPS, 2009, vol. 53, pp. 462-1672.
+[326] N. Fitzgerald, J. Kim, R. Nakamura, V. Sorensen. Engineered approaches to biosensors. ACS Nano, 2012, vol. 45, pp. 859-1214.
+[327] N. Fitzgerald, B. Svensson, V. Sorensen, A. Novak. Wearable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2022, vol. 71, pp. 390-1287.
+[328] N. Fitzgerald, K. Johnson, A. Novak, O. Lindgren. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2016, vol. 39, pp. 690-1717.
+[329] N. Fitzgerald, V. Sorensen, S. Patel, J. Kim. Microfluidic approaches to biosensors. AIAA Journal, 2004, vol. 13, pp. 65-1363.
+[330] N. Fitzgerald, P. O'Brien, N. Ahmed, C. Dubois. Engineered approaches to drug delivery. Advanced Materials, 2006, vol. 67, pp. 657-1178.
+[331] N. Fitzgerald, L. Rossi, N. Ahmed, R. Nakamura. Biodegradable approaches to neural interfaces. Advanced Materials, 2023, vol. 121, pp. 69-1123.
+[332] N. Fitzgerald, A. Novak, N. Ahmed, S. Patel. Implantable approaches to neural interfaces. Nature Communications, 2015, vol. 12, pp. 889-1538.
+[333] N. Fitzgerald, P. O'Brien, C. Dubois, R. Nakamura. Microfluidic approaches to tissue scaffolds. Nature Communications, 2019, vol. 27, pp. 574-1777.
+[334] N. Fitzgerald, J. Kim, M. Alvarez, R. Nakamura. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2014, vol. 34, pp. 544-1699.
+[335] N. Fitzgerald, M. Alvarez, T. Okonkwo, K. Johnson. Implantable approaches to drug delivery. Science Robotics, 2009, vol. 31, pp. 272-1300.
+[336] N. Fitzgerald, G. Weber, S. Patel, B. Svensson. Biodegradable approaches to biosensors. Science Robotics, 2012, vol. 73, pp. 114-1337.
+[337] N. Fitzgerald, F. Costa, D. Murphy, T. Okonkwo. Implantable approaches to neural interfaces. Optica, 2021, vol. 35, pp. 475-1435.
+[338] N. Fitzgerald, M. Alvarez, K. Johnson, T. Okonkwo. Microfluidic approaches to tissue scaffolds. Optica, 2013, vol. 133, pp. 90-1199.
+[339] N. Fitzgerald, B. Svensson, E. Fischer, I. Kaplan. Biodegradable approaches to tissue scaffolds. Nature Communications, 2025, vol. 85, pp. 757-1525.
+[340] N. Fitzgerald, F. Costa, N. Ahmed, D. Murphy. Implantable approaches to drug delivery. Applied Physics Letters, 2012, vol. 78, pp. 421-1133.
+[341] N. Fitzgerald, L. Rossi, P. O'Brien, G. Weber. Implantable approaches to tissue scaffolds. Optica, 2018, vol. 137, pp. 169-1291.
+[342] N. Fitzgerald, P. O'Brien, O. Lindgren, C. Dubois. Microfluidic approaches to neural interfaces. Advanced Materials, 2017, vol. 120, pp. 285-1218.
+[343] N. Fitzgerald, D. Murphy, M. Alvarez, E. Fischer. Microfluidic approaches to neural interfaces. Advanced Materials, 2014, vol. 83, pp. 220-1797.
+[344] N. Fitzgerald, A. Novak, C. Dubois, K. Johnson. Microfluidic approaches to tissue scaffolds. Optica, 2013, vol. 45, pp. 384-1648.
+[345] N. Fitzgerald, E. Fischer, T. Okonkwo, O. Lindgren. Microfluidic approaches to neural interfaces. Applied Physics Letters, 2022, vol. 41, pp. 401-1201.
+[346] N. Fitzgerald, I. Kaplan, D. Murphy, S. Patel. Microfluidic approaches to drug delivery. ACS Nano, 2022, vol. 47, pp. 191-1560.
+[347] N. Fitzgerald, O. Lindgren, L. Rossi, I. Kaplan. Wearable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2009, vol. 138, pp. 308-924.
+[348] N. Fitzgerald, P. O'Brien, I. Kaplan, K. Johnson. Microfluidic approaches to neural interfaces. Nature Communications, 2022, vol. 21, pp. 158-1528.
+[349] N. Fitzgerald, H. Abara, K. Johnson, G. Weber. Engineered approaches to drug delivery. npj Computational Materials, 2004, vol. 125, pp. 327-1564.
+[350] N. Fitzgerald, D. Murphy, G. Weber, A. Novak. Biodegradable approaches to biosensors. Advanced Materials, 2009, vol. 30, pp. 676-1731.
+[351] N. Fitzgerald, M. Alvarez, V. Sorensen, C. Dubois. Engineered approaches to tissue scaffolds. Acta Materialia, 2010, vol. 114, pp. 277-1560.
+[352] N. Fitzgerald, R. Nakamura, B. Svensson, T. Okonkwo. Engineered approaches to biosensors. Proceedings of NeurIPS, 2014, vol. 125, pp. 526-1224.
+[353] N. Fitzgerald, B. Svensson, F. Costa, V. Sorensen. Wearable approaches to drug delivery. Physical Review B, 2020, vol. 61, pp. 311-1327.
+[354] N. Fitzgerald, R. Nakamura, T. Okonkwo, V. Sorensen. Engineered approaches to biosensors. Proceedings of NeurIPS, 2019, vol. 65, pp. 312-987.
+[355] N. Fitzgerald, N. Ahmed, B. Svensson, E. Fischer. Biodegradable approaches to neural interfaces. ACS Nano, 2023, vol. 110, pp. 528-1150.
+[356] N. Fitzgerald, A. Novak, K. Johnson, H. Abara. Engineered approaches to drug delivery. AIAA Journal, 2021, vol. 79, pp. 862-1316.
+[357] N. Fitzgerald, H. Abara, D. Murphy, G. Weber. Wearable approaches to drug delivery. npj Computational Materials, 2019, vol. 139, pp. 806-1596.
+[358] N. Fitzgerald, R. Nakamura, M. Alvarez, K. Johnson. Wearable approaches to tissue scaffolds. AIAA Journal, 2025, vol. 55, pp. 607-1512.
+[359] N. Fitzgerald, B. Svensson, F. Costa, P. O'Brien. Engineered approaches to biosensors. Applied Physics Letters, 2018, vol. 63, pp. 318-1736.
+[360] N. Fitzgerald, P. O'Brien, K. Johnson, O. Lindgren. Microfluidic approaches to neural interfaces. Nature Communications, 2005, vol. 35, pp. 608-1193.
+[361] N. Fitzgerald, J. Kim, A. Novak, V. Sorensen. Implantable approaches to biosensors. Advanced Materials, 2023, vol. 80, pp. 121-905.
+[362] N. Fitzgerald, M. Alvarez, T. Okonkwo, C. Dubois. Microfluidic approaches to neural interfaces. Acta Materialia, 2015, vol. 28, pp. 310-1573.
+[363] N. Fitzgerald, P. O'Brien, L. Rossi, A. Novak. Implantable approaches to drug delivery. Journal of the American Chemical Society, 2016, vol. 55, pp. 859-1049.
+[364] N. Fitzgerald, L. Rossi, K. Johnson, V. Sorensen. Engineered approaches to biosensors. Advanced Materials, 2012, vol. 16, pp. 420-1419.
+[365] N. Fitzgerald, M. Alvarez, N. Ahmed, D. Murphy. Biodegradable approaches to drug delivery. Advanced Materials, 2005, vol. 22, pp. 62-1169.
+[366] N. Fitzgerald, L. Rossi, K. Johnson, I. Kaplan. Implantable approaches to drug delivery. Proceedings of NeurIPS, 2015, vol. 113, pp. 47-1565.
+[367] N. Fitzgerald, V. Sorensen, K. Johnson, L. Rossi. Microfluidic approaches to drug delivery. Applied Physics Letters, 2023, vol. 35, pp. 61-1175.
+[368] N. Fitzgerald, O. Lindgren, F. Costa, E. Fischer. Microfluidic approaches to neural interfaces. Nature Communications, 2021, vol. 23, pp. 889-953.
+[369] N. Fitzgerald, J. Kim, N. Ahmed, R. Nakamura. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2004, vol. 35, pp. 12-1002.
+[370] N. Fitzgerald, N. Ahmed, T. Okonkwo, A. Novak. Implantable approaches to drug delivery. ACS Nano, 2020, vol. 13, pp. 190-903.
+[371] N. Fitzgerald, V. Sorensen, F. Costa, M. Alvarez. Implantable approaches to neural interfaces. Science Robotics, 2011, vol. 28, pp. 572-1270.
+[372] N. Fitzgerald, A. Novak, P. O'Brien, H. Abara. Implantable approaches to drug delivery. Acta Materialia, 2022, vol. 43, pp. 859-1543.
+[373] N. Fitzgerald, M. Alvarez, S. Patel, R. Nakamura. Implantable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2005, vol. 18, pp. 375-1121.
+[374] N. Fitzgerald, O. Lindgren, R. Nakamura, H. Abara. Implantable approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2008, vol. 139, pp. 562-1399.
+[375] N. Fitzgerald, F. Costa, P. O'Brien, H. Abara. Microfluidic approaches to neural interfaces. Journal of the American Chemical Society, 2009, vol. 20, pp. 518-1603.
+[376] N. Fitzgerald, A. Novak, V. Sorensen, B. Svensson. Engineered approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2015, vol. 82, pp. 882-1586.
+[377] N. Fitzgerald, D. Murphy, T. Okonkwo, L. Rossi. Wearable approaches to biosensors. npj Computational Materials, 2016, vol. 28, pp. 514-1688.
+[378] N. Fitzgerald, E. Fischer, J. Kim, N. Ahmed. Implantable approaches to tissue scaffolds. Applied Physics Letters, 2012, vol. 136, pp. 653-925.
+[379] N. Fitzgerald, E. Fischer, C. Dubois, R. Nakamura. Biodegradable approaches to drug delivery. Optica, 2010, vol. 120, pp. 652-1323.
+[380] N. Fitzgerald, L. Rossi, E. Fischer, J. Kim. Engineered approaches to neural interfaces. AIAA Journal, 2021, vol. 10, pp. 55-1355.
+[381] N. Fitzgerald, T. Okonkwo, I. Kaplan, G. Weber. Engineered approaches to neural interfaces. Science Robotics, 2008, vol. 86, pp. 8-1276.
+[382] N. Fitzgerald, F. Costa, P. O'Brien, R. Nakamura. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2015, vol. 27, pp. 213-1260.
+[383] N. Fitzgerald, N. Ahmed, C. Dubois, P. O'Brien. Microfluidic approaches to tissue scaffolds. Optica, 2023, vol. 130, pp. 525-1772.
+[384] N. Fitzgerald, B. Svensson, H. Abara, O. Lindgren. Implantable approaches to tissue scaffolds. AIAA Journal, 2021, vol. 52, pp. 463-1709.
+[385] N. Fitzgerald, K. Johnson, M. Alvarez, I. Kaplan. Implantable approaches to tissue scaffolds. Proceedings of NeurIPS, 2020, vol. 99, pp. 704-1343.
+[386] N. Fitzgerald, G. Weber, M. Alvarez, S. Patel. Microfluidic approaches to neural interfaces. Advanced Materials, 2010, vol. 14, pp. 857-1799.
+[387] N. Fitzgerald, J. Kim, F. Costa, T. Okonkwo. Engineered approaches to drug delivery. Advanced Materials, 2007, vol. 44, pp. 719-1717.
+[388] N. Fitzgerald, B. Svensson, I. Kaplan, J. Kim. Biodegradable approaches to tissue scaffolds. Applied Physics Letters, 2022, vol. 99, pp. 695-1138.
+[389] N. Fitzgerald, I. Kaplan, K. Johnson, G. Weber. Microfluidic approaches to biosensors. Advanced Materials, 2011, vol. 63, pp. 563-1016.
+[390] N. Fitzgerald, K. Johnson, A. Novak, F. Costa. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2010, vol. 54, pp. 419-1487.
+[391] N. Fitzgerald, M. Alvarez, B. Svensson, T. Okonkwo. Microfluidic approaches to neural interfaces. Advanced Materials, 2008, vol. 62, pp. 754-947.
+[392] N. Fitzgerald, T. Okonkwo, I. Kaplan, A. Novak. Wearable approaches to neural interfaces. Applied Physics Letters, 2011, vol. 23, pp. 431-1583.
+[393] N. Fitzgerald, E. Fischer, C. Dubois, M. Alvarez. Implantable approaches to biosensors. Physical Review B, 2009, vol. 76, pp. 473-1286.
+[394] N. Fitzgerald, D. Murphy, F. Costa, P. O'Brien. Wearable approaches to drug delivery. AIAA Journal, 2013, vol. 118, pp. 457-1292.
+[395] N. Fitzgerald, P. O'Brien, N. Ahmed, D. Murphy. Implantable approaches to drug delivery. Physical Review B, 2021, vol. 106, pp. 85-1511.
+[396] N. Fitzgerald, P. O'Brien, G. Weber, R. Nakamura. Engineered approaches to neural interfaces. Optica, 2021, vol. 110, pp. 14-956.
+[397] N. Fitzgerald, I. Kaplan, N. Ahmed, M. Alvarez. Engineered approaches to tissue scaffolds. Science Robotics, 2014, vol. 86, pp. 770-1176.
+[398] N. Fitzgerald, A. Novak, M. Alvarez, O. Lindgren. Microfluidic approaches to neural interfaces. Applied Physics Letters, 2022, vol. 68, pp. 342-1752.
+[399] N. Fitzgerald, I. Kaplan, D. Murphy, M. Alvarez. Wearable approaches to biosensors. Advanced Materials, 2017, vol. 34, pp. 583-1525.
+[400] N. Fitzgerald, E. Fischer, G. Weber, C. Dubois. Wearable approaches to tissue scaffolds. Proceedings of NeurIPS, 2025, vol. 68, pp. 768-1683.
+[401] N. Fitzgerald, L. Rossi, R. Nakamura, P. O'Brien. Engineered approaches to biosensors. Science Robotics, 2008, vol. 21, pp. 424-998.
+[402] N. Fitzgerald, S. Patel, P. O'Brien, H. Abara. Biodegradable approaches to neural interfaces. AIAA Journal, 2015, vol. 133, pp. 156-1592.
+[403] N. Fitzgerald, G. Weber, C. Dubois, A. Novak. Implantable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2008, vol. 100, pp. 120-1219.
+[404] N. Fitzgerald, C. Dubois, G. Weber, E. Fischer. Engineered approaches to biosensors. Nature Communications, 2018, vol. 42, pp. 860-1673.
+[405] N. Fitzgerald, L. Rossi, H. Abara, T. Okonkwo. Biodegradable approaches to neural interfaces. Physical Review B, 2006, vol. 49, pp. 378-1337.
+[406] N. Fitzgerald, M. Alvarez, C. Dubois, K. Johnson. Implantable approaches to biosensors. IEEE Transactions on Signal Processing, 2010, vol. 139, pp. 654-1204.
+[407] N. Fitzgerald, T. Okonkwo, I. Kaplan, S. Patel. Microfluidic approaches to neural interfaces. IEEE Transactions on Signal Processing, 2015, vol. 137, pp. 481-1531.
+[408] N. Fitzgerald, M. Alvarez, E. Fischer, V. Sorensen. Implantable approaches to tissue scaffolds. Physical Review B, 2024, vol. 19, pp. 528-1578.
+[409] N. Fitzgerald, V. Sorensen, P. O'Brien, T. Okonkwo. Implantable approaches to neural interfaces. Journal of the American Chemical Society, 2011, vol. 11, pp. 706-1205.
+[410] N. Fitzgerald, M. Alvarez, K. Johnson, P. O'Brien. Wearable approaches to neural interfaces. Proceedings of NeurIPS, 2021, vol. 46, pp. 243-1354.
+[411] N. Fitzgerald, N. Ahmed, J. Kim, F. Costa. Biodegradable approaches to biosensors. AIAA Journal, 2019, vol. 138, pp. 354-1202.
+[412] N. Fitzgerald, C. Dubois, B. Svensson, L. Rossi. Biodegradable approaches to drug delivery. Acta Materialia, 2017, vol. 109, pp. 353-1274.
+[413] N. Fitzgerald, T. Okonkwo, H. Abara, D. Murphy. Biodegradable approaches to biosensors. Applied Physics Letters, 2012, vol. 137, pp. 675-1457.
+[414] N. Fitzgerald, A. Novak, T. Okonkwo, S. Patel. Engineered approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2017, vol. 136, pp. 706-910.
+[415] N. Fitzgerald, P. O'Brien, F. Costa, A. Novak. Microfluidic approaches to neural interfaces. Acta Materialia, 2018, vol. 105, pp. 593-1121.
+[416] N. Fitzgerald, L. Rossi, O. Lindgren, E. Fischer. Biodegradable approaches to neural interfaces. Optica, 2018, vol. 121, pp. 588-1446.
+[417] N. Fitzgerald, P. O'Brien, B. Svensson, O. Lindgren. Biodegradable approaches to drug delivery. AIAA Journal, 2019, vol. 11, pp. 599-1544.
+[418] N. Fitzgerald, A. Novak, V. Sorensen, E. Fischer. Biodegradable approaches to neural interfaces. Nature Communications, 2016, vol. 31, pp. 359-1354.
+[419] N. Fitzgerald, I. Kaplan, D. Murphy, T. Okonkwo. Microfluidic approaches to drug delivery. Advanced Materials, 2022, vol. 97, pp. 840-1227.
+[420] N. Fitzgerald, F. Costa, T. Okonkwo, R. Nakamura. Wearable approaches to neural interfaces. AIAA Journal, 2010, vol. 89, pp. 229-1564.
+[421] N. Fitzgerald, T. Okonkwo, M. Alvarez, K. Johnson. Implantable approaches to biosensors. Advanced Materials, 2024, vol. 116, pp. 226-1277.
+[422] N. Fitzgerald, M. Alvarez, H. Abara, A. Novak. Implantable approaches to tissue scaffolds. ACS Nano, 2020, vol. 77, pp. 585-1634.
+[423] N. Fitzgerald, I. Kaplan, N. Ahmed, O. Lindgren. Microfluidic approaches to neural interfaces. Optica, 2005, vol. 46, pp. 506-1120.
+[424] N. Fitzgerald, S. Patel, O. Lindgren, D. Murphy. Implantable approaches to tissue scaffolds. Physical Review B, 2018, vol. 137, pp. 243-1473.
+[425] N. Fitzgerald, I. Kaplan, T. Okonkwo, R. Nakamura. Wearable approaches to biosensors. Acta Materialia, 2016, vol. 72, pp. 452-1266.
+[426] N. Fitzgerald, L. Rossi, D. Murphy, G. Weber. Biodegradable approaches to neural interfaces. npj Computational Materials, 2012, vol. 58, pp. 32-1576.
+[427] N. Fitzgerald, R. Nakamura, G. Weber, N. Ahmed. Engineered approaches to neural interfaces. IEEE Transactions on Signal Processing, 2016, vol. 54, pp. 321-1551.
+[428] N. Fitzgerald, N. Ahmed, B. Svensson, T. Okonkwo. Microfluidic approaches to neural interfaces. Physical Review B, 2021, vol. 127, pp. 791-1056.
+[429] N. Fitzgerald, S. Patel, F. Costa, M. Alvarez. Biodegradable approaches to biosensors. ACS Nano, 2018, vol. 130, pp. 505-1414.
+[430] N. Fitzgerald, T. Okonkwo, O. Lindgren, E. Fischer. Microfluidic approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2011, vol. 62, pp. 533-1654.
+[431] N. Fitzgerald, J. Kim, F. Costa, T. Okonkwo. Engineered approaches to neural interfaces. Acta Materialia, 2020, vol. 50, pp. 863-1503.
+[432] N. Fitzgerald, C. Dubois, V. Sorensen, I. Kaplan. Microfluidic approaches to biosensors. Science Robotics, 2016, vol. 78, pp. 409-1650.
+[433] N. Fitzgerald, T. Okonkwo, K. Johnson, M. Alvarez. Biodegradable approaches to biosensors. npj Computational Materials, 2009, vol. 98, pp. 766-1482.
+[434] N. Fitzgerald, G. Weber, H. Abara, V. Sorensen. Biodegradable approaches to drug delivery. Optica, 2021, vol. 106, pp. 842-1150.
+[435] N. Fitzgerald, C. Dubois, P. O'Brien, O. Lindgren. Microfluidic approaches to biosensors. Advanced Materials, 2012, vol. 70, pp. 279-1725.
+[436] N. Fitzgerald, I. Kaplan, L. Rossi, D. Murphy. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2021, vol. 73, pp. 264-1153.
+[437] N. Fitzgerald, G. Weber, L. Rossi, B. Svensson. Microfluidic approaches to neural interfaces. Optica, 2017, vol. 98, pp. 599-1228.
+[438] N. Fitzgerald, A. Novak, F. Costa, H. Abara. Engineered approaches to drug delivery. Advanced Materials, 2011, vol. 72, pp. 321-1470.
+[439] N. Fitzgerald, K. Johnson, E. Fischer, L. Rossi. Microfluidic approaches to neural interfaces. Advanced Materials, 2014, vol. 60, pp. 160-1703.
+[440] N. Fitzgerald, E. Fischer, H. Abara, A. Novak. Biodegradable approaches to drug delivery. Nature Communications, 2006, vol. 22, pp. 769-1024.
+[441] N. Fitzgerald, C. Dubois, T. Okonkwo, F. Costa. Implantable approaches to neural interfaces. Applied Physics Letters, 2012, vol. 61, pp. 340-989.
+[442] N. Fitzgerald, L. Rossi, C. Dubois, I. Kaplan. Engineered approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2024, vol. 60, pp. 620-1366.
+[443] N. Fitzgerald, G. Weber, P. O'Brien, I. Kaplan. Biodegradable approaches to biosensors. Nature Communications, 2024, vol. 87, pp. 863-1586.
+[444] N. Fitzgerald, E. Fischer, B. Svensson, D. Murphy. Wearable approaches to drug delivery. npj Computational Materials, 2018, vol. 81, pp. 615-1312.
+[445] N. Fitzgerald, H. Abara, K. Johnson, L. Rossi. Wearable approaches to biosensors. Applied Physics Letters, 2020, vol. 72, pp. 14-904.
+[446] N. Fitzgerald, K. Johnson, V. Sorensen, J. Kim. Engineered approaches to neural interfaces. Advanced Materials, 2009, vol. 59, pp. 157-1646.
+[447] N. Fitzgerald, C. Dubois, T. Okonkwo, P. O'Brien. Implantable approaches to drug delivery. Nature Communications, 2022, vol. 50, pp. 210-1787.
+[448] N. Fitzgerald, M. Alvarez, R. Nakamura, D. Murphy. Microfluidic approaches to neural interfaces. Applied Physics Letters, 2006, vol. 71, pp. 362-1778.
+[449] N. Fitzgerald, A. Novak, V. Sorensen, C. Dubois. Microfluidic approaches to neural interfaces. Physical Review B, 2021, vol. 35, pp. 400-1511.
+[450] N. Fitzgerald, G. Weber, V. Sorensen, R. Nakamura. Microfluidic approaches to tissue scaffolds. Proceedings of NeurIPS, 2013, vol. 57, pp. 227-1478.
+[451] N. Fitzgerald, P. O'Brien, S. Patel, V. Sorensen. Implantable approaches to drug delivery. Physical Review B, 2010, vol. 34, pp. 214-1038.
+[452] N. Fitzgerald, E. Fischer, L. Rossi, N. Ahmed. Microfluidic approaches to tissue scaffolds. Physical Review B, 2009, vol. 47, pp. 447-965.
+[453] N. Fitzgerald, N. Ahmed, L. Rossi, G. Weber. Biodegradable approaches to biosensors. Optica, 2008, vol. 10, pp. 899-1742.
+[454] N. Fitzgerald, S. Patel, R. Nakamura, N. Ahmed. Wearable approaches to drug delivery. Journal of the American Chemical Society, 2012, vol. 40, pp. 405-989.
+[455] N. Fitzgerald, V. Sorensen, R. Nakamura, I. Kaplan. Biodegradable approaches to tissue scaffolds. Nature Communications, 2004, vol. 126, pp. 214-919.
+[456] N. Fitzgerald, K. Johnson, O. Lindgren, I. Kaplan. Biodegradable approaches to neural interfaces. Nature Communications, 2018, vol. 56, pp. 746-1673.
+[457] N. Fitzgerald, R. Nakamura, K. Johnson, J. Kim. Engineered approaches to tissue scaffolds. Applied Physics Letters, 2007, vol. 80, pp. 29-944.
+[458] N. Fitzgerald, I. Kaplan, F. Costa, D. Murphy. Microfluidic approaches to neural interfaces. Proceedings of NeurIPS, 2022, vol. 28, pp. 712-1090.
+[459] N. Fitzgerald, T. Okonkwo, R. Nakamura, F. Costa. Biodegradable approaches to biosensors. Physical Review B, 2011, vol. 67, pp. 164-1176.
+[460] N. Fitzgerald, G. Weber, P. O'Brien, O. Lindgren. Biodegradable approaches to tissue scaffolds. Advanced Materials, 2005, vol. 104, pp. 128-1591.
+[461] N. Fitzgerald, T. Okonkwo, C. Dubois, S. Patel. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2012, vol. 37, pp. 409-994.
+[462] N. Fitzgerald, F. Costa, N. Ahmed, J. Kim. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2019, vol. 89, pp. 803-1084.
+[463] N. Fitzgerald, I. Kaplan, K. Johnson, M. Alvarez. Microfluidic approaches to biosensors. Advanced Materials, 2022, vol. 95, pp. 333-1137.
+[464] N. Fitzgerald, H. Abara, E. Fischer, V. Sorensen. Biodegradable approaches to neural interfaces. Applied Physics Letters, 2016, vol. 43, pp. 849-1763.
+[465] N. Fitzgerald, R. Nakamura, H. Abara, O. Lindgren. Engineered approaches to neural interfaces. Journal of the American Chemical Society, 2024, vol. 76, pp. 875-960.
+[466] N. Fitzgerald, P. O'Brien, T. Okonkwo, S. Patel. Implantable approaches to neural interfaces. Journal of the American Chemical Society, 2024, vol. 107, pp. 352-1690.
+[467] N. Fitzgerald, S. Patel, P. O'Brien, O. Lindgren. Microfluidic approaches to biosensors. Science Robotics, 2020, vol. 47, pp. 598-1202.
+[468] N. Fitzgerald, M. Alvarez, V. Sorensen, J. Kim. Wearable approaches to neural interfaces. IEEE Transactions on Signal Processing, 2023, vol. 32, pp. 134-1426.
+[469] N. Fitzgerald, L. Rossi, K. Johnson, J. Kim. Engineered approaches to neural interfaces. Advanced Materials, 2021, vol. 26, pp. 280-905.
+[470] N. Fitzgerald, A. Novak, B. Svensson, S. Patel. Wearable approaches to biosensors. Advanced Materials, 2014, vol. 50, pp. 1-1188.
+[471] N. Fitzgerald, O. Lindgren, H. Abara, V. Sorensen. Biodegradable approaches to neural interfaces. Proceedings of NeurIPS, 2016, vol. 126, pp. 129-1135.
+[472] N. Fitzgerald, J. Kim, G. Weber, I. Kaplan. Biodegradable approaches to tissue scaffolds. Science Robotics, 2006, vol. 97, pp. 323-1474.
+[473] N. Fitzgerald, L. Rossi, I. Kaplan, E. Fischer. Engineered approaches to tissue scaffolds. AIAA Journal, 2024, vol. 17, pp. 838-928.
+[474] N. Fitzgerald, R. Nakamura, N. Ahmed, O. Lindgren. Engineered approaches to drug delivery. Applied Physics Letters, 2023, vol. 86, pp. 834-982.
+[475] N. Fitzgerald, B. Svensson, V. Sorensen, T. Okonkwo. Microfluidic approaches to tissue scaffolds. Acta Materialia, 2010, vol. 113, pp. 431-1447.
+[476] N. Fitzgerald, R. Nakamura, G. Weber, N. Ahmed. Microfluidic approaches to drug delivery. npj Computational Materials, 2016, vol. 25, pp. 219-1278.
+[477] N. Fitzgerald, M. Alvarez, K. Johnson, J. Kim. Engineered approaches to drug delivery. Nature Communications, 2022, vol. 118, pp. 900-932.
+[478] N. Fitzgerald, B. Svensson, S. Patel, P. O'Brien. Biodegradable approaches to biosensors. Journal of the American Chemical Society, 2021, vol. 34, pp. 231-950.
+[479] N. Fitzgerald, S. Patel, R. Nakamura, G. Weber. Wearable approaches to drug delivery. ACS Nano, 2007, vol. 36, pp. 658-1708.
+[480] N. Fitzgerald, N. Ahmed, S. Patel, E. Fischer. Wearable approaches to neural interfaces. Proceedings of NeurIPS, 2007, vol. 28, pp. 324-1028.
+[481] N. Fitzgerald, C. Dubois, H. Abara, E. Fischer. Microfluidic approaches to biosensors. AIAA Journal, 2017, vol. 121, pp. 832-920.
+[482] N. Fitzgerald, J. Kim, P. O'Brien, G. Weber. Engineered approaches to tissue scaffolds. Applied Physics Letters, 2011, vol. 27, pp. 550-1407.
+[483] N. Fitzgerald, V. Sorensen, E. Fischer, O. Lindgren. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2008, vol. 120, pp. 416-1145.
+[484] N. Fitzgerald, N. Ahmed, H. Abara, C. Dubois. Wearable approaches to neural interfaces. Acta Materialia, 2010, vol. 53, pp. 712-1007.
+[485] N. Fitzgerald, D. Murphy, O. Lindgren, T. Okonkwo. Engineered approaches to neural interfaces. Acta Materialia, 2015, vol. 117, pp. 417-1439.
+[486] N. Fitzgerald, G. Weber, I. Kaplan, L. Rossi. Engineered approaches to neural interfaces. Acta Materialia, 2021, vol. 15, pp. 804-1366.
+[487] N. Fitzgerald, B. Svensson, C. Dubois, O. Lindgren. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2012, vol. 51, pp. 422-1174.
+[488] N. Fitzgerald, I. Kaplan, N. Ahmed, P. O'Brien. Biodegradable approaches to drug delivery. Advanced Materials, 2020, vol. 46, pp. 7-1189.
+[489] N. Fitzgerald, G. Weber, S. Patel, K. Johnson. Microfluidic approaches to neural interfaces. npj Computational Materials, 2019, vol. 80, pp. 794-1448.
+[490] N. Fitzgerald, K. Johnson, O. Lindgren, C. Dubois. Engineered approaches to neural interfaces. Journal of the American Chemical Society, 2024, vol. 37, pp. 136-1456.
+[491] N. Fitzgerald, I. Kaplan, V. Sorensen, F. Costa. Biodegradable approaches to biosensors. Acta Materialia, 2006, vol. 71, pp. 730-1398.
+[492] N. Fitzgerald, J. Kim, P. O'Brien, M. Alvarez. Wearable approaches to biosensors. Nature Communications, 2024, vol. 52, pp. 497-1042.
+[493] N. Fitzgerald, L. Rossi, T. Okonkwo, N. Ahmed. Engineered approaches to drug delivery. Science Robotics, 2025, vol. 70, pp. 305-1054.
+[494] N. Fitzgerald, G. Weber, B. Svensson, H. Abara. Implantable approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2012, vol. 132, pp. 349-1080.
+[495] N. Fitzgerald, E. Fischer, C. Dubois, M. Alvarez. Wearable approaches to biosensors. Proceedings of NeurIPS, 2009, vol. 117, pp. 400-1175.
+[496] N. Fitzgerald, D. Murphy, E. Fischer, P. O'Brien. Microfluidic approaches to neural interfaces. Applied Physics Letters, 2023, vol. 21, pp. 561-1697.
+[497] N. Fitzgerald, O. Lindgren, C. Dubois, S. Patel. Wearable approaches to biosensors. Science Robotics, 2013, vol. 76, pp. 243-1254.
+[498] N. Fitzgerald, A. Novak, S. Patel, N. Ahmed. Engineered approaches to biosensors. IEEE Journal of Solid-State Circuits, 2025, vol. 21, pp. 790-1308.
+[499] N. Fitzgerald, L. Rossi, C. Dubois, G. Weber. Implantable approaches to biosensors. Journal of the American Chemical Society, 2012, vol. 25, pp. 269-1746.
+[500] N. Fitzgerald, I. Kaplan, T. Okonkwo, H. Abara. Wearable approaches to tissue scaffolds. ACS Nano, 2007, vol. 78, pp. 581-1565.
+[501] N. Fitzgerald, R. Nakamura, I. Kaplan, G. Weber. Wearable approaches to neural interfaces. Physical Review B, 2019, vol. 134, pp. 805-1137.
+[502] N. Fitzgerald, A. Novak, K. Johnson, H. Abara. Engineered approaches to neural interfaces. Advanced Materials, 2021, vol. 94, pp. 387-922.
+[503] N. Fitzgerald, A. Novak, C. Dubois, H. Abara. Biodegradable approaches to neural interfaces. Nature Communications, 2006, vol. 63, pp. 144-1212.
+[504] N. Fitzgerald, V. Sorensen, A. Novak, K. Johnson. Wearable approaches to biosensors. ACS Nano, 2023, vol. 80, pp. 43-1777.
+[505] N. Fitzgerald, B. Svensson, O. Lindgren, J. Kim. Wearable approaches to tissue scaffolds. Nature Communications, 2011, vol. 12, pp. 830-1336.
+[506] N. Fitzgerald, D. Murphy, C. Dubois, J. Kim. Implantable approaches to drug delivery. Applied Physics Letters, 2010, vol. 92, pp. 263-963.
+[507] N. Fitzgerald, A. Novak, I. Kaplan, M. Alvarez. Engineered approaches to drug delivery. Applied Physics Letters, 2018, vol. 18, pp. 441-1326.
+[508] N. Fitzgerald, B. Svensson, R. Nakamura, J. Kim. Engineered approaches to drug delivery. Applied Physics Letters, 2008, vol. 19, pp. 15-1796.
+[509] N. Fitzgerald, E. Fischer, C. Dubois, R. Nakamura. Wearable approaches to biosensors. Journal of the American Chemical Society, 2021, vol. 67, pp. 807-1321.
+[510] N. Fitzgerald, K. Johnson, F. Costa, O. Lindgren. Biodegradable approaches to neural interfaces. Nature Communications, 2022, vol. 62, pp. 531-1325.
+[511] N. Fitzgerald, R. Nakamura, E. Fischer, M. Alvarez. Biodegradable approaches to neural interfaces. Proceedings of NeurIPS, 2025, vol. 90, pp. 115-1108.
+[512] N. Fitzgerald, E. Fischer, F. Costa, K. Johnson. Engineered approaches to drug delivery. Acta Materialia, 2022, vol. 91, pp. 358-1435.
+[513] N. Fitzgerald, G. Weber, F. Costa, V. Sorensen. Engineered approaches to biosensors. npj Computational Materials, 2014, vol. 19, pp. 394-1715.
+[514] N. Fitzgerald, H. Abara, R. Nakamura, C. Dubois. Microfluidic approaches to neural interfaces. Science Robotics, 2018, vol. 115, pp. 326-1112.
+[515] N. Fitzgerald, G. Weber, D. Murphy, A. Novak. Implantable approaches to neural interfaces. Physical Review B, 2019, vol. 140, pp. 685-1490.
+[516] N. Fitzgerald, B. Svensson, K. Johnson, A. Novak. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2020, vol. 53, pp. 337-1641.
+[517] N. Fitzgerald, B. Svensson, S. Patel, L. Rossi. Microfluidic approaches to biosensors. IEEE Journal of Solid-State Circuits, 2016, vol. 15, pp. 765-1415.
+[518] N. Fitzgerald, C. Dubois, O. Lindgren, K. Johnson. Microfluidic approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2008, vol. 64, pp. 701-1481.
+[519] N. Fitzgerald, L. Rossi, K. Johnson, G. Weber. Microfluidic approaches to biosensors. IEEE Journal of Solid-State Circuits, 2021, vol. 107, pp. 381-1625.
+[520] N. Fitzgerald, J. Kim, A. Novak, B. Svensson. Implantable approaches to tissue scaffolds. AIAA Journal, 2011, vol. 32, pp. 540-1225.
+[521] N. Fitzgerald, I. Kaplan, F. Costa, V. Sorensen. Implantable approaches to neural interfaces. AIAA Journal, 2007, vol. 47, pp. 2-1127.
+[522] N. Fitzgerald, V. Sorensen, S. Patel, K. Johnson. Wearable approaches to neural interfaces. Applied Physics Letters, 2010, vol. 132, pp. 559-933.
+[523] N. Fitzgerald, G. Weber, E. Fischer, O. Lindgren. Implantable approaches to drug delivery. Optica, 2015, vol. 27, pp. 55-943.
+[524] N. Fitzgerald, C. Dubois, S. Patel, N. Ahmed. Implantable approaches to drug delivery. Acta Materialia, 2011, vol. 115, pp. 662-1122.
+[525] N. Fitzgerald, R. Nakamura, P. O'Brien, K. Johnson. Biodegradable approaches to tissue scaffolds. Applied Physics Letters, 2004, vol. 13, pp. 776-1201.
+[526] N. Fitzgerald, R. Nakamura, N. Ahmed, G. Weber. Biodegradable approaches to biosensors. Applied Physics Letters, 2014, vol. 65, pp. 732-1557.
+[527] N. Fitzgerald, V. Sorensen, G. Weber, K. Johnson. Implantable approaches to neural interfaces. npj Computational Materials, 2006, vol. 116, pp. 302-1306.
+[528] N. Fitzgerald, H. Abara, S. Patel, N. Ahmed. Microfluidic approaches to drug delivery. Proceedings of NeurIPS, 2019, vol. 10, pp. 176-1273.
+[529] N. Fitzgerald, V. Sorensen, G. Weber, S. Patel. Wearable approaches to biosensors. Applied Physics Letters, 2016, vol. 54, pp. 677-1288.
+[530] N. Fitzgerald, G. Weber, L. Rossi, K. Johnson. Biodegradable approaches to drug delivery. Journal of the American Chemical Society, 2014, vol. 24, pp. 691-979.
+[531] N. Fitzgerald, B. Svensson, K. Johnson, G. Weber. Biodegradable approaches to tissue scaffolds. npj Computational Materials, 2021, vol. 26, pp. 63-1494.
+[532] N. Fitzgerald, D. Murphy, G. Weber, M. Alvarez. Implantable approaches to neural interfaces. ACS Nano, 2021, vol. 59, pp. 524-1310.
+[533] N. Fitzgerald, S. Patel, J. Kim, A. Novak. Wearable approaches to tissue scaffolds. Science Robotics, 2014, vol. 73, pp. 798-1752.
+[534] N. Fitzgerald, T. Okonkwo, M. Alvarez, R. Nakamura. Wearable approaches to biosensors. npj Computational Materials, 2020, vol. 92, pp. 487-1121.
+[535] N. Fitzgerald, K. Johnson, H. Abara, D. Murphy. Engineered approaches to drug delivery. Applied Physics Letters, 2022, vol. 25, pp. 630-1670.
+[536] N. Fitzgerald, T. Okonkwo, K. Johnson, L. Rossi. Wearable approaches to tissue scaffolds. Journal of the American Chemical Society, 2023, vol. 20, pp. 556-1265.
+[537] N. Fitzgerald, O. Lindgren, I. Kaplan, T. Okonkwo. Engineered approaches to drug delivery. Proceedings of NeurIPS, 2020, vol. 15, pp. 875-1346.
+[538] N. Fitzgerald, J. Kim, C. Dubois, T. Okonkwo. Wearable approaches to drug delivery. Advanced Materials, 2012, vol. 54, pp. 490-1475.
+[539] N. Fitzgerald, S. Patel, C. Dubois, D. Murphy. Engineered approaches to neural interfaces. npj Computational Materials, 2004, vol. 57, pp. 805-1192.
+[540] N. Fitzgerald, T. Okonkwo, K. Johnson, N. Ahmed. Wearable approaches to drug delivery. Journal of the American Chemical Society, 2004, vol. 84, pp. 515-1329.
+[541] N. Fitzgerald, T. Okonkwo, I. Kaplan, N. Ahmed. Engineered approaches to tissue scaffolds. Physical Review B, 2013, vol. 18, pp. 744-1604.
+[542] N. Fitzgerald, B. Svensson, C. Dubois, L. Rossi. Microfluidic approaches to drug delivery. Applied Physics Letters, 2013, vol. 75, pp. 227-1004.
+[543] N. Fitzgerald, D. Murphy, M. Alvarez, N. Ahmed. Microfluidic approaches to biosensors. ACS Nano, 2010, vol. 133, pp. 619-1652.
+[544] N. Fitzgerald, F. Costa, C. Dubois, R. Nakamura. Wearable approaches to drug delivery. Science Robotics, 2019, vol. 123, pp. 480-956.
+[545] N. Fitzgerald, C. Dubois, V. Sorensen, B. Svensson. Engineered approaches to biosensors. Physical Review B, 2018, vol. 30, pp. 320-1393.
+[546] N. Fitzgerald, M. Alvarez, O. Lindgren, S. Patel. Implantable approaches to drug delivery. Proceedings of NeurIPS, 2011, vol. 44, pp. 127-949.
+[547] N. Fitzgerald, K. Johnson, P. O'Brien, H. Abara. Engineered approaches to neural interfaces. Physical Review B, 2005, vol. 49, pp. 296-1492.
+[548] N. Fitzgerald, R. Nakamura, M. Alvarez, F. Costa. Implantable approaches to tissue scaffolds. Journal of the American Chemical Society, 2014, vol. 45, pp. 678-1529.
+[549] N. Fitzgerald, C. Dubois, T. Okonkwo, A. Novak. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2004, vol. 21, pp. 262-1199.
+[550] N. Fitzgerald, D. Murphy, E. Fischer, M. Alvarez. Engineered approaches to drug delivery. Science Robotics, 2006, vol. 106, pp. 460-1487.
+[551] N. Fitzgerald, S. Patel, O. Lindgren, P. O'Brien. Engineered approaches to neural interfaces. Physical Review B, 2014, vol. 26, pp. 143-1785.
+[552] N. Fitzgerald, K. Johnson, B. Svensson, H. Abara. Wearable approaches to drug delivery. Science Robotics, 2021, vol. 27, pp. 443-1133.
+[553] N. Fitzgerald, K. Johnson, D. Murphy, R. Nakamura. Wearable approaches to neural interfaces. Physical Review B, 2013, vol. 49, pp. 542-1141.
+[554] N. Fitzgerald, J. Kim, D. Murphy, M. Alvarez. Biodegradable approaches to neural interfaces. Proceedings of NeurIPS, 2007, vol. 33, pp. 361-1106.
+[555] N. Fitzgerald, V. Sorensen, I. Kaplan, K. Johnson. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2020, vol. 115, pp. 171-1454.
+[556] N. Fitzgerald, H. Abara, D. Murphy, T. Okonkwo. Engineered approaches to tissue scaffolds. Nature Communications, 2019, vol. 17, pp. 358-1158.
+[557] N. Fitzgerald, F. Costa, H. Abara, I. Kaplan. Engineered approaches to drug delivery. Physical Review B, 2013, vol. 77, pp. 358-1726.
+[558] N. Fitzgerald, P. O'Brien, K. Johnson, E. Fischer. Engineered approaches to tissue scaffolds. AIAA Journal, 2005, vol. 106, pp. 542-1523.
+[559] N. Fitzgerald, M. Alvarez, P. O'Brien, C. Dubois. Engineered approaches to tissue scaffolds. npj Computational Materials, 2020, vol. 13, pp. 601-968.
+[560] N. Fitzgerald, H. Abara, I. Kaplan, E. Fischer. Wearable approaches to drug delivery. AIAA Journal, 2012, vol. 109, pp. 388-1368.
+[561] N. Fitzgerald, E. Fischer, F. Costa, N. Ahmed. Implantable approaches to biosensors. ACS Nano, 2025, vol. 69, pp. 666-1669.
+[562] N. Fitzgerald, E. Fischer, S. Patel, M. Alvarez. Wearable approaches to biosensors. ACS Nano, 2013, vol. 125, pp. 481-1668.
+[563] N. Fitzgerald, E. Fischer, D. Murphy, I. Kaplan. Biodegradable approaches to biosensors. Optica, 2025, vol. 51, pp. 706-1783.
+[564] N. Fitzgerald, R. Nakamura, F. Costa, G. Weber. Biodegradable approaches to drug delivery. Applied Physics Letters, 2006, vol. 63, pp. 787-1225.
+[565] N. Fitzgerald, J. Kim, D. Murphy, R. Nakamura. Wearable approaches to tissue scaffolds. Applied Physics Letters, 2015, vol. 87, pp. 147-1328.
+[566] N. Fitzgerald, I. Kaplan, O. Lindgren, C. Dubois. Biodegradable approaches to neural interfaces. IEEE Transactions on Signal Processing, 2022, vol. 99, pp. 364-1510.
+[567] N. Fitzgerald, E. Fischer, H. Abara, D. Murphy. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2013, vol. 28, pp. 345-934.
+[568] N. Fitzgerald, C. Dubois, D. Murphy, B. Svensson. Implantable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2006, vol. 40, pp. 725-1770.
+[569] N. Fitzgerald, E. Fischer, F. Costa, T. Okonkwo. Biodegradable approaches to drug delivery. Advanced Materials, 2012, vol. 90, pp. 72-1292.
+[570] N. Fitzgerald, N. Ahmed, I. Kaplan, O. Lindgren. Engineered approaches to biosensors. IEEE Journal of Solid-State Circuits, 2011, vol. 56, pp. 525-1142.
+[571] N. Fitzgerald, N. Ahmed, C. Dubois, G. Weber. Engineered approaches to biosensors. Nature Communications, 2010, vol. 136, pp. 409-1105.
+[572] N. Fitzgerald, F. Costa, R. Nakamura, N. Ahmed. Wearable approaches to biosensors. Proceedings of NeurIPS, 2005, vol. 66, pp. 353-1613.
+[573] N. Fitzgerald, A. Novak, O. Lindgren, H. Abara. Implantable approaches to drug delivery. ACS Nano, 2016, vol. 52, pp. 817-1271.
+[574] N. Fitzgerald, A. Novak, L. Rossi, E. Fischer. Wearable approaches to tissue scaffolds. Proceedings of NeurIPS, 2009, vol. 63, pp. 270-1538.
+[575] N. Fitzgerald, E. Fischer, N. Ahmed, B. Svensson. Wearable approaches to biosensors. Optica, 2020, vol. 48, pp. 852-1393.
+[576] N. Fitzgerald, K. Johnson, V. Sorensen, T. Okonkwo. Microfluidic approaches to neural interfaces. Proceedings of NeurIPS, 2025, vol. 56, pp. 669-1289.
+[577] N. Fitzgerald, N. Ahmed, H. Abara, R. Nakamura. Wearable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2006, vol. 83, pp. 868-1152.
+[578] N. Fitzgerald, D. Murphy, B. Svensson, F. Costa. Microfluidic approaches to neural interfaces. Physical Review B, 2006, vol. 28, pp. 441-938.
+[579] N. Fitzgerald, M. Alvarez, R. Nakamura, O. Lindgren. Implantable approaches to tissue scaffolds. Proceedings of NeurIPS, 2020, vol. 131, pp. 36-1519.
+[580] N. Fitzgerald, J. Kim, G. Weber, F. Costa. Microfluidic approaches to drug delivery. Applied Physics Letters, 2024, vol. 56, pp. 29-915.
+[581] N. Fitzgerald, A. Novak, C. Dubois, R. Nakamura. Wearable approaches to biosensors. Proceedings of NeurIPS, 2021, vol. 27, pp. 747-1494.
+[582] N. Fitzgerald, J. Kim, M. Alvarez, L. Rossi. Wearable approaches to neural interfaces. Proceedings of NeurIPS, 2020, vol. 101, pp. 654-1470.
+[583] N. Fitzgerald, N. Ahmed, P. O'Brien, I. Kaplan. Implantable approaches to biosensors. Optica, 2008, vol. 136, pp. 160-1128.
+[584] N. Fitzgerald, J. Kim, O. Lindgren, M. Alvarez. Wearable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2005, vol. 41, pp. 287-1009.
+[585] N. Fitzgerald, V. Sorensen, O. Lindgren, H. Abara. Engineered approaches to biosensors. IEEE Journal of Solid-State Circuits, 2025, vol. 89, pp. 269-1274.
+[586] N. Fitzgerald, T. Okonkwo, K. Johnson, N. Ahmed. Engineered approaches to neural interfaces. Physical Review B, 2011, vol. 84, pp. 803-1172.
+[587] N. Fitzgerald, D. Murphy, B. Svensson, H. Abara. Microfluidic approaches to tissue scaffolds. ACS Nano, 2016, vol. 40, pp. 125-1016.
+[588] N. Fitzgerald, H. Abara, T. Okonkwo, A. Novak. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2013, vol. 28, pp. 695-941.
+[589] N. Fitzgerald, E. Fischer, J. Kim, S. Patel. Implantable approaches to neural interfaces. Applied Physics Letters, 2023, vol. 31, pp. 744-1601.
+[590] N. Fitzgerald, N. Ahmed, S. Patel, R. Nakamura. Implantable approaches to biosensors. Advanced Materials, 2018, vol. 48, pp. 567-1023.
+[591] N. Fitzgerald, N. Ahmed, T. Okonkwo, O. Lindgren. Biodegradable approaches to tissue scaffolds. AIAA Journal, 2016, vol. 116, pp. 702-1754.
+[592] N. Fitzgerald, V. Sorensen, K. Johnson, R. Nakamura. Engineered approaches to tissue scaffolds. npj Computational Materials, 2024, vol. 18, pp. 65-1774.
+[593] N. Fitzgerald, V. Sorensen, K. Johnson, L. Rossi. Implantable approaches to neural interfaces. Applied Physics Letters, 2025, vol. 16, pp. 691-1515.
+[594] N. Fitzgerald, T. Okonkwo, V. Sorensen, K. Johnson. Biodegradable approaches to tissue scaffolds. AIAA Journal, 2020, vol. 18, pp. 278-1221.
+[595] N. Fitzgerald, M. Alvarez, G. Weber, L. Rossi. Microfluidic approaches to neural interfaces. npj Computational Materials, 2016, vol. 126, pp. 606-975.
+[596] N. Fitzgerald, D. Murphy, A. Novak, G. Weber. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2021, vol. 16, pp. 210-1211.
+[597] N. Fitzgerald, J. Kim, L. Rossi, N. Ahmed. Implantable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2019, vol. 41, pp. 805-1522.
+[598] N. Fitzgerald, E. Fischer, R. Nakamura, S. Patel. Implantable approaches to neural interfaces. npj Computational Materials, 2014, vol. 93, pp. 382-1268.
+[599] N. Fitzgerald, O. Lindgren, F. Costa, V. Sorensen. Implantable approaches to biosensors. npj Computational Materials, 2025, vol. 69, pp. 869-1634.
+[600] N. Fitzgerald, G. Weber, H. Abara, N. Ahmed. Biodegradable approaches to tissue scaffolds. Proceedings of NeurIPS, 2017, vol. 67, pp. 380-971.
+[601] N. Fitzgerald, B. Svensson, G. Weber, H. Abara. Biodegradable approaches to tissue scaffolds. Physical Review B, 2005, vol. 58, pp. 314-1696.
+[602] N. Fitzgerald, D. Murphy, M. Alvarez, I. Kaplan. Implantable approaches to biosensors. Nature Communications, 2017, vol. 51, pp. 11-1600.
+[603] N. Fitzgerald, A. Novak, E. Fischer, R. Nakamura. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2005, vol. 17, pp. 268-1390.
+[604] N. Fitzgerald, C. Dubois, A. Novak, M. Alvarez. Biodegradable approaches to drug delivery. Applied Physics Letters, 2024, vol. 55, pp. 325-1076.
+[605] N. Fitzgerald, E. Fischer, V. Sorensen, F. Costa. Wearable approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2015, vol. 85, pp. 366-1046.
+[606] N. Fitzgerald, B. Svensson, T. Okonkwo, O. Lindgren. Implantable approaches to tissue scaffolds. ACS Nano, 2007, vol. 131, pp. 464-1255.
+[607] N. Fitzgerald, P. O'Brien, K. Johnson, H. Abara. Wearable approaches to tissue scaffolds. Acta Materialia, 2006, vol. 42, pp. 838-1273.
+[608] N. Fitzgerald, H. Abara, S. Patel, M. Alvarez. Implantable approaches to biosensors. npj Computational Materials, 2007, vol. 42, pp. 538-1269.
+[609] N. Fitzgerald, M. Alvarez, F. Costa, C. Dubois. Microfluidic approaches to tissue scaffolds. Journal of the American Chemical Society, 2018, vol. 51, pp. 683-1188.
+[610] N. Fitzgerald, R. Nakamura, O. Lindgren, J. Kim. Implantable approaches to neural interfaces. Science Robotics, 2018, vol. 117, pp. 125-1072.
+[611] N. Fitzgerald, D. Murphy, L. Rossi, F. Costa. Implantable approaches to drug delivery. IEEE Transactions on Signal Processing, 2009, vol. 35, pp. 425-1577.
+[612] N. Fitzgerald, J. Kim, V. Sorensen, F. Costa. Biodegradable approaches to biosensors. AIAA Journal, 2013, vol. 83, pp. 824-1284.
+[613] N. Fitzgerald, I. Kaplan, R. Nakamura, D. Murphy. Biodegradable approaches to biosensors. Advanced Materials, 2009, vol. 72, pp. 35-1062.
+[614] N. Fitzgerald, O. Lindgren, L. Rossi, G. Weber. Microfluidic approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2011, vol. 91, pp. 632-1066.
+[615] N. Fitzgerald, T. Okonkwo, S. Patel, D. Murphy. Wearable approaches to drug delivery. Applied Physics Letters, 2012, vol. 112, pp. 756-1274.
+[616] N. Fitzgerald, L. Rossi, J. Kim, I. Kaplan. Microfluidic approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2012, vol. 57, pp. 365-1230.
+[617] N. Fitzgerald, S. Patel, D. Murphy, L. Rossi. Microfluidic approaches to neural interfaces. Journal of the American Chemical Society, 2008, vol. 63, pp. 805-952.
+[618] N. Fitzgerald, G. Weber, K. Johnson, A. Novak. Engineered approaches to tissue scaffolds. Advanced Materials, 2022, vol. 45, pp. 833-1130.
+[619] N. Fitzgerald, V. Sorensen, A. Novak, P. O'Brien. Implantable approaches to biosensors. Optica, 2010, vol. 44, pp. 265-1445.
+[620] N. Fitzgerald, G. Weber, T. Okonkwo, F. Costa. Implantable approaches to tissue scaffolds. Proceedings of NeurIPS, 2008, vol. 63, pp. 348-1472.
+[621] N. Fitzgerald, J. Kim, A. Novak, R. Nakamura. Implantable approaches to neural interfaces. Science Robotics, 2008, vol. 68, pp. 452-1287.
+[622] N. Fitzgerald, S. Patel, B. Svensson, H. Abara. Engineered approaches to biosensors. Optica, 2012, vol. 104, pp. 322-1200.
+[623] N. Fitzgerald, I. Kaplan, A. Novak, K. Johnson. Implantable approaches to drug delivery. Acta Materialia, 2014, vol. 110, pp. 500-1202.
+[624] N. Fitzgerald, T. Okonkwo, A. Novak, R. Nakamura. Microfluidic approaches to drug delivery. Optica, 2011, vol. 94, pp. 8-1371.
+[625] N. Fitzgerald, A. Novak, E. Fischer, N. Ahmed. Implantable approaches to biosensors. Nature Communications, 2006, vol. 120, pp. 201-1147.
+[626] N. Fitzgerald, D. Murphy, M. Alvarez, N. Ahmed. Microfluidic approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2025, vol. 20, pp. 321-1253.
+[627] N. Fitzgerald, R. Nakamura, H. Abara, A. Novak. Implantable approaches to drug delivery. Physical Review B, 2016, vol. 37, pp. 752-1592.
+[628] N. Fitzgerald, H. Abara, C. Dubois, V. Sorensen. Microfluidic approaches to neural interfaces. Physical Review B, 2010, vol. 32, pp. 238-1313.
+[629] N. Fitzgerald, B. Svensson, C. Dubois, J. Kim. Microfluidic approaches to drug delivery. Applied Physics Letters, 2008, vol. 119, pp. 300-904.
+[630] N. Fitzgerald, I. Kaplan, A. Novak, E. Fischer. Microfluidic approaches to tissue scaffolds. Applied Physics Letters, 2009, vol. 41, pp. 812-976.
+[631] N. Fitzgerald, A. Novak, J. Kim, M. Alvarez. Biodegradable approaches to neural interfaces. Applied Physics Letters, 2005, vol. 110, pp. 329-1530.
+[632] N. Fitzgerald, G. Weber, M. Alvarez, C. Dubois. Implantable approaches to neural interfaces. Advanced Materials, 2024, vol. 26, pp. 845-1464.
+[633] N. Fitzgerald, N. Ahmed, S. Patel, H. Abara. Engineered approaches to tissue scaffolds. Advanced Materials, 2007, vol. 48, pp. 647-1768.
+[634] N. Fitzgerald, I. Kaplan, F. Costa, J. Kim. Biodegradable approaches to drug delivery. Optica, 2006, vol. 55, pp. 48-1550.
+[635] N. Fitzgerald, N. Ahmed, L. Rossi, G. Weber. Microfluidic approaches to tissue scaffolds. Acta Materialia, 2018, vol. 131, pp. 724-1610.
+[636] N. Fitzgerald, K. Johnson, C. Dubois, R. Nakamura. Microfluidic approaches to biosensors. Nature Communications, 2017, vol. 29, pp. 507-1419.
+[637] N. Fitzgerald, I. Kaplan, N. Ahmed, D. Murphy. Biodegradable approaches to tissue scaffolds. Nature Communications, 2011, vol. 93, pp. 837-1748.
+[638] N. Fitzgerald, L. Rossi, K. Johnson, D. Murphy. Biodegradable approaches to tissue scaffolds. Proceedings of NeurIPS, 2008, vol. 64, pp. 423-1543.
+[639] N. Fitzgerald, B. Svensson, T. Okonkwo, J. Kim. Implantable approaches to tissue scaffolds. Science Robotics, 2006, vol. 85, pp. 771-1558.
+[640] N. Fitzgerald, V. Sorensen, L. Rossi, S. Patel. Biodegradable approaches to biosensors. Advanced Materials, 2007, vol. 139, pp. 880-1369.
+[641] N. Fitzgerald, G. Weber, A. Novak, O. Lindgren. Implantable approaches to tissue scaffolds. Acta Materialia, 2013, vol. 129, pp. 277-1469.
+[642] N. Fitzgerald, B. Svensson, C. Dubois, P. O'Brien. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2024, vol. 124, pp. 513-1452.
+[643] N. Fitzgerald, O. Lindgren, P. O'Brien, V. Sorensen. Biodegradable approaches to biosensors. npj Computational Materials, 2009, vol. 47, pp. 378-1641.
+[644] N. Fitzgerald, R. Nakamura, A. Novak, S. Patel. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2024, vol. 59, pp. 262-973.
+[645] N. Fitzgerald, I. Kaplan, N. Ahmed, S. Patel. Microfluidic approaches to neural interfaces. npj Computational Materials, 2012, vol. 140, pp. 864-1285.
+[646] N. Fitzgerald, C. Dubois, H. Abara, A. Novak. Biodegradable approaches to tissue scaffolds. Applied Physics Letters, 2005, vol. 34, pp. 724-1650.
+[647] N. Fitzgerald, T. Okonkwo, A. Novak, F. Costa. Engineered approaches to biosensors. ACS Nano, 2016, vol. 57, pp. 845-1460.
+[648] N. Fitzgerald, E. Fischer, O. Lindgren, S. Patel. Biodegradable approaches to tissue scaffolds. Acta Materialia, 2015, vol. 13, pp. 765-1368.
+[649] N. Fitzgerald, R. Nakamura, P. O'Brien, S. Patel. Microfluidic approaches to biosensors. Physical Review B, 2011, vol. 98, pp. 540-1759.
+[650] N. Fitzgerald, J. Kim, C. Dubois, N. Ahmed. Wearable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2014, vol. 55, pp. 286-1103.
+[651] N. Fitzgerald, I. Kaplan, M. Alvarez, V. Sorensen. Implantable approaches to biosensors. Science Robotics, 2020, vol. 81, pp. 441-1705.
+[652] N. Fitzgerald, H. Abara, T. Okonkwo, O. Lindgren. Implantable approaches to biosensors. IEEE Transactions on Signal Processing, 2013, vol. 98, pp. 362-1601.
+[653] N. Fitzgerald, I. Kaplan, V. Sorensen, R. Nakamura. Implantable approaches to neural interfaces. ACS Nano, 2012, vol. 12, pp. 868-1554.
+[654] N. Fitzgerald, N. Ahmed, V. Sorensen, H. Abara. Implantable approaches to tissue scaffolds. Science Robotics, 2013, vol. 129, pp. 306-1256.
+[655] N. Fitzgerald, G. Weber, R. Nakamura, E. Fischer. Engineered approaches to neural interfaces. Applied Physics Letters, 2019, vol. 100, pp. 455-1712.
+[656] N. Fitzgerald, R. Nakamura, J. Kim, A. Novak. Microfluidic approaches to tissue scaffolds. Physical Review B, 2008, vol. 95, pp. 342-1375.
+[657] N. Fitzgerald, O. Lindgren, B. Svensson, I. Kaplan. Microfluidic approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2013, vol. 33, pp. 372-1121.
+
+Service and Invited Talks
+Invited talk, University of Illinois Urbana-Champaign, 2024.
+Invited talk, Northwestern University, 2014.
+Invited talk, Northwestern University, 2016.
+Invited talk, Cornell University, 2011.
+Invited talk, University of Maryland, 2023.
+Invited talk, Massachusetts Institute of Technology, 2012.
+Invited talk, Carnegie Mellon University, 2010.
+Invited talk, University of Illinois Urbana-Champaign, 2013.
+Invited talk, University of Maryland, 2020.
+Invited talk, Stanford University, 2008.
+Invited talk, Duke University, 2021.
+Invited talk, University of Maryland, 2012.
+Invited talk, Northwestern University, 2017.
+Invited talk, University of Maryland, 2011.
+Invited talk, Stanford University, 2014.
+Invited talk, University of Maryland, 2021.
+Invited talk, Massachusetts Institute of Technology, 2022.
+Invited talk, University of Illinois Urbana-Champaign, 2010.
+Invited talk, Duke University, 2022.
+Invited talk, Northwestern University, 2012.
+Invited talk, Stanford University, 2023.
+Invited talk, Cornell University, 2008.
+Invited talk, Northwestern University, 2018.
+Invited talk, University of Illinois Urbana-Champaign, 2014.
+Invited talk, Carnegie Mellon University, 2017.
+Invited talk, University of Maryland, 2023.
+Invited talk, Northwestern University, 2025.
+Invited talk, Massachusetts Institute of Technology, 2025.
+Invited talk, Massachusetts Institute of Technology, 2016.
+Invited talk, University of Maryland, 2021.
+Invited talk, Cornell University, 2012.
+Invited talk, Northwestern University, 2010.
+Invited talk, Carnegie Mellon University, 2025.
+Invited talk, Stanford University, 2017.
+Invited talk, Stanford University, 2021.
+Invited talk, Stanford University, 2019.
+Invited talk, Cornell University, 2019.
+Invited talk, University of Maryland, 2009.
+Invited talk, Cornell University, 2012.
+Invited talk, Carnegie Mellon University, 2019.
+
+Complete Publication List (continued)
+[658] N. Fitzgerald, S. Patel, N. Ahmed, A. Novak. Wearable approaches to biosensors. AIAA Journal, 2012, vol. 40, pp. 880-1304.
+[659] N. Fitzgerald, J. Kim, G. Weber, C. Dubois. Wearable approaches to tissue scaffolds. npj Computational Materials, 2023, vol. 74, pp. 163-1220.
+[660] N. Fitzgerald, N. Ahmed, I. Kaplan, S. Patel. Wearable approaches to tissue scaffolds. Science Robotics, 2013, vol. 88, pp. 106-1230.
+[661] N. Fitzgerald, K. Johnson, F. Costa, C. Dubois. Microfluidic approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2015, vol. 68, pp. 463-1472.
+[662] N. Fitzgerald, P. O'Brien, F. Costa, K. Johnson. Microfluidic approaches to biosensors. npj Computational Materials, 2022, vol. 109, pp. 234-1785.
+[663] N. Fitzgerald, T. Okonkwo, V. Sorensen, F. Costa. Engineered approaches to neural interfaces. Acta Materialia, 2023, vol. 135, pp. 5-1243.
+[664] N. Fitzgerald, C. Dubois, P. O'Brien, A. Novak. Biodegradable approaches to neural interfaces. Physical Review B, 2013, vol. 41, pp. 328-1027.
+[665] N. Fitzgerald, G. Weber, S. Patel, O. Lindgren. Implantable approaches to neural interfaces. IEEE Transactions on Signal Processing, 2016, vol. 56, pp. 148-1087.
+[666] N. Fitzgerald, B. Svensson, V. Sorensen, G. Weber. Implantable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2009, vol. 39, pp. 67-1116.
+[667] N. Fitzgerald, H. Abara, P. O'Brien, R. Nakamura. Biodegradable approaches to drug delivery. IEEE Transactions on Signal Processing, 2011, vol. 98, pp. 352-1652.
+[668] N. Fitzgerald, D. Murphy, M. Alvarez, I. Kaplan. Microfluidic approaches to drug delivery. Optica, 2008, vol. 96, pp. 555-1057.
+[669] N. Fitzgerald, F. Costa, K. Johnson, G. Weber. Wearable approaches to biosensors. npj Computational Materials, 2013, vol. 108, pp. 9-1770.
+[670] N. Fitzgerald, R. Nakamura, F. Costa, N. Ahmed. Microfluidic approaches to tissue scaffolds. Optica, 2007, vol. 70, pp. 693-1019.
+[671] N. Fitzgerald, B. Svensson, N. Ahmed, R. Nakamura. Biodegradable approaches to tissue scaffolds. Proceedings of NeurIPS, 2025, vol. 63, pp. 414-1520.
+[672] N. Fitzgerald, P. O'Brien, R. Nakamura, B. Svensson. Biodegradable approaches to biosensors. AIAA Journal, 2024, vol. 25, pp. 231-1244.
+[673] N. Fitzgerald, D. Murphy, R. Nakamura, V. Sorensen. Microfluidic approaches to biosensors. Advanced Materials, 2022, vol. 11, pp. 584-1209.
+[674] N. Fitzgerald, L. Rossi, M. Alvarez, G. Weber. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2011, vol. 85, pp. 352-1439.
+[675] N. Fitzgerald, G. Weber, M. Alvarez, H. Abara. Wearable approaches to biosensors. Acta Materialia, 2007, vol. 91, pp. 345-1089.
+[676] N. Fitzgerald, N. Ahmed, C. Dubois, B. Svensson. Microfluidic approaches to tissue scaffolds. Science Robotics, 2021, vol. 68, pp. 256-1759.
+[677] N. Fitzgerald, S. Patel, T. Okonkwo, H. Abara. Implantable approaches to neural interfaces. Journal of the American Chemical Society, 2015, vol. 43, pp. 691-1050.
+[678] N. Fitzgerald, V. Sorensen, C. Dubois, G. Weber. Engineered approaches to tissue scaffolds. AIAA Journal, 2015, vol. 13, pp. 652-916.
+[679] N. Fitzgerald, K. Johnson, I. Kaplan, D. Murphy. Engineered approaches to neural interfaces. IEEE Transactions on Signal Processing, 2022, vol. 29, pp. 710-1729.
+[680] N. Fitzgerald, M. Alvarez, G. Weber, C. Dubois. Engineered approaches to drug delivery. Applied Physics Letters, 2017, vol. 25, pp. 235-1218.
+[681] N. Fitzgerald, R. Nakamura, K. Johnson, A. Novak. Microfluidic approaches to biosensors. Optica, 2009, vol. 116, pp. 100-1729.
+[682] N. Fitzgerald, K. Johnson, N. Ahmed, S. Patel. Implantable approaches to neural interfaces. ACS Nano, 2016, vol. 40, pp. 721-1753.
+[683] N. Fitzgerald, L. Rossi, O. Lindgren, K. Johnson. Biodegradable approaches to drug delivery. Applied Physics Letters, 2014, vol. 136, pp. 25-1558.
+[684] N. Fitzgerald, F. Costa, T. Okonkwo, R. Nakamura. Wearable approaches to drug delivery. IEEE Transactions on Signal Processing, 2016, vol. 43, pp. 347-1270.
+[685] N. Fitzgerald, L. Rossi, V. Sorensen, C. Dubois. Wearable approaches to biosensors. Advanced Materials, 2021, vol. 94, pp. 484-1056.
+[686] N. Fitzgerald, L. Rossi, S. Patel, A. Novak. Microfluidic approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2008, vol. 102, pp. 637-1035.
+[687] N. Fitzgerald, K. Johnson, R. Nakamura, I. Kaplan. Microfluidic approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2009, vol. 90, pp. 337-1677.
+[688] N. Fitzgerald, K. Johnson, J. Kim, I. Kaplan. Implantable approaches to drug delivery. Applied Physics Letters, 2004, vol. 69, pp. 243-1394.
+[689] N. Fitzgerald, V. Sorensen, P. O'Brien, M. Alvarez. Engineered approaches to biosensors. Optica, 2015, vol. 30, pp. 15-923.
+[690] N. Fitzgerald, V. Sorensen, J. Kim, S. Patel. Biodegradable approaches to neural interfaces. Acta Materialia, 2024, vol. 112, pp. 28-1209.
+[691] N. Fitzgerald, O. Lindgren, B. Svensson, H. Abara. Microfluidic approaches to tissue scaffolds. Applied Physics Letters, 2015, vol. 35, pp. 98-1310.
+[692] N. Fitzgerald, N. Ahmed, A. Novak, M. Alvarez. Biodegradable approaches to biosensors. Nature Communications, 2017, vol. 109, pp. 339-1429.
+[693] N. Fitzgerald, R. Nakamura, J. Kim, P. O'Brien. Microfluidic approaches to neural interfaces. Advanced Materials, 2009, vol. 12, pp. 865-1744.
+[694] N. Fitzgerald, T. Okonkwo, V. Sorensen, I. Kaplan. Wearable approaches to neural interfaces. Journal of the American Chemical Society, 2004, vol. 77, pp. 653-1097.
+[695] N. Fitzgerald, O. Lindgren, A. Novak, S. Patel. Biodegradable approaches to biosensors. ACS Nano, 2018, vol. 16, pp. 591-1664.
+[696] N. Fitzgerald, O. Lindgren, M. Alvarez, T. Okonkwo. Engineered approaches to biosensors. npj Computational Materials, 2024, vol. 25, pp. 280-1069.
+[697] N. Fitzgerald, A. Novak, C. Dubois, J. Kim. Biodegradable approaches to tissue scaffolds. Optica, 2016, vol. 79, pp. 161-1526.
+[698] N. Fitzgerald, I. Kaplan, T. Okonkwo, B. Svensson. Implantable approaches to biosensors. Advanced Materials, 2007, vol. 89, pp. 537-1484.
+[699] N. Fitzgerald, S. Patel, E. Fischer, R. Nakamura. Engineered approaches to drug delivery. Acta Materialia, 2010, vol. 67, pp. 507-1758.
+[700] N. Fitzgerald, A. Novak, L. Rossi, D. Murphy. Wearable approaches to neural interfaces. Journal of the American Chemical Society, 2016, vol. 85, pp. 125-1553.
+[701] N. Fitzgerald, M. Alvarez, P. O'Brien, K. Johnson. Implantable approaches to tissue scaffolds. Science Robotics, 2009, vol. 23, pp. 642-1310.
+[702] N. Fitzgerald, V. Sorensen, J. Kim, S. Patel. Implantable approaches to tissue scaffolds. ACS Nano, 2006, vol. 132, pp. 493-1361.
+[703] N. Fitzgerald, D. Murphy, E. Fischer, B. Svensson. Microfluidic approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2013, vol. 87, pp. 195-1544.
+[704] N. Fitzgerald, O. Lindgren, M. Alvarez, S. Patel. Microfluidic approaches to biosensors. IEEE Transactions on Signal Processing, 2004, vol. 111, pp. 776-1289.
+[705] N. Fitzgerald, C. Dubois, G. Weber, O. Lindgren. Microfluidic approaches to biosensors. Journal of the American Chemical Society, 2005, vol. 96, pp. 761-1372.
+[706] N. Fitzgerald, N. Ahmed, A. Novak, E. Fischer. Implantable approaches to neural interfaces. IEEE Journal of Solid-State Circuits, 2016, vol. 112, pp. 537-1455.
+[707] N. Fitzgerald, J. Kim, K. Johnson, B. Svensson. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2005, vol. 101, pp. 447-995.
+[708] N. Fitzgerald, P. O'Brien, T. Okonkwo, K. Johnson. Microfluidic approaches to tissue scaffolds. Science Robotics, 2017, vol. 15, pp. 179-1064.
+[709] N. Fitzgerald, S. Patel, B. Svensson, F. Costa. Engineered approaches to biosensors. Physical Review B, 2005, vol. 139, pp. 694-1355.
+[710] N. Fitzgerald, J. Kim, N. Ahmed, D. Murphy. Microfluidic approaches to tissue scaffolds. Optica, 2011, vol. 86, pp. 577-1122.
+[711] N. Fitzgerald, T. Okonkwo, O. Lindgren, G. Weber. Biodegradable approaches to neural interfaces. Journal of the American Chemical Society, 2011, vol. 91, pp. 831-1321.
+[712] N. Fitzgerald, F. Costa, K. Johnson, M. Alvarez. Implantable approaches to biosensors. Advanced Materials, 2009, vol. 84, pp. 852-1596.
+[713] N. Fitzgerald, L. Rossi, G. Weber, S. Patel. Wearable approaches to drug delivery. npj Computational Materials, 2025, vol. 46, pp. 724-1630.
+[714] N. Fitzgerald, A. Novak, S. Patel, F. Costa. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2024, vol. 72, pp. 86-944.
+[715] N. Fitzgerald, R. Nakamura, N. Ahmed, O. Lindgren. Wearable approaches to biosensors. Applied Physics Letters, 2011, vol. 67, pp. 227-1486.
+[716] N. Fitzgerald, J. Kim, I. Kaplan, A. Novak. Engineered approaches to drug delivery. Optica, 2025, vol. 86, pp. 716-994.
+[717] N. Fitzgerald, T. Okonkwo, P. O'Brien, B. Svensson. Biodegradable approaches to neural interfaces. Physical Review B, 2025, vol. 94, pp. 676-1282.
+[718] N. Fitzgerald, A. Novak, H. Abara, J. Kim. Engineered approaches to biosensors. Optica, 2021, vol. 128, pp. 148-1570.
+[719] N. Fitzgerald, J. Kim, T. Okonkwo, P. O'Brien. Engineered approaches to neural interfaces. Science Robotics, 2023, vol. 88, pp. 679-1025.
+[720] N. Fitzgerald, E. Fischer, S. Patel, K. Johnson. Biodegradable approaches to drug delivery. Optica, 2018, vol. 79, pp. 537-1481.
+[721] N. Fitzgerald, J. Kim, C. Dubois, O. Lindgren. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2021, vol. 39, pp. 839-1416.
+[722] N. Fitzgerald, I. Kaplan, F. Costa, E. Fischer. Biodegradable approaches to drug delivery. Physical Review B, 2020, vol. 134, pp. 593-1162.
+[723] N. Fitzgerald, V. Sorensen, F. Costa, K. Johnson. Engineered approaches to neural interfaces. Proceedings of NeurIPS, 2004, vol. 36, pp. 223-1119.
+[724] N. Fitzgerald, R. Nakamura, P. O'Brien, N. Ahmed. Wearable approaches to biosensors. Acta Materialia, 2021, vol. 94, pp. 531-1170.
+[725] N. Fitzgerald, K. Johnson, E. Fischer, A. Novak. Wearable approaches to tissue scaffolds. npj Computational Materials, 2012, vol. 106, pp. 45-1606.
+[726] N. Fitzgerald, H. Abara, V. Sorensen, B. Svensson. Microfluidic approaches to drug delivery. Journal of the American Chemical Society, 2009, vol. 138, pp. 59-978.
+[727] N. Fitzgerald, K. Johnson, M. Alvarez, H. Abara. Microfluidic approaches to biosensors. IEEE Journal of Solid-State Circuits, 2008, vol. 114, pp. 128-1513.
+[728] N. Fitzgerald, B. Svensson, P. O'Brien, K. Johnson. Wearable approaches to biosensors. ACS Nano, 2025, vol. 119, pp. 421-1744.
+[729] N. Fitzgerald, I. Kaplan, E. Fischer, M. Alvarez. Implantable approaches to drug delivery. Physical Review B, 2020, vol. 45, pp. 893-1727.
+[730] N. Fitzgerald, K. Johnson, A. Novak, R. Nakamura. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2012, vol. 87, pp. 172-1798.
+[731] N. Fitzgerald, S. Patel, K. Johnson, O. Lindgren. Engineered approaches to neural interfaces. ACS Nano, 2015, vol. 93, pp. 604-1173.
+[732] N. Fitzgerald, A. Novak, N. Ahmed, C. Dubois. Engineered approaches to biosensors. Applied Physics Letters, 2018, vol. 44, pp. 249-1688.
+[733] N. Fitzgerald, J. Kim, S. Patel, R. Nakamura. Microfluidic approaches to tissue scaffolds. AIAA Journal, 2016, vol. 72, pp. 100-1367.
+[734] N. Fitzgerald, M. Alvarez, R. Nakamura, J. Kim. Microfluidic approaches to tissue scaffolds. AIAA Journal, 2004, vol. 83, pp. 650-989.
+[735] N. Fitzgerald, C. Dubois, I. Kaplan, G. Weber. Biodegradable approaches to tissue scaffolds. Nature Communications, 2014, vol. 121, pp. 31-1159.
+[736] N. Fitzgerald, H. Abara, C. Dubois, O. Lindgren. Biodegradable approaches to neural interfaces. Advanced Materials, 2023, vol. 101, pp. 847-1575.
+[737] N. Fitzgerald, N. Ahmed, I. Kaplan, P. O'Brien. Implantable approaches to biosensors. Physical Review B, 2006, vol. 79, pp. 73-955.
+[738] N. Fitzgerald, G. Weber, O. Lindgren, B. Svensson. Engineered approaches to neural interfaces. Physical Review B, 2008, vol. 95, pp. 494-1083.
+[739] N. Fitzgerald, E. Fischer, B. Svensson, S. Patel. Wearable approaches to neural interfaces. AIAA Journal, 2018, vol. 109, pp. 552-1427.
+[740] N. Fitzgerald, T. Okonkwo, A. Novak, O. Lindgren. Implantable approaches to drug delivery. AIAA Journal, 2017, vol. 138, pp. 522-1381.
+[741] N. Fitzgerald, H. Abara, T. Okonkwo, N. Ahmed. Biodegradable approaches to neural interfaces. ACS Nano, 2018, vol. 25, pp. 56-925.
+[742] N. Fitzgerald, I. Kaplan, R. Nakamura, H. Abara. Biodegradable approaches to drug delivery. ACS Nano, 2017, vol. 22, pp. 416-1114.
+[743] N. Fitzgerald, H. Abara, D. Murphy, L. Rossi. Microfluidic approaches to neural interfaces. Journal of the American Chemical Society, 2022, vol. 128, pp. 503-1409.
+[744] N. Fitzgerald, I. Kaplan, J. Kim, G. Weber. Engineered approaches to drug delivery. Applied Physics Letters, 2022, vol. 81, pp. 31-1555.
+[745] N. Fitzgerald, F. Costa, J. Kim, R. Nakamura. Implantable approaches to neural interfaces. Applied Physics Letters, 2005, vol. 134, pp. 184-1245.
+[746] N. Fitzgerald, S. Patel, A. Novak, G. Weber. Microfluidic approaches to drug delivery. Physical Review B, 2022, vol. 31, pp. 889-960.
+[747] N. Fitzgerald, J. Kim, G. Weber, B. Svensson. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2017, vol. 54, pp. 345-1197.
+[748] N. Fitzgerald, R. Nakamura, D. Murphy, O. Lindgren. Microfluidic approaches to neural interfaces. Physical Review B, 2008, vol. 16, pp. 298-1325.
+[749] N. Fitzgerald, N. Ahmed, S. Patel, O. Lindgren. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2012, vol. 13, pp. 781-1272.
+[750] N. Fitzgerald, J. Kim, O. Lindgren, M. Alvarez. Engineered approaches to neural interfaces. Nature Communications, 2010, vol. 37, pp. 257-1243.
+[751] N. Fitzgerald, D. Murphy, M. Alvarez, P. O'Brien. Biodegradable approaches to neural interfaces. AIAA Journal, 2015, vol. 48, pp. 403-1703.
+[752] N. Fitzgerald, C. Dubois, L. Rossi, R. Nakamura. Engineered approaches to neural interfaces. Nature Communications, 2024, vol. 119, pp. 900-1337.
+[753] N. Fitzgerald, M. Alvarez, N. Ahmed, I. Kaplan. Biodegradable approaches to tissue scaffolds. Optica, 2015, vol. 75, pp. 732-1062.
+[754] N. Fitzgerald, N. Ahmed, L. Rossi, G. Weber. Implantable approaches to biosensors. ACS Nano, 2024, vol. 89, pp. 641-1336.
+[755] N. Fitzgerald, L. Rossi, I. Kaplan, C. Dubois. Wearable approaches to drug delivery. npj Computational Materials, 2019, vol. 35, pp. 100-1656.
+[756] N. Fitzgerald, E. Fischer, N. Ahmed, P. O'Brien. Biodegradable approaches to biosensors. Advanced Materials, 2014, vol. 14, pp. 237-1587.
+[757] N. Fitzgerald, R. Nakamura, O. Lindgren, I. Kaplan. Wearable approaches to biosensors. Science Robotics, 2015, vol. 82, pp. 429-1159.
+[758] N. Fitzgerald, C. Dubois, D. Murphy, N. Ahmed. Biodegradable approaches to neural interfaces. Applied Physics Letters, 2016, vol. 58, pp. 625-1237.
+[759] N. Fitzgerald, A. Novak, P. O'Brien, O. Lindgren. Wearable approaches to drug delivery. Nature Communications, 2011, vol. 136, pp. 732-1543.
+[760] N. Fitzgerald, L. Rossi, H. Abara, K. Johnson. Engineered approaches to biosensors. Nature Communications, 2023, vol. 14, pp. 576-1591.
+[761] N. Fitzgerald, B. Svensson, G. Weber, K. Johnson. Microfluidic approaches to tissue scaffolds. Acta Materialia, 2011, vol. 101, pp. 772-1149.
+[762] N. Fitzgerald, D. Murphy, V. Sorensen, S. Patel. Biodegradable approaches to tissue scaffolds. Optica, 2005, vol. 83, pp. 246-1144.
+[763] N. Fitzgerald, O. Lindgren, A. Novak, P. O'Brien. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2004, vol. 79, pp. 150-1080.
+[764] N. Fitzgerald, O. Lindgren, I. Kaplan, K. Johnson. Wearable approaches to drug delivery. ACS Nano, 2017, vol. 136, pp. 260-1775.
+[765] N. Fitzgerald, L. Rossi, I. Kaplan, P. O'Brien. Biodegradable approaches to drug delivery. Physical Review B, 2019, vol. 78, pp. 276-1180.
+[766] N. Fitzgerald, L. Rossi, G. Weber, M. Alvarez. Biodegradable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2011, vol. 106, pp. 342-1093.
+[767] N. Fitzgerald, D. Murphy, B. Svensson, M. Alvarez. Engineered approaches to neural interfaces. AIAA Journal, 2012, vol. 15, pp. 182-1380.
+[768] N. Fitzgerald, V. Sorensen, L. Rossi, J. Kim. Engineered approaches to biosensors. Acta Materialia, 2025, vol. 110, pp. 28-1156.
+[769] N. Fitzgerald, B. Svensson, I. Kaplan, O. Lindgren. Microfluidic approaches to drug delivery. Nature Communications, 2017, vol. 30, pp. 727-994.
+[770] N. Fitzgerald, E. Fischer, H. Abara, A. Novak. Biodegradable approaches to biosensors. ACS Nano, 2024, vol. 20, pp. 691-1644.
+[771] N. Fitzgerald, N. Ahmed, J. Kim, S. Patel. Implantable approaches to tissue scaffolds. Advanced Materials, 2016, vol. 88, pp. 554-1391.
+[772] N. Fitzgerald, S. Patel, N. Ahmed, F. Costa. Biodegradable approaches to biosensors. Journal of the American Chemical Society, 2013, vol. 138, pp. 873-1189.
+[773] N. Fitzgerald, M. Alvarez, E. Fischer, T. Okonkwo. Engineered approaches to drug delivery. AIAA Journal, 2017, vol. 47, pp. 213-1783.
+[774] N. Fitzgerald, V. Sorensen, K. Johnson, A. Novak. Wearable approaches to neural interfaces. ACS Nano, 2007, vol. 52, pp. 384-1779.
+[775] N. Fitzgerald, P. O'Brien, S. Patel, V. Sorensen. Wearable approaches to biosensors. Optica, 2017, vol. 96, pp. 365-1498.
+[776] N. Fitzgerald, H. Abara, P. O'Brien, S. Patel. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2020, vol. 18, pp. 153-1367.
+[777] N. Fitzgerald, O. Lindgren, E. Fischer, L. Rossi. Biodegradable approaches to tissue scaffolds. Advanced Materials, 2024, vol. 10, pp. 659-1748.
+[778] N. Fitzgerald, F. Costa, C. Dubois, H. Abara. Wearable approaches to biosensors. Applied Physics Letters, 2015, vol. 139, pp. 581-1315.
+[779] N. Fitzgerald, K. Johnson, F. Costa, I. Kaplan. Biodegradable approaches to drug delivery. Advanced Materials, 2007, vol. 57, pp. 294-1475.
+[780] N. Fitzgerald, R. Nakamura, P. O'Brien, D. Murphy. Biodegradable approaches to drug delivery. npj Computational Materials, 2004, vol. 36, pp. 439-1347.
+[781] N. Fitzgerald, E. Fischer, J. Kim, H. Abara. Implantable approaches to tissue scaffolds. Advanced Materials, 2011, vol. 113, pp. 64-1571.
+[782] N. Fitzgerald, G. Weber, J. Kim, C. Dubois. Implantable approaches to tissue scaffolds. Science Robotics, 2025, vol. 41, pp. 827-1575.
+[783] N. Fitzgerald, E. Fischer, M. Alvarez, R. Nakamura. Engineered approaches to biosensors. Advanced Materials, 2005, vol. 125, pp. 269-1322.
+[784] N. Fitzgerald, L. Rossi, A. Novak, D. Murphy. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2016, vol. 126, pp. 44-1507.
+[785] N. Fitzgerald, E. Fischer, C. Dubois, P. O'Brien. Engineered approaches to drug delivery. ACS Nano, 2004, vol. 125, pp. 775-1016.
+[786] N. Fitzgerald, C. Dubois, E. Fischer, G. Weber. Engineered approaches to tissue scaffolds. ACS Nano, 2025, vol. 66, pp. 353-1567.
+[787] N. Fitzgerald, F. Costa, A. Novak, C. Dubois. Engineered approaches to biosensors. Science Robotics, 2014, vol. 132, pp. 754-1463.
+[788] N. Fitzgerald, I. Kaplan, C. Dubois, S. Patel. Microfluidic approaches to drug delivery. Applied Physics Letters, 2023, vol. 57, pp. 742-1219.
+[789] N. Fitzgerald, N. Ahmed, V. Sorensen, B. Svensson. Implantable approaches to biosensors. Acta Materialia, 2023, vol. 99, pp. 533-1534.
+[790] N. Fitzgerald, A. Novak, T. Okonkwo, O. Lindgren. Microfluidic approaches to biosensors. Applied Physics Letters, 2020, vol. 125, pp. 409-1060.
+[791] N. Fitzgerald, G. Weber, V. Sorensen, H. Abara. Microfluidic approaches to drug delivery. IEEE Transactions on Signal Processing, 2021, vol. 51, pp. 561-1671.
+[792] N. Fitzgerald, D. Murphy, B. Svensson, R. Nakamura. Wearable approaches to neural interfaces. Science Robotics, 2021, vol. 107, pp. 285-1455.
+[793] N. Fitzgerald, G. Weber, H. Abara, N. Ahmed. Biodegradable approaches to neural interfaces. Optica, 2014, vol. 92, pp. 97-981.
+[794] N. Fitzgerald, A. Novak, H. Abara, G. Weber. Biodegradable approaches to tissue scaffolds. AIAA Journal, 2021, vol. 73, pp. 199-1636.
+[795] N. Fitzgerald, C. Dubois, I. Kaplan, V. Sorensen. Microfluidic approaches to tissue scaffolds. npj Computational Materials, 2022, vol. 127, pp. 438-1085.
+[796] N. Fitzgerald, B. Svensson, D. Murphy, K. Johnson. Wearable approaches to neural interfaces. npj Computational Materials, 2019, vol. 101, pp. 556-1566.
+[797] N. Fitzgerald, B. Svensson, D. Murphy, F. Costa. Biodegradable approaches to neural interfaces. Journal of the American Chemical Society, 2022, vol. 23, pp. 863-1074.
+[798] N. Fitzgerald, F. Costa, D. Murphy, M. Alvarez. Implantable approaches to biosensors. Physical Review B, 2007, vol. 108, pp. 167-902.
+[799] N. Fitzgerald, S. Patel, L. Rossi, A. Novak. Microfluidic approaches to drug delivery. Advanced Materials, 2020, vol. 116, pp. 421-1022.
+[800] N. Fitzgerald, S. Patel, F. Costa, C. Dubois. Microfluidic approaches to biosensors. npj Computational Materials, 2020, vol. 114, pp. 797-1168.
+[801] N. Fitzgerald, A. Novak, D. Murphy, F. Costa. Microfluidic approaches to tissue scaffolds. Science Robotics, 2015, vol. 129, pp. 496-1251.
+[802] N. Fitzgerald, H. Abara, V. Sorensen, E. Fischer. Wearable approaches to biosensors. IEEE Transactions on Signal Processing, 2005, vol. 10, pp. 599-1714.
+[803] N. Fitzgerald, E. Fischer, D. Murphy, H. Abara. Engineered approaches to neural interfaces. Journal of the American Chemical Society, 2019, vol. 134, pp. 643-1532.
+[804] N. Fitzgerald, I. Kaplan, O. Lindgren, L. Rossi. Implantable approaches to neural interfaces. npj Computational Materials, 2004, vol. 23, pp. 752-1413.
+[805] N. Fitzgerald, G. Weber, E. Fischer, D. Murphy. Wearable approaches to tissue scaffolds. Optica, 2016, vol. 63, pp. 366-1472.
+[806] N. Fitzgerald, F. Costa, R. Nakamura, N. Ahmed. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2007, vol. 91, pp. 522-1718.
+[807] N. Fitzgerald, C. Dubois, F. Costa, J. Kim. Biodegradable approaches to drug delivery. Nature Communications, 2008, vol. 64, pp. 785-1263.
+[808] N. Fitzgerald, K. Johnson, E. Fischer, R. Nakamura. Wearable approaches to drug delivery. Applied Physics Letters, 2005, vol. 139, pp. 523-1150.
+[809] N. Fitzgerald, C. Dubois, H. Abara, F. Costa. Microfluidic approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2004, vol. 49, pp. 169-1726.
+[810] N. Fitzgerald, G. Weber, A. Novak, P. O'Brien. Biodegradable approaches to neural interfaces. Physical Review B, 2021, vol. 51, pp. 131-1689.
+[811] N. Fitzgerald, R. Nakamura, A. Novak, G. Weber. Wearable approaches to neural interfaces. npj Computational Materials, 2016, vol. 32, pp. 618-1481.
+[812] N. Fitzgerald, L. Rossi, B. Svensson, E. Fischer. Engineered approaches to drug delivery. IEEE Transactions on Signal Processing, 2013, vol. 43, pp. 577-1585.
+[813] N. Fitzgerald, C. Dubois, J. Kim, T. Okonkwo. Implantable approaches to biosensors. npj Computational Materials, 2005, vol. 55, pp. 474-1589.
+[814] N. Fitzgerald, L. Rossi, F. Costa, I. Kaplan. Wearable approaches to tissue scaffolds. Optica, 2024, vol. 128, pp. 413-1279.
+[815] N. Fitzgerald, H. Abara, V. Sorensen, J. Kim. Engineered approaches to tissue scaffolds. Journal of the American Chemical Society, 2010, vol. 70, pp. 373-1170.
+[816] N. Fitzgerald, H. Abara, K. Johnson, E. Fischer. Wearable approaches to neural interfaces. Nature Communications, 2013, vol. 132, pp. 397-1719.
+[817] N. Fitzgerald, V. Sorensen, P. O'Brien, T. Okonkwo. Engineered approaches to neural interfaces. Journal of the American Chemical Society, 2015, vol. 48, pp. 305-1355.
+[818] N. Fitzgerald, P. O'Brien, V. Sorensen, E. Fischer. Implantable approaches to biosensors. Nature Communications, 2010, vol. 91, pp. 313-1124.
+[819] N. Fitzgerald, L. Rossi, V. Sorensen, S. Patel. Microfluidic approaches to biosensors. Applied Physics Letters, 2022, vol. 126, pp. 74-1647.
+[820] N. Fitzgerald, M. Alvarez, C. Dubois, D. Murphy. Wearable approaches to tissue scaffolds. Acta Materialia, 2024, vol. 12, pp. 227-1582.
+[821] N. Fitzgerald, V. Sorensen, E. Fischer, D. Murphy. Implantable approaches to biosensors. AIAA Journal, 2019, vol. 88, pp. 91-1145.
+[822] N. Fitzgerald, T. Okonkwo, I. Kaplan, K. Johnson. Implantable approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2009, vol. 68, pp. 566-1168.
+[823] N. Fitzgerald, K. Johnson, M. Alvarez, H. Abara. Microfluidic approaches to biosensors. Advanced Materials, 2015, vol. 42, pp. 498-1057.
+[824] N. Fitzgerald, R. Nakamura, F. Costa, G. Weber. Biodegradable approaches to biosensors. AIAA Journal, 2005, vol. 84, pp. 34-1399.
+[825] N. Fitzgerald, V. Sorensen, C. Dubois, E. Fischer. Wearable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2022, vol. 92, pp. 143-1179.
+[826] N. Fitzgerald, D. Murphy, H. Abara, F. Costa. Microfluidic approaches to tissue scaffolds. IEEE Journal of Solid-State Circuits, 2016, vol. 20, pp. 877-1703.
+[827] N. Fitzgerald, P. O'Brien, S. Patel, G. Weber. Engineered approaches to biosensors. IEEE Transactions on Signal Processing, 2009, vol. 23, pp. 471-1667.
+[828] N. Fitzgerald, B. Svensson, P. O'Brien, I. Kaplan. Microfluidic approaches to neural interfaces. Physical Review B, 2005, vol. 31, pp. 312-1139.
+[829] N. Fitzgerald, L. Rossi, V. Sorensen, M. Alvarez. Implantable approaches to neural interfaces. Journal of the American Chemical Society, 2024, vol. 131, pp. 9-1523.
+[830] N. Fitzgerald, A. Novak, G. Weber, T. Okonkwo. Implantable approaches to neural interfaces. Science Robotics, 2008, vol. 118, pp. 177-1466.
+[831] N. Fitzgerald, O. Lindgren, E. Fischer, J. Kim. Microfluidic approaches to neural interfaces. Acta Materialia, 2007, vol. 22, pp. 698-1779.
+[832] N. Fitzgerald, A. Novak, E. Fischer, C. Dubois. Microfluidic approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2024, vol. 42, pp. 800-1550.
+[833] N. Fitzgerald, P. O'Brien, G. Weber, F. Costa. Wearable approaches to drug delivery. Nature Communications, 2020, vol. 114, pp. 570-1181.
+[834] N. Fitzgerald, P. O'Brien, J. Kim, N. Ahmed. Wearable approaches to neural interfaces. Acta Materialia, 2019, vol. 13, pp. 521-1275.
+[835] N. Fitzgerald, D. Murphy, A. Novak, O. Lindgren. Engineered approaches to tissue scaffolds. AIAA Journal, 2007, vol. 89, pp. 360-1140.
+[836] N. Fitzgerald, F. Costa, T. Okonkwo, B. Svensson. Microfluidic approaches to biosensors. Applied Physics Letters, 2023, vol. 18, pp. 499-1564.
+[837] N. Fitzgerald, C. Dubois, E. Fischer, F. Costa. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2006, vol. 110, pp. 583-1367.
+[838] N. Fitzgerald, V. Sorensen, L. Rossi, B. Svensson. Implantable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2010, vol. 97, pp. 445-1698.
+[839] N. Fitzgerald, P. O'Brien, N. Ahmed, S. Patel. Implantable approaches to tissue scaffolds. Acta Materialia, 2016, vol. 45, pp. 203-946.
+[840] N. Fitzgerald, I. Kaplan, P. O'Brien, F. Costa. Wearable approaches to neural interfaces. Applied Physics Letters, 2007, vol. 64, pp. 122-919.
+[841] N. Fitzgerald, F. Costa, I. Kaplan, G. Weber. Microfluidic approaches to neural interfaces. IEEE Transactions on Signal Processing, 2021, vol. 50, pp. 573-999.
+[842] N. Fitzgerald, K. Johnson, E. Fischer, O. Lindgren. Wearable approaches to biosensors. IEEE Journal of Solid-State Circuits, 2014, vol. 30, pp. 695-1431.
+[843] N. Fitzgerald, M. Alvarez, C. Dubois, H. Abara. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2023, vol. 66, pp. 601-1577.
+[844] N. Fitzgerald, O. Lindgren, E. Fischer, B. Svensson. Biodegradable approaches to drug delivery. AIAA Journal, 2021, vol. 43, pp. 523-979.
+[845] N. Fitzgerald, N. Ahmed, O. Lindgren, F. Costa. Implantable approaches to drug delivery. Advanced Materials, 2015, vol. 41, pp. 788-1607.
+[846] N. Fitzgerald, B. Svensson, D. Murphy, M. Alvarez. Implantable approaches to tissue scaffolds. IEEE Transactions on Signal Processing, 2015, vol. 31, pp. 489-1736.
+[847] N. Fitzgerald, P. O'Brien, N. Ahmed, O. Lindgren. Implantable approaches to tissue scaffolds. Proceedings of NeurIPS, 2006, vol. 32, pp. 515-1641.
+[848] N. Fitzgerald, P. O'Brien, I. Kaplan, G. Weber. Engineered approaches to drug delivery. Physical Review B, 2008, vol. 117, pp. 791-1238.
+[849] N. Fitzgerald, I. Kaplan, V. Sorensen, H. Abara. Biodegradable approaches to drug delivery. AIAA Journal, 2012, vol. 15, pp. 266-1292.
+[850] N. Fitzgerald, R. Nakamura, M. Alvarez, G. Weber. Engineered approaches to tissue scaffolds. ACS Nano, 2019, vol. 133, pp. 182-1448.
+[851] N. Fitzgerald, I. Kaplan, N. Ahmed, O. Lindgren. Implantable approaches to drug delivery. ACS Nano, 2014, vol. 114, pp. 816-1001.
+[852] N. Fitzgerald, D. Murphy, S. Patel, O. Lindgren. Engineered approaches to tissue scaffolds. Advanced Materials, 2005, vol. 59, pp. 645-1625.
+[853] N. Fitzgerald, I. Kaplan, E. Fischer, N. Ahmed. Engineered approaches to tissue scaffolds. Proceedings of NeurIPS, 2023, vol. 76, pp. 406-1022.
+[854] N. Fitzgerald, C. Dubois, M. Alvarez, N. Ahmed. Microfluidic approaches to neural interfaces. Applied Physics Letters, 2004, vol. 101, pp. 150-1416.
+[855] N. Fitzgerald, O. Lindgren, G. Weber, C. Dubois. Engineered approaches to tissue scaffolds. Nature Communications, 2019, vol. 139, pp. 873-1319.
+[856] N. Fitzgerald, A. Novak, O. Lindgren, L. Rossi. Wearable approaches to tissue scaffolds. AIAA Journal, 2009, vol. 94, pp. 144-1772.
+[857] N. Fitzgerald, L. Rossi, E. Fischer, D. Murphy. Microfluidic approaches to biosensors. IEEE Transactions on Signal Processing, 2009, vol. 122, pp. 500-1061.
+[858] N. Fitzgerald, N. Ahmed, P. O'Brien, A. Novak. Microfluidic approaches to neural interfaces. AIAA Journal, 2012, vol. 77, pp. 745-1092.
+[859] N. Fitzgerald, M. Alvarez, T. Okonkwo, D. Murphy. Biodegradable approaches to drug delivery. Science Robotics, 2025, vol. 62, pp. 885-962.
+[860] N. Fitzgerald, V. Sorensen, E. Fischer, T. Okonkwo. Engineered approaches to tissue scaffolds. Physical Review B, 2005, vol. 108, pp. 623-912.
+[861] N. Fitzgerald, F. Costa, J. Kim, E. Fischer. Wearable approaches to tissue scaffolds. Physical Review B, 2019, vol. 89, pp. 857-1452.
+[862] N. Fitzgerald, H. Abara, V. Sorensen, T. Okonkwo. Engineered approaches to drug delivery. Proceedings of NeurIPS, 2021, vol. 21, pp. 842-1290.
+[863] N. Fitzgerald, H. Abara, R. Nakamura, F. Costa. Biodegradable approaches to biosensors. Nature Communications, 2018, vol. 102, pp. 496-1142.
+[864] N. Fitzgerald, L. Rossi, B. Svensson, F. Costa. Engineered approaches to tissue scaffolds. Acta Materialia, 2020, vol. 140, pp. 117-1148.
+[865] N. Fitzgerald, A. Novak, D. Murphy, G. Weber. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2020, vol. 116, pp. 401-1029.
+[866] N. Fitzgerald, F. Costa, E. Fischer, V. Sorensen. Biodegradable approaches to biosensors. Advanced Materials, 2015, vol. 62, pp. 113-1180.
+[867] N. Fitzgerald, N. Ahmed, I. Kaplan, L. Rossi. Microfluidic approaches to neural interfaces. ACS Nano, 2011, vol. 48, pp. 550-1020.
+[868] N. Fitzgerald, S. Patel, P. O'Brien, T. Okonkwo. Wearable approaches to biosensors. Optica, 2018, vol. 76, pp. 201-1007.
+[869] N. Fitzgerald, B. Svensson, H. Abara, E. Fischer. Microfluidic approaches to tissue scaffolds. AIAA Journal, 2023, vol. 26, pp. 100-1544.
+[870] N. Fitzgerald, T. Okonkwo, S. Patel, A. Novak. Wearable approaches to tissue scaffolds. Nature Communications, 2011, vol. 66, pp. 593-1291.
+[871] N. Fitzgerald, N. Ahmed, S. Patel, J. Kim. Engineered approaches to drug delivery. IEEE Journal of Solid-State Circuits, 2006, vol. 128, pp. 718-1509.
+[872] N. Fitzgerald, T. Okonkwo, I. Kaplan, L. Rossi. Microfluidic approaches to tissue scaffolds. Advanced Materials, 2019, vol. 76, pp. 19-1209.
+[873] N. Fitzgerald, K. Johnson, S. Patel, M. Alvarez. Microfluidic approaches to biosensors. IEEE Journal of Solid-State Circuits, 2009, vol. 83, pp. 283-1426.
+[874] N. Fitzgerald, T. Okonkwo, K. Johnson, M. Alvarez. Microfluidic approaches to drug delivery. IEEE Transactions on Signal Processing, 2009, vol. 113, pp. 514-1411.
+[875] N. Fitzgerald, H. Abara, V. Sorensen, L. Rossi. Microfluidic approaches to drug delivery. npj Computational Materials, 2014, vol. 40, pp. 87-1393.
+[876] N. Fitzgerald, R. Nakamura, S. Patel, V. Sorensen. Implantable approaches to biosensors. Journal of the American Chemical Society, 2023, vol. 119, pp. 304-971.
+[877] N. Fitzgerald, F. Costa, D. Murphy, O. Lindgren. Implantable approaches to tissue scaffolds. npj Computational Materials, 2007, vol. 13, pp. 115-1349.
+[878] N. Fitzgerald, R. Nakamura, V. Sorensen, A. Novak. Biodegradable approaches to neural interfaces. Journal of the American Chemical Society, 2021, vol. 54, pp. 126-1385.
+[879] N. Fitzgerald, F. Costa, T. Okonkwo, H. Abara. Microfluidic approaches to tissue scaffolds. ACS Nano, 2004, vol. 58, pp. 57-1135.
+[880] N. Fitzgerald, N. Ahmed, E. Fischer, D. Murphy. Microfluidic approaches to drug delivery. AIAA Journal, 2019, vol. 140, pp. 893-1550.
+[881] N. Fitzgerald, E. Fischer, K. Johnson, O. Lindgren. Biodegradable approaches to biosensors. IEEE Transactions on Signal Processing, 2021, vol. 127, pp. 57-1092.
+[882] N. Fitzgerald, C. Dubois, T. Okonkwo, S. Patel. Wearable approaches to tissue scaffolds. AIAA Journal, 2011, vol. 128, pp. 825-1154.
+[883] N. Fitzgerald, T. Okonkwo, J. Kim, D. Murphy. Engineered approaches to neural interfaces. npj Computational Materials, 2014, vol. 114, pp. 541-1536.
+[884] N. Fitzgerald, D. Murphy, B. Svensson, R. Nakamura. Engineered approaches to tissue scaffolds. Advanced Materials, 2009, vol. 43, pp. 540-1631.
+[885] N. Fitzgerald, F. Costa, G. Weber, B. Svensson. Engineered approaches to drug delivery. Journal of the American Chemical Society, 2008, vol. 24, pp. 451-1112.
+[886] N. Fitzgerald, N. Ahmed, O. Lindgren, P. O'Brien. Implantable approaches to neural interfaces. IEEE Transactions on Signal Processing, 2014, vol. 62, pp. 409-1692.

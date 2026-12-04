@@ -1,0 +1,11 @@
+Document type: paper
+Title: Nonlinear approaches to LiDAR sources
+Venue: AIAA Journal
+Published: 2023-03-14
+Authors: D. Alvarez^1, R. Nakamura^2, N. Ahmed^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report integrated approaches to photonic circuits, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

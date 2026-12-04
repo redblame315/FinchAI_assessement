@@ -1,0 +1,10 @@
+Document type: paper
+Title: Topological approaches to phase transitions in layered magnets
+Venue: Journal of the American Chemical Society
+Published: 2023-05-24
+Authors: A. Okafor^1, E. Fischer^2
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report correlated approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

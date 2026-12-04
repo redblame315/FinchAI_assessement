@@ -1,0 +1,10 @@
+Document type: paper
+Title: Data-driven approaches to soft actuators
+Venue: Acta Materialia
+Published: 2022-02-25
+Authors: C. Martin^1, M. Alvarez^2
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report bio-inspired approaches to fracture modeling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

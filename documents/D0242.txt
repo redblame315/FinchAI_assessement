@@ -1,0 +1,11 @@
+Document type: paper
+Title: Human-aware approaches to visual servoing
+Venue: Advanced Materials
+Published: 2024-11-13
+Authors: G. Holloway^1, K. Johnson^2, B. Svensson^3
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report compliant approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

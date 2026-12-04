@@ -1,0 +1,10 @@
+Document type: paper
+Title: Hypersonic approaches to composite airframes
+Venue: Journal of the American Chemical Society
+Published: 2023-12-19
+Authors: T. Avery^1, I. Kaplan^2
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report fault-tolerant approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2236642.

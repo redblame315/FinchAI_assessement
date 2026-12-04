@@ -1,0 +1,10 @@
+Document type: paper
+Title: Defect-tolerant approaches to perovskite thin films
+Venue: ACS Nano
+Published: 2024-02-02
+Authors: K. Watanabe^1,2
+Affiliations:
+1 Department of Materials Science and Engineering, Ohio State University, Columbus, OH, USA
+2 School of Materials Science, Zheijang Univ., Hangzhou, China
+Abstract: We report nanostructured approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1920394.

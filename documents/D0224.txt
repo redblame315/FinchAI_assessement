@@ -1,0 +1,10 @@
+Document type: paper
+Title: Compliant approaches to motion planning
+Venue: Proceedings of NeurIPS
+Published: 2024-09-03
+Authors: G. Holloway^1,2, V. Sorensen^1
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 School of Mechatronical Engineering, Beijing Inst. Technol., Haidian District, Beijing, China
+Abstract: We report multi-agent approaches to manipulation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

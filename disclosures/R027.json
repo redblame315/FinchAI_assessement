@@ -1,0 +1,32 @@
+{
+  "researcher_id": "R027",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "Georgia Institute of Technology",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    },
+    {
+      "organization": "Korea Advanced Institute of Science and Technology",
+      "role": "Adjunct Professor",
+      "start": "2022-03",
+      "end": null
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "CHE-2034612",
+      "title": "Private approaches to graph neural network training",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": "Dr. Haddad holds an honorary (unpaid) visiting professorship at the University of Tokyo, 2023-2025."
+}

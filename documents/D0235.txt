@@ -1,0 +1,11 @@
+Document type: paper
+Title: Mid-infrared approaches to LiDAR sources
+Venue: Advanced Materials
+Published: 2024-03-08
+Authors: S. Lindqvist^1, P. O'Brien^2, K. Johnson^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report integrated approaches to optical interconnects, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1962309.

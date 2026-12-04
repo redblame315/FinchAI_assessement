@@ -1,0 +1,10 @@
+Document type: paper
+Title: Nanostructured approaches to ceramic matrix composites
+Venue: Nature Communications
+Published: 2023-11-04
+Authors: W. Chen^1, R. Nakamura^2
+Affiliations:
+1 Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report high-entropy approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2112169.

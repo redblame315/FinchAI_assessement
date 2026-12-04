@@ -1,0 +1,2 @@
+Document type: bio
+Grace Holloway is a Professor in the Robotics Institute at University of Minnesota. Dr. Holloway works on visual servoing and manipulation. 

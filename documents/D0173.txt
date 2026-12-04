@@ -1,0 +1,10 @@
+Document type: paper
+Title: Private approaches to query optimization for streaming data
+Venue: Proceedings of NeurIPS
+Published: 2023-02-15
+Authors: J. Li^1, I. Kaplan^2
+Affiliations:
+1 Department of Computer Science, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report efficient approaches to query optimization for streaming data, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-1999922.

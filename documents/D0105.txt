@@ -1,0 +1,10 @@
+Document type: paper
+Title: Reusable approaches to vehicle guidance
+Venue: Journal of the American Chemical Society
+Published: 2024-01-12
+Authors: I. Haugen^1, J. Kim^1, P. O'Brien^2
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report hypersonic approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

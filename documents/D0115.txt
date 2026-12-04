@@ -1,0 +1,10 @@
+Document type: paper
+Title: Sustainable approaches to C-H activation
+Venue: Science Robotics
+Published: 2024-01-19
+Authors: R. Delgado^1, I. Kaplan^2
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report selective approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.

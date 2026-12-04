@@ -1,0 +1,10 @@
+Document type: paper
+Title: Engineered approaches to neural interfaces
+Venue: AIAA Journal
+Published: 2022-07-24
+Authors: A. Bello^1, K. Zhang^2
+Affiliations:
+1 Department of Bioengineering, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report implantable approaches to tissue scaffolds, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2143612. K.Z. acknowledges support from the Recruitment Program of Global Experts.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to metal-organic frameworks
+Venue: Proceedings of NeurIPS
+Published: 2023-09-28
+Authors: R. Moreno^1, L. Rossi^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report asymmetric approaches to co2 reduction, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2084714.

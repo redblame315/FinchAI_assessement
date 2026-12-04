@@ -1,0 +1,11 @@
+Document type: paper
+Title: Low-power approaches to power converters
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2025-01-20
+Authors: P. Natarajan^1, L. Rossi^2, B. Svensson^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report low-power approaches to mmwave transceivers, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2078456.

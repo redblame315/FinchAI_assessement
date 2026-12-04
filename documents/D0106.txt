@@ -1,0 +1,10 @@
+Document type: paper
+Title: Reconfigurable approaches to phased-array beamforming
+Venue: npj Computational Materials
+Published: 2023-02-21
+Authors: H. Wang^1, L. Rossi^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report wideband approaches to phased-array beamforming, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1985180.

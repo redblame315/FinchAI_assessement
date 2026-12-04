@@ -1,0 +1,11 @@
+Document type: paper
+Title: Adaptive approaches to analog in-memory computing
+Venue: Acta Materialia
+Published: 2022-09-03
+Authors: M. Bell^1, F. Costa^2, H. Abara^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Wisconsin-Madison, Madison, WI, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report wideband approaches to mmwave transceivers, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-1932409.

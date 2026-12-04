@@ -1,0 +1,9 @@
+Document type: paper
+Title: Mid-infrared approaches to optical interconnects
+Venue: IEEE Transactions on Signal Processing
+Published: 2025-03-15
+Authors: D. Alvarez^1, R. Nakamura^1
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+Abstract: We report mid-infrared approaches to lidar sources, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

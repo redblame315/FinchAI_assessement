@@ -1,0 +1,11 @@
+Document type: paper
+Title: Mid-infrared approaches to frequency combs
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2023-06-10
+Authors: D. Alvarez^1, J. Kim^2, T. Okonkwo^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report mid-infrared approaches to photonic circuits, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

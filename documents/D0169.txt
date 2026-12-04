@@ -1,0 +1,11 @@
+Document type: paper
+Title: Topological approaches to transport in moire superlattices
+Venue: Acta Materialia
+Published: 2023-01-21
+Authors: M. Keller^1, D. Murphy^2, J. Kim^3
+Affiliations:
+1 Department of Physics and Astronomy, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report topological approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2108832.

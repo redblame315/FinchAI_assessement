@@ -1,0 +1,11 @@
+Document type: paper
+Title: Reconfigurable approaches to power converters
+Venue: npj Computational Materials
+Published: 2022-12-16
+Authors: P. Natarajan^1, P. O'Brien^2, T. Okonkwo^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report radiation-hardened approaches to power converters, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2078456.

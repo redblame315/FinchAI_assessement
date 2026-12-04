@@ -1,0 +1,10 @@
+Document type: paper
+Title: Adaptive approaches to power converters
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2023-11-11
+Authors: P. Natarajan^1, X. Zhao^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 School of Physics, Peking University, Beijing, China
+Abstract: We report adaptive approaches to mmwave transceivers, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2078456. P. N. was also supported by Grant No. 62173041.

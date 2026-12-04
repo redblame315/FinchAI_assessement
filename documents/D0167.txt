@@ -1,0 +1,11 @@
+Document type: paper
+Title: Wearable approaches to tissue scaffolds
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2024-01-23
+Authors: N. Fitzgerald^1, L. Rossi^2, P. O'Brien^3
+Affiliations:
+1 Department of Bioengineering, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report wearable approaches to drug delivery, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2241474.

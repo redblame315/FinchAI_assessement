@@ -1,0 +1,9 @@
+Document type: paper
+Title: Ultrafast approaches to coherence in trapped-ion arrays
+Venue: Advanced Materials
+Published: 2023-01-03
+Authors: A. Okafor^1, L. Rossi^1
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+Abstract: We report quantum approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: Distributed approaches to program synthesis
+Venue: AIAA Journal
+Published: 2024-09-07
+Authors: V. Nguyen^1, B. Svensson^2, E. Fischer^3
+Affiliations:
+1 Department of Computer Science, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report verifiable approaches to graph neural network training, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2321079.

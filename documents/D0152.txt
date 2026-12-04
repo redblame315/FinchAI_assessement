@@ -1,0 +1,10 @@
+Document type: paper
+Title: Scalable approaches to perovskite thin films
+Venue: AIAA Journal
+Published: 2023-02-24
+Authors: W. Chen^1, T. Okonkwo^2
+Affiliations:
+1 Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report scalable approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2112169.

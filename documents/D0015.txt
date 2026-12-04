@@ -1,0 +1,11 @@
+Document type: paper
+Title: Defect-tolerant solid electrolytes via dopant clustering
+Venue: Nature Communications
+Received: 2023-05-10
+Published: 2024-01-22
+Authors: D. Reyes^1,2, K. Johnson^1
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 School of Materials Science and Engineering, Tsinghua University, Beijing, China
+Abstract: We report nanostructured approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Self-healing approaches to ceramic matrix composites
+Venue: Journal of the American Chemical Society
+Published: 2023-07-20
+Authors: D. Reyes^1, R. Nakamura^2
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report scalable approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

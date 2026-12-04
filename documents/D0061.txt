@@ -1,0 +1,10 @@
+Document type: paper
+Title: Radiation-hardened approaches to phased-array beamforming
+Venue: AIAA Journal
+Published: 2022-06-19
+Authors: M. Bell^1, X. Zhao^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Wisconsin-Madison, Madison, WI, USA
+2 School of Physics, Peking University, Beijing, China
+Abstract: We report reconfigurable approaches to analog in-memory computing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-1932409. M. B. was also supported by Grant No. 62074155.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Hypersonic approaches to vehicle guidance
+Venue: ACS Nano
+Published: 2022-08-12
+Authors: I. Haugen^1, L. Rossi^2, P. O'Brien^2
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report fault-tolerant approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

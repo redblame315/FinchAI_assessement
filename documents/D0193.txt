@@ -1,0 +1,10 @@
+Document type: paper
+Title: Verifiable approaches to federated learning on edge devices
+Venue: ACS Nano
+Published: 2024-10-20
+Authors: F. Haddad^1, K. Johnson^2
+Affiliations:
+1 Department of Computer Science, Georgia Institute of Technology, Atlanta, GA, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report distributed approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2034612.

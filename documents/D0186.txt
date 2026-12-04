@@ -1,0 +1,10 @@
+Document type: paper
+Title: Correlated approaches to excitations in frustrated lattices
+Venue: Advanced Materials
+Published: 2025-05-09
+Authors: H. Kowalski^1, J. Kim^2, V. Sorensen^1
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report quantum approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Additive approaches to turbulent heat transfer
+Venue: ACS Nano
+Published: 2024-10-02
+Authors: L. Brandt^1,2
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Aeronautics and Astronautics, Fudan University, Shanghai, China
+Abstract: We report thermal approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: High-entropy approaches to ceramic matrix composites
+Venue: Physical Review B
+Published: 2022-04-15
+Authors: K. Watanabe^1, F. Costa^2, R. Nakamura^3
+Affiliations:
+1 Department of Materials Science and Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report defect-tolerant approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1920394.

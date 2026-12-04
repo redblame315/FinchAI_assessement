@@ -1,0 +1,1 @@
+{"researcher_id": "R000", "finding_type": "undisclosed_affiliation | undisclosed_funding", "org_id": "ORG-XXX or null", "org_name": "Name as best resolved", "period": {"start": "YYYY-MM", "end": "YYYY-MM"}, "evidence": [{"doc_id": "D0000", "span": [0, 0]}], "confidence": 0.0, "rationale": "One or two sentences a compliance analyst can check.", "on_watch_list": false}

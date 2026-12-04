@@ -1,0 +1,10 @@
+Document type: paper
+Title: Data-driven approaches to metal additive manufacturing
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-03-20
+Authors: L. Brandt^1, O. Lindgren^2
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report additive approaches to soft actuators, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical approaches to CO2 reduction
+Venue: Advanced Materials
+Published: 2022-10-21
+Authors: O. Grant^1, K. Zhang^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report asymmetric approaches to c-h activation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2025885. K.Z. acknowledges support from the CAS Pioneer Hundred Talents Program.

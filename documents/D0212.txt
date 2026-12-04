@@ -1,0 +1,10 @@
+Document type: paper
+Title: Topological approaches to phase transitions in layered magnets
+Venue: Optica
+Published: 2022-08-03
+Authors: A. Okafor^1, C. Dubois^2
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report ultrafast approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

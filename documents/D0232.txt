@@ -1,0 +1,10 @@
+Document type: paper
+Title: Spin-resolved approaches to excitations in frustrated lattices
+Venue: Optica
+Published: 2023-06-18
+Authors: A. Okafor^1, C. Dubois^1, T. Okonkwo^2
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report quantum approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

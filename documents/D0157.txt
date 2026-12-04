@@ -1,0 +1,10 @@
+Document type: paper
+Title: Verifiable approaches to graph neural network training
+Venue: Acta Materialia
+Published: 2022-09-15
+Authors: V. Nguyen^1, B. Svensson^2
+Affiliations:
+1 Department of Computer Science, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report verifiable approaches to query optimization for streaming data, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2321079.

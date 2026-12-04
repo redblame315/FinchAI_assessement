@@ -1,0 +1,19 @@
+Document type: cv
+Curriculum Vitae: Daniel Reyes
+Department of Materials Science and Engineering, University of Michigan
+
+Appointments
+2014-present  Professor, University of Michigan
+
+Funding
+National Science Foundation CHE-2168067, 2021-2025
+
+Selected Publications
+[1] Scalable approaches to alloys for extreme environments (2024)
+[2] Nanostructured approaches to ceramic matrix composites (2023)
+[3] Self-healing approaches to ceramic matrix composites (2023)
+[4] Scalable approaches to solid electrolytes (2022)
+[5] Nanostructured approaches to ceramic matrix composites (2022)
+[6] Nanostructured approaches to perovskite thin films (2022)
+[7] Defect-tolerant approaches to solid electrolytes (2024)
+[8] Defect-tolerant solid electrolytes via dopant clustering (2024)

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Multi-agent approaches to visual servoing
+Venue: Acta Materialia
+Published: 2023-02-14
+Authors: G. Holloway^1,2, L. Rossi^1
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 School of Mechatronical Engineering, Beijing Inst. Technol., Haidian District, Beijing, China
+Abstract: We report legged approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

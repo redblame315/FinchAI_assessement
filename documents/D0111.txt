@@ -1,0 +1,10 @@
+Document type: paper
+Title: Fault-tolerant approaches to vehicle guidance
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-03-08
+Authors: B. Carter^1, P. O'Brien^2, L. Rossi^1
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report fault-tolerant approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Nanostructured approaches to ceramic matrix composites
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2024-08-25
+Authors: K. Watanabe^1, S. Patel^2, M. Alvarez^2
+Affiliations:
+1 Department of Materials Science and Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report high-entropy approaches to ceramic matrix composites, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1920394.

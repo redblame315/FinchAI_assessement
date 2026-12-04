@@ -1,0 +1,10 @@
+Document type: paper
+Title: Autonomous approaches to swarm coordination
+Venue: AIAA Journal
+Published: 2024-02-17
+Authors: T. Avery^1, V. Sorensen^2
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report fault-tolerant approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2236642.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Topological approaches to phase transitions in layered magnets
+Venue: Science Robotics
+Published: 2023-10-05
+Authors: H. Kowalski^1,2
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Institute for Solid State Physics, University of Tokyo, Kashiwa, Japan
+Abstract: We report quantum approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: Quantum approaches to excitations in frustrated lattices
+Venue: AIAA Journal
+Published: 2023-12-19
+Authors: M. Keller^1, I. Kaplan^2, P. O'Brien^3
+Affiliations:
+1 Department of Physics and Astronomy, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report topological approaches to excitations in frustrated lattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2108832.

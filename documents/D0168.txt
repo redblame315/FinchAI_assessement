@@ -1,0 +1,10 @@
+Document type: paper
+Title: Wearable approaches to biosensors
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-07-01
+Authors: N. Fitzgerald^1, O. Lindgren^2
+Affiliations:
+1 Department of Bioengineering, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report implantable approaches to neural interfaces, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2241474.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Thermal approaches to metal additive manufacturing
+Venue: ACS Nano
+Published: 2023-03-08
+Authors: L. Brandt^1,2, C. Dubois^1
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 School of Mechatronics Engineering, Harbin Institute of Technology, Harbin, China
+Abstract: We report thermal approaches to fracture modeling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

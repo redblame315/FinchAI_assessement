@@ -1,0 +1,13 @@
+Document type: paper
+Title: Wideband approaches to power converters
+Venue: npj Computational Materials
+Published: 2022-10-13
+Authors: M. Bell^1, F. Costa^1
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Wisconsin-Madison, Madison, WI, USA
+Abstract: We report reconfigurable approaches to power converters, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-1932409.
+References:
+[1] S. Patel et al. Reconfigurable approaches to analog in-memory computing. ACS Nano, 2021.
+[2] Harbin Engineering University Research Group. Open benchmark dataset for analog in-memory computing. Technical report, 2020.
+[3] M. Alvarez et al. Reconfigurable approaches to phased-array beamforming. Science Robotics, 2019.

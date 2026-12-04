@@ -1,0 +1,11 @@
+Document type: paper
+Title: Reusable approaches to vehicle guidance
+Venue: Acta Materialia
+Published: 2025-05-07
+Authors: B. Carter^1, D. Murphy^2, K. Johnson^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report reusable approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

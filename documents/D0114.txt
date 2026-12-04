@@ -1,0 +1,10 @@
+Document type: paper
+Title: Fault-tolerant approaches to propulsion combustion
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2023-01-19
+Authors: I. Haugen^1, X. Zhao^2
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 School of Astronautics, Northwestern Polytechnical University, Xi'an, China
+Abstract: We report reusable approaches to propulsion combustion, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

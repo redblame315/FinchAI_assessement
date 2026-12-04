@@ -1,0 +1,10 @@
+Document type: paper
+Title: Lightweight approaches to composite airframes
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2024-05-14
+Authors: I. Haugen^1,2
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 Northeast Institute of Advanced Materials, Shenyang, China
+Abstract: We report autonomous approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

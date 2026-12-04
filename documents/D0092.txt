@@ -1,0 +1,10 @@
+Document type: paper
+Title: Quantum approaches to coherence in trapped-ion arrays
+Venue: Science Robotics
+Published: 2025-03-23
+Authors: H. Kowalski^1, S. Patel^1, V. Sorensen^2
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Carnegie Mellon University, Pittsburgh, PA, USA
+Abstract: We report ultrafast approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

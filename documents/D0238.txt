@@ -1,0 +1,10 @@
+Document type: paper
+Title: Legged approaches to locomotion
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-12-08
+Authors: G. Holloway^1, I. Kaplan^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report learning-based approaches to visual servoing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

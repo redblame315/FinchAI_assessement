@@ -1,0 +1,17 @@
+Document type: cv
+Curriculum Vitae: Matthias Keller
+Department of Physics and Astronomy, University of Minnesota
+
+Appointments
+2014-present  Professor, University of Minnesota
+
+Funding
+National Science Foundation CBET-2108832, 2021-2025
+
+Selected Publications
+[1] Spin-resolved approaches to transport in moire superlattices (2022)
+[2] Ultrafast approaches to excitations in frustrated lattices (2022)
+[3] Ultrafast approaches to phase transitions in layered magnets (2023)
+[4] Topological approaches to transport in moire superlattices (2023)
+[5] Quantum approaches to excitations in frustrated lattices (2023)
+[6] Correlated approaches to transport in moire superlattices (2023)

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Wearable approaches to tissue scaffolds
+Venue: Science Robotics
+Published: 2023-09-12
+Authors: N. Fitzgerald^1,2
+Affiliations:
+1 Department of Bioengineering, University of California San Diego, La Jolla, CA, USA
+2 Faculty of Environment and Life, Beijing University of Technology, Chaoyang District, Beijing, China
+Abstract: We report biodegradable approaches to neural interfaces, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2241474.

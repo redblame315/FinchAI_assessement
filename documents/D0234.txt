@@ -1,0 +1,21 @@
+Document type: cv
+Curriculum Vitae: Marcus Bell
+Department of Electrical and Computer Engineering, University of Wisconsin-Madison
+
+Appointments
+2014-present  Professor, University of Wisconsin-Madison
+2023-present  Guest Professor, Peking University
+
+Funding
+National Science Foundation CNS-1932409, 2021-2025
+
+Selected Publications
+[1] Radiation-hardened approaches to power converters (2025)
+[2] Adaptive approaches to analog in-memory computing (2022)
+[3] Radiation-hardened approaches to mmWave transceivers (2023)
+[4] Radiation-hardened approaches to power converters (2022)
+[5] Low-power approaches to mmWave transceivers (2022)
+[6] Adaptive approaches to analog in-memory computing (2024)
+[7] Radiation-hardened approaches to mmWave transceivers (2024)
+[8] Radiation-hardened approaches to phased-array beamforming (2022)
+[9] Wideband approaches to power converters (2022)

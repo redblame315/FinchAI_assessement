@@ -1,0 +1,10 @@
+Document type: paper
+Title: Compliant approaches to manipulation
+Venue: Journal of the American Chemical Society
+Published: 2024-05-11
+Authors: A. Mehta^1, J. Kim^2
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report human-aware approaches to manipulation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.

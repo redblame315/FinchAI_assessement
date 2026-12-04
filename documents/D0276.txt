@@ -1,0 +1,10 @@
+Document type: paper
+Title: Asymmetric approaches to polymer upcycling
+Venue: AIAA Journal
+Published: 2019-05-12
+Authors: M. Tan^1,2
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 Department of Chemistry, Wuhan University
+Abstract: We report asymmetric approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

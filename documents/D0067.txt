@@ -1,0 +1,10 @@
+Document type: paper
+Title: Distributed approaches to program synthesis
+Venue: Advanced Materials
+Published: 2024-05-24
+Authors: F. Haddad^1,2
+Affiliations:
+1 Department of Computer Science, Georgia Institute of Technology, Atlanta, GA, USA
+2 Graduate School of Information Science, Univ. of Tokyo, Tokyo, Japan
+Abstract: We report distributed approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2034612.

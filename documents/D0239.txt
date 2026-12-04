@@ -1,0 +1,13 @@
+Document type: paper
+Title: Sustainable approaches to C-H activation
+Venue: Optica
+Published: 2023-10-20
+Authors: R. Delgado^1, K. Johnson^1
+Affiliations:
+1 Department of Chemistry, University of Wisconsin-Madison, Madison, WI, USA
+Abstract: We report photocatalytic approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2130223.
+References:
+[1] D. Murphy et al. Asymmetric approaches to polymer upcycling. Journal of the American Chemical Society, 2021.
+[2] National University of Defense Technology Research Group. Open benchmark dataset for C-H activation. Technical report, 2020.
+[3] N. Ahmed et al. Sustainable approaches to co2 reduction. Acta Materialia, 2019.

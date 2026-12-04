@@ -1,0 +1,10 @@
+Document type: paper
+Title: Robust approaches to federated learning on edge devices
+Venue: Optica
+Published: 2022-09-15
+Authors: J. Li^1, A. Novak^2
+Affiliations:
+1 Department of Computer Science, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report verifiable approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-1999922.

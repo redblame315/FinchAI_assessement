@@ -1,0 +1,11 @@
+Document type: paper
+Title: Adaptive approaches to phased-array beamforming
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-09-26
+Authors: H. Wang^1, B. Svensson^2, I. Kaplan^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report wideband approaches to analog in-memory computing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1985180.

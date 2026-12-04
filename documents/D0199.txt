@@ -1,0 +1,943 @@
+Document type: cv
+Curriculum Vitae: Rafael Moreno
+Department of Chemistry, Rutgers University
+
+Appointments
+2014-present  Professor, Rutgers University
+
+Funding
+National Science Foundation CBET-2084714, 2021-2025
+
+Selected Publications
+[1] Electrochemical approaches to metal-organic frameworks (2023)
+[2] Sustainable approaches to C-H activation (2022)
+[3] Photocatalytic approaches to metal-organic frameworks (2023)
+[4] Photocatalytic approaches to C-H activation (2024)
+[5] Photocatalytic approaches to metal-organic frameworks (2023)
+[6] Selective approaches to CO2 reduction (2024)
+
+Complete Publication List
+[7] R. Moreno, O. Lindgren, I. Kaplan, D. Murphy. Electrochemical approaches to c-h activation. Applied Physics Letters, 2025, vol. 39, pp. 688-1399.
+[8] R. Moreno, L. Rossi, E. Fischer, S. Patel. Asymmetric approaches to polymer upcycling. Advanced Materials, 2024, vol. 79, pp. 373-1388.
+[9] R. Moreno, C. Dubois, V. Sorensen, R. Nakamura. Asymmetric approaches to co2 reduction. AIAA Journal, 2009, vol. 69, pp. 349-915.
+[10] R. Moreno, N. Ahmed, V. Sorensen, I. Kaplan. Photocatalytic approaches to polymer upcycling. Physical Review B, 2005, vol. 121, pp. 469-1291.
+[11] R. Moreno, L. Rossi, J. Kim, N. Ahmed. Sustainable approaches to co2 reduction. Optica, 2025, vol. 58, pp. 539-1689.
+[12] R. Moreno, O. Lindgren, C. Dubois, I. Kaplan. Sustainable approaches to polymer upcycling. Advanced Materials, 2012, vol. 38, pp. 396-1084.
+[13] R. Moreno, T. Okonkwo, H. Abara, J. Kim. Asymmetric approaches to polymer upcycling. AIAA Journal, 2011, vol. 140, pp. 395-950.
+[14] R. Moreno, J. Kim, I. Kaplan, D. Murphy. Sustainable approaches to c-h activation. Proceedings of NeurIPS, 2020, vol. 69, pp. 578-1238.
+[15] R. Moreno, J. Kim, I. Kaplan, B. Svensson. Asymmetric approaches to co2 reduction. npj Computational Materials, 2010, vol. 112, pp. 701-1617.
+[16] R. Moreno, R. Nakamura, C. Dubois, F. Costa. Electrochemical approaches to c-h activation. Acta Materialia, 2020, vol. 131, pp. 406-1752.
+[17] R. Moreno, J. Kim, H. Abara, F. Costa. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2019, vol. 60, pp. 343-1482.
+[18] R. Moreno, N. Ahmed, R. Nakamura, D. Murphy. Sustainable approaches to co2 reduction. Science Robotics, 2007, vol. 40, pp. 550-1161.
+[19] R. Moreno, A. Novak, I. Kaplan, C. Dubois. Photocatalytic approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2006, vol. 120, pp. 645-1598.
+[20] R. Moreno, C. Dubois, P. O'Brien, S. Patel. Asymmetric approaches to co2 reduction. Physical Review B, 2007, vol. 132, pp. 596-1778.
+[21] R. Moreno, P. O'Brien, R. Nakamura, S. Patel. Photocatalytic approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2013, vol. 103, pp. 831-1340.
+[22] R. Moreno, F. Costa, G. Weber, V. Sorensen. Sustainable approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2017, vol. 112, pp. 377-1440.
+[23] R. Moreno, L. Rossi, N. Ahmed, I. Kaplan. Selective approaches to co2 reduction. Science Robotics, 2009, vol. 27, pp. 797-1706.
+[24] R. Moreno, H. Abara, G. Weber, N. Ahmed. Electrochemical approaches to polymer upcycling. Science Robotics, 2021, vol. 78, pp. 354-1287.
+[25] R. Moreno, T. Okonkwo, F. Costa, O. Lindgren. Selective approaches to metal-organic frameworks. Nature Communications, 2004, vol. 124, pp. 721-1168.
+[26] R. Moreno, C. Dubois, R. Nakamura, I. Kaplan. Asymmetric approaches to co2 reduction. ACS Nano, 2025, vol. 59, pp. 374-1650.
+[27] R. Moreno, N. Ahmed, R. Nakamura, D. Murphy. Asymmetric approaches to c-h activation. Journal of the American Chemical Society, 2022, vol. 118, pp. 155-1401.
+[28] R. Moreno, M. Alvarez, G. Weber, I. Kaplan. Selective approaches to polymer upcycling. Science Robotics, 2008, vol. 87, pp. 874-1261.
+[29] R. Moreno, F. Costa, D. Murphy, H. Abara. Asymmetric approaches to co2 reduction. Nature Communications, 2019, vol. 107, pp. 652-1474.
+[30] R. Moreno, A. Novak, D. Murphy, I. Kaplan. Electrochemical approaches to c-h activation. npj Computational Materials, 2018, vol. 126, pp. 211-1193.
+[31] R. Moreno, E. Fischer, H. Abara, P. O'Brien. Photocatalytic approaches to c-h activation. Science Robotics, 2016, vol. 115, pp. 184-983.
+[32] R. Moreno, M. Alvarez, N. Ahmed, E. Fischer. Electrochemical approaches to metal-organic frameworks. AIAA Journal, 2013, vol. 74, pp. 348-914.
+[33] R. Moreno, K. Johnson, J. Kim, O. Lindgren. Asymmetric approaches to c-h activation. Acta Materialia, 2012, vol. 58, pp. 140-1309.
+[34] R. Moreno, S. Patel, I. Kaplan, H. Abara. Asymmetric approaches to co2 reduction. Science Robotics, 2013, vol. 45, pp. 798-1335.
+[35] R. Moreno, L. Rossi, J. Kim, H. Abara. Selective approaches to metal-organic frameworks. Optica, 2009, vol. 34, pp. 62-1604.
+[36] R. Moreno, T. Okonkwo, O. Lindgren, C. Dubois. Photocatalytic approaches to polymer upcycling. Physical Review B, 2009, vol. 41, pp. 888-921.
+[37] R. Moreno, F. Costa, R. Nakamura, N. Ahmed. Asymmetric approaches to polymer upcycling. Physical Review B, 2005, vol. 68, pp. 528-1467.
+[38] R. Moreno, V. Sorensen, J. Kim, F. Costa. Photocatalytic approaches to co2 reduction. AIAA Journal, 2020, vol. 20, pp. 70-1049.
+[39] R. Moreno, F. Costa, T. Okonkwo, S. Patel. Photocatalytic approaches to c-h activation. Physical Review B, 2022, vol. 16, pp. 508-1327.
+[40] R. Moreno, K. Johnson, L. Rossi, C. Dubois. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2006, vol. 83, pp. 362-1180.
+[41] R. Moreno, A. Novak, T. Okonkwo, I. Kaplan. Sustainable approaches to co2 reduction. Science Robotics, 2005, vol. 64, pp. 526-1632.
+[42] R. Moreno, J. Kim, V. Sorensen, G. Weber. Electrochemical approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2022, vol. 105, pp. 313-1483.
+[43] R. Moreno, F. Costa, B. Svensson, J. Kim. Sustainable approaches to metal-organic frameworks. Physical Review B, 2025, vol. 103, pp. 140-1518.
+[44] R. Moreno, T. Okonkwo, I. Kaplan, V. Sorensen. Selective approaches to metal-organic frameworks. Applied Physics Letters, 2006, vol. 130, pp. 597-1608.
+[45] R. Moreno, P. O'Brien, K. Johnson, B. Svensson. Electrochemical approaches to c-h activation. Optica, 2018, vol. 93, pp. 659-1433.
+[46] R. Moreno, R. Nakamura, S. Patel, K. Johnson. Photocatalytic approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2019, vol. 26, pp. 590-1297.
+[47] R. Moreno, I. Kaplan, C. Dubois, B. Svensson. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2017, vol. 16, pp. 394-917.
+[48] R. Moreno, C. Dubois, G. Weber, F. Costa. Photocatalytic approaches to polymer upcycling. npj Computational Materials, 2022, vol. 63, pp. 896-1178.
+[49] R. Moreno, R. Nakamura, C. Dubois, F. Costa. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2024, vol. 61, pp. 516-1242.
+[50] R. Moreno, A. Novak, I. Kaplan, C. Dubois. Photocatalytic approaches to co2 reduction. Physical Review B, 2022, vol. 96, pp. 120-1114.
+[51] R. Moreno, V. Sorensen, A. Novak, T. Okonkwo. Asymmetric approaches to metal-organic frameworks. Advanced Materials, 2016, vol. 135, pp. 723-1417.
+[52] R. Moreno, E. Fischer, O. Lindgren, R. Nakamura. Selective approaches to c-h activation. AIAA Journal, 2025, vol. 19, pp. 466-1565.
+[53] R. Moreno, L. Rossi, O. Lindgren, P. O'Brien. Selective approaches to co2 reduction. Science Robotics, 2011, vol. 23, pp. 73-1389.
+[54] R. Moreno, G. Weber, T. Okonkwo, F. Costa. Selective approaches to c-h activation. npj Computational Materials, 2025, vol. 136, pp. 211-1383.
+[55] R. Moreno, N. Ahmed, M. Alvarez, C. Dubois. Asymmetric approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2009, vol. 36, pp. 150-1493.
+[56] R. Moreno, K. Johnson, R. Nakamura, J. Kim. Electrochemical approaches to c-h activation. Acta Materialia, 2005, vol. 27, pp. 448-1481.
+[57] R. Moreno, J. Kim, D. Murphy, N. Ahmed. Selective approaches to polymer upcycling. Nature Communications, 2013, vol. 130, pp. 737-1018.
+[58] R. Moreno, A. Novak, C. Dubois, T. Okonkwo. Electrochemical approaches to co2 reduction. Nature Communications, 2021, vol. 24, pp. 763-1776.
+[59] R. Moreno, R. Nakamura, T. Okonkwo, H. Abara. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2004, vol. 44, pp. 664-1736.
+[60] R. Moreno, V. Sorensen, I. Kaplan, K. Johnson. Photocatalytic approaches to metal-organic frameworks. npj Computational Materials, 2025, vol. 120, pp. 250-1509.
+[61] R. Moreno, A. Novak, S. Patel, B. Svensson. Sustainable approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2010, vol. 20, pp. 556-1263.
+[62] R. Moreno, C. Dubois, L. Rossi, O. Lindgren. Asymmetric approaches to polymer upcycling. Proceedings of NeurIPS, 2024, vol. 68, pp. 152-1647.
+[63] R. Moreno, C. Dubois, P. O'Brien, N. Ahmed. Selective approaches to c-h activation. Proceedings of NeurIPS, 2025, vol. 70, pp. 388-911.
+[64] R. Moreno, R. Nakamura, G. Weber, O. Lindgren. Electrochemical approaches to metal-organic frameworks. Science Robotics, 2004, vol. 82, pp. 254-1129.
+[65] R. Moreno, C. Dubois, M. Alvarez, E. Fischer. Selective approaches to co2 reduction. Advanced Materials, 2018, vol. 28, pp. 35-965.
+[66] R. Moreno, I. Kaplan, L. Rossi, B. Svensson. Photocatalytic approaches to c-h activation. Applied Physics Letters, 2013, vol. 123, pp. 164-1760.
+[67] R. Moreno, N. Ahmed, A. Novak, J. Kim. Electrochemical approaches to co2 reduction. Physical Review B, 2020, vol. 120, pp. 664-1048.
+[68] R. Moreno, S. Patel, I. Kaplan, F. Costa. Sustainable approaches to polymer upcycling. Proceedings of NeurIPS, 2009, vol. 100, pp. 600-1567.
+[69] R. Moreno, A. Novak, J. Kim, E. Fischer. Selective approaches to polymer upcycling. ACS Nano, 2020, vol. 24, pp. 441-1507.
+[70] R. Moreno, K. Johnson, T. Okonkwo, P. O'Brien. Sustainable approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2004, vol. 63, pp. 887-1028.
+[71] R. Moreno, N. Ahmed, I. Kaplan, R. Nakamura. Photocatalytic approaches to polymer upcycling. Advanced Materials, 2009, vol. 54, pp. 675-1573.
+[72] R. Moreno, K. Johnson, S. Patel, J. Kim. Selective approaches to co2 reduction. Applied Physics Letters, 2020, vol. 114, pp. 872-1657.
+[73] R. Moreno, T. Okonkwo, P. O'Brien, C. Dubois. Photocatalytic approaches to co2 reduction. Physical Review B, 2023, vol. 119, pp. 597-1678.
+[74] R. Moreno, V. Sorensen, E. Fischer, O. Lindgren. Sustainable approaches to polymer upcycling. AIAA Journal, 2017, vol. 82, pp. 618-1743.
+[75] R. Moreno, J. Kim, F. Costa, I. Kaplan. Selective approaches to metal-organic frameworks. ACS Nano, 2009, vol. 16, pp. 135-1113.
+[76] R. Moreno, B. Svensson, S. Patel, L. Rossi. Photocatalytic approaches to polymer upcycling. ACS Nano, 2019, vol. 30, pp. 152-1755.
+[77] R. Moreno, S. Patel, I. Kaplan, N. Ahmed. Asymmetric approaches to metal-organic frameworks. Applied Physics Letters, 2011, vol. 107, pp. 220-1189.
+[78] R. Moreno, V. Sorensen, G. Weber, B. Svensson. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2015, vol. 62, pp. 745-1074.
+[79] R. Moreno, K. Johnson, V. Sorensen, N. Ahmed. Electrochemical approaches to metal-organic frameworks. ACS Nano, 2021, vol. 119, pp. 487-1485.
+[80] R. Moreno, F. Costa, I. Kaplan, C. Dubois. Sustainable approaches to c-h activation. Optica, 2023, vol. 67, pp. 111-1235.
+[81] R. Moreno, G. Weber, N. Ahmed, H. Abara. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2018, vol. 136, pp. 826-1062.
+[82] R. Moreno, G. Weber, H. Abara, F. Costa. Asymmetric approaches to polymer upcycling. Optica, 2020, vol. 96, pp. 536-1346.
+[83] R. Moreno, L. Rossi, J. Kim, V. Sorensen. Electrochemical approaches to c-h activation. Optica, 2024, vol. 129, pp. 857-1366.
+[84] R. Moreno, L. Rossi, N. Ahmed, M. Alvarez. Selective approaches to polymer upcycling. Optica, 2023, vol. 58, pp. 791-1492.
+[85] R. Moreno, D. Murphy, L. Rossi, I. Kaplan. Photocatalytic approaches to metal-organic frameworks. Acta Materialia, 2019, vol. 101, pp. 94-1395.
+[86] R. Moreno, I. Kaplan, M. Alvarez, V. Sorensen. Electrochemical approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2018, vol. 30, pp. 643-1451.
+[87] R. Moreno, P. O'Brien, H. Abara, G. Weber. Selective approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2016, vol. 77, pp. 319-1788.
+[88] R. Moreno, M. Alvarez, O. Lindgren, N. Ahmed. Electrochemical approaches to co2 reduction. Advanced Materials, 2024, vol. 116, pp. 400-1380.
+[89] R. Moreno, F. Costa, R. Nakamura, T. Okonkwo. Asymmetric approaches to co2 reduction. Applied Physics Letters, 2014, vol. 38, pp. 654-1444.
+[90] R. Moreno, C. Dubois, F. Costa, O. Lindgren. Photocatalytic approaches to polymer upcycling. Acta Materialia, 2015, vol. 66, pp. 216-1343.
+[91] R. Moreno, I. Kaplan, B. Svensson, D. Murphy. Asymmetric approaches to co2 reduction. npj Computational Materials, 2025, vol. 69, pp. 307-1667.
+[92] R. Moreno, D. Murphy, P. O'Brien, H. Abara. Asymmetric approaches to c-h activation. Optica, 2021, vol. 23, pp. 802-1307.
+[93] R. Moreno, E. Fischer, C. Dubois, L. Rossi. Sustainable approaches to polymer upcycling. Journal of the American Chemical Society, 2005, vol. 83, pp. 493-1244.
+[94] R. Moreno, K. Johnson, M. Alvarez, B. Svensson. Electrochemical approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2012, vol. 63, pp. 694-1763.
+[95] R. Moreno, S. Patel, G. Weber, N. Ahmed. Sustainable approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2011, vol. 73, pp. 531-1182.
+[96] R. Moreno, L. Rossi, A. Novak, B. Svensson. Photocatalytic approaches to polymer upcycling. Optica, 2022, vol. 58, pp. 10-1497.
+[97] R. Moreno, G. Weber, H. Abara, I. Kaplan. Electrochemical approaches to c-h activation. Applied Physics Letters, 2016, vol. 30, pp. 319-1509.
+[98] R. Moreno, M. Alvarez, D. Murphy, O. Lindgren. Selective approaches to polymer upcycling. Advanced Materials, 2019, vol. 43, pp. 77-909.
+[99] R. Moreno, A. Novak, R. Nakamura, I. Kaplan. Asymmetric approaches to polymer upcycling. AIAA Journal, 2021, vol. 24, pp. 630-1778.
+[100] R. Moreno, R. Nakamura, E. Fischer, G. Weber. Electrochemical approaches to polymer upcycling. Optica, 2022, vol. 132, pp. 64-1298.
+[101] R. Moreno, C. Dubois, A. Novak, F. Costa. Electrochemical approaches to metal-organic frameworks. Advanced Materials, 2018, vol. 86, pp. 656-1077.
+[102] R. Moreno, K. Johnson, R. Nakamura, B. Svensson. Selective approaches to co2 reduction. Science Robotics, 2019, vol. 114, pp. 713-1233.
+[103] R. Moreno, G. Weber, A. Novak, F. Costa. Selective approaches to co2 reduction. Optica, 2012, vol. 62, pp. 293-1780.
+[104] R. Moreno, R. Nakamura, G. Weber, P. O'Brien. Sustainable approaches to metal-organic frameworks. Applied Physics Letters, 2006, vol. 40, pp. 618-1230.
+[105] R. Moreno, L. Rossi, P. O'Brien, T. Okonkwo. Selective approaches to co2 reduction. Physical Review B, 2013, vol. 22, pp. 44-1427.
+[106] R. Moreno, A. Novak, I. Kaplan, C. Dubois. Sustainable approaches to co2 reduction. Optica, 2023, vol. 72, pp. 757-1214.
+[107] R. Moreno, A. Novak, B. Svensson, O. Lindgren. Selective approaches to metal-organic frameworks. AIAA Journal, 2008, vol. 12, pp. 867-1335.
+[108] R. Moreno, J. Kim, A. Novak, O. Lindgren. Electrochemical approaches to co2 reduction. Nature Communications, 2013, vol. 132, pp. 297-1056.
+[109] R. Moreno, G. Weber, M. Alvarez, J. Kim. Selective approaches to c-h activation. npj Computational Materials, 2017, vol. 111, pp. 810-1064.
+[110] R. Moreno, P. O'Brien, D. Murphy, R. Nakamura. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2019, vol. 103, pp. 868-1269.
+[111] R. Moreno, J. Kim, B. Svensson, O. Lindgren. Selective approaches to metal-organic frameworks. Proceedings of NeurIPS, 2004, vol. 46, pp. 781-1073.
+[112] R. Moreno, D. Murphy, M. Alvarez, V. Sorensen. Electrochemical approaches to c-h activation. Science Robotics, 2025, vol. 107, pp. 528-1324.
+[113] R. Moreno, R. Nakamura, K. Johnson, M. Alvarez. Selective approaches to co2 reduction. Acta Materialia, 2011, vol. 30, pp. 96-1456.
+[114] R. Moreno, F. Costa, K. Johnson, L. Rossi. Sustainable approaches to metal-organic frameworks. Proceedings of NeurIPS, 2024, vol. 38, pp. 783-1752.
+[115] R. Moreno, T. Okonkwo, B. Svensson, D. Murphy. Sustainable approaches to polymer upcycling. Physical Review B, 2023, vol. 20, pp. 705-1725.
+[116] R. Moreno, E. Fischer, O. Lindgren, I. Kaplan. Selective approaches to c-h activation. Applied Physics Letters, 2022, vol. 99, pp. 337-1644.
+[117] R. Moreno, I. Kaplan, S. Patel, P. O'Brien. Electrochemical approaches to c-h activation. Advanced Materials, 2025, vol. 117, pp. 104-1057.
+[118] R. Moreno, P. O'Brien, K. Johnson, N. Ahmed. Electrochemical approaches to metal-organic frameworks. Applied Physics Letters, 2011, vol. 125, pp. 827-1734.
+[119] R. Moreno, O. Lindgren, B. Svensson, V. Sorensen. Selective approaches to polymer upcycling. AIAA Journal, 2011, vol. 16, pp. 22-1169.
+[120] R. Moreno, J. Kim, C. Dubois, L. Rossi. Photocatalytic approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2006, vol. 97, pp. 74-1586.
+[121] R. Moreno, I. Kaplan, H. Abara, E. Fischer. Photocatalytic approaches to c-h activation. Science Robotics, 2008, vol. 125, pp. 316-960.
+[122] R. Moreno, S. Patel, O. Lindgren, F. Costa. Asymmetric approaches to metal-organic frameworks. Journal of the American Chemical Society, 2018, vol. 119, pp. 132-1248.
+[123] R. Moreno, V. Sorensen, P. O'Brien, F. Costa. Selective approaches to polymer upcycling. Nature Communications, 2005, vol. 137, pp. 790-1520.
+[124] R. Moreno, R. Nakamura, T. Okonkwo, V. Sorensen. Photocatalytic approaches to polymer upcycling. Journal of the American Chemical Society, 2004, vol. 61, pp. 580-1083.
+[125] R. Moreno, H. Abara, F. Costa, I. Kaplan. Sustainable approaches to c-h activation. Science Robotics, 2018, vol. 23, pp. 126-1083.
+[126] R. Moreno, A. Novak, B. Svensson, L. Rossi. Sustainable approaches to co2 reduction. ACS Nano, 2023, vol. 60, pp. 844-1499.
+[127] R. Moreno, M. Alvarez, S. Patel, L. Rossi. Electrochemical approaches to polymer upcycling. Science Robotics, 2007, vol. 111, pp. 747-1618.
+[128] R. Moreno, E. Fischer, S. Patel, T. Okonkwo. Photocatalytic approaches to metal-organic frameworks. Proceedings of NeurIPS, 2015, vol. 67, pp. 515-1176.
+[129] R. Moreno, V. Sorensen, K. Johnson, O. Lindgren. Sustainable approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2008, vol. 84, pp. 310-1074.
+[130] R. Moreno, F. Costa, T. Okonkwo, M. Alvarez. Electrochemical approaches to co2 reduction. Nature Communications, 2007, vol. 90, pp. 484-1076.
+[131] R. Moreno, F. Costa, H. Abara, P. O'Brien. Photocatalytic approaches to co2 reduction. Nature Communications, 2018, vol. 70, pp. 311-1453.
+[132] R. Moreno, A. Novak, M. Alvarez, I. Kaplan. Photocatalytic approaches to metal-organic frameworks. Proceedings of NeurIPS, 2004, vol. 123, pp. 428-1500.
+[133] R. Moreno, N. Ahmed, V. Sorensen, J. Kim. Selective approaches to metal-organic frameworks. ACS Nano, 2022, vol. 71, pp. 560-1555.
+[134] R. Moreno, I. Kaplan, D. Murphy, B. Svensson. Sustainable approaches to co2 reduction. Applied Physics Letters, 2016, vol. 26, pp. 797-1159.
+[135] R. Moreno, N. Ahmed, R. Nakamura, B. Svensson. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2024, vol. 22, pp. 107-1659.
+[136] R. Moreno, F. Costa, B. Svensson, J. Kim. Sustainable approaches to co2 reduction. Advanced Materials, 2015, vol. 45, pp. 10-1367.
+[137] R. Moreno, B. Svensson, E. Fischer, K. Johnson. Photocatalytic approaches to c-h activation. npj Computational Materials, 2020, vol. 56, pp. 547-972.
+[138] R. Moreno, F. Costa, T. Okonkwo, O. Lindgren. Sustainable approaches to metal-organic frameworks. Science Robotics, 2005, vol. 78, pp. 518-1206.
+[139] R. Moreno, T. Okonkwo, P. O'Brien, S. Patel. Selective approaches to c-h activation. Journal of the American Chemical Society, 2021, vol. 86, pp. 242-965.
+[140] R. Moreno, G. Weber, O. Lindgren, E. Fischer. Photocatalytic approaches to co2 reduction. Optica, 2011, vol. 96, pp. 567-904.
+[141] R. Moreno, F. Costa, J. Kim, I. Kaplan. Asymmetric approaches to metal-organic frameworks. Journal of the American Chemical Society, 2014, vol. 37, pp. 816-1744.
+[142] R. Moreno, F. Costa, H. Abara, O. Lindgren. Selective approaches to c-h activation. Advanced Materials, 2019, vol. 103, pp. 163-1716.
+[143] R. Moreno, J. Kim, D. Murphy, H. Abara. Sustainable approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2021, vol. 30, pp. 485-1430.
+[144] R. Moreno, E. Fischer, N. Ahmed, D. Murphy. Photocatalytic approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2018, vol. 112, pp. 692-1311.
+[145] R. Moreno, S. Patel, P. O'Brien, O. Lindgren. Photocatalytic approaches to metal-organic frameworks. Applied Physics Letters, 2021, vol. 42, pp. 652-1542.
+[146] R. Moreno, P. O'Brien, F. Costa, E. Fischer. Photocatalytic approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2023, vol. 57, pp. 167-1078.
+[147] R. Moreno, M. Alvarez, F. Costa, T. Okonkwo. Asymmetric approaches to polymer upcycling. Proceedings of NeurIPS, 2019, vol. 105, pp. 408-1436.
+[148] R. Moreno, T. Okonkwo, V. Sorensen, S. Patel. Selective approaches to polymer upcycling. Journal of the American Chemical Society, 2013, vol. 108, pp. 190-1107.
+[149] R. Moreno, L. Rossi, T. Okonkwo, E. Fischer. Selective approaches to co2 reduction. ACS Nano, 2006, vol. 43, pp. 810-1285.
+[150] R. Moreno, J. Kim, K. Johnson, R. Nakamura. Selective approaches to polymer upcycling. ACS Nano, 2016, vol. 68, pp. 883-981.
+[151] R. Moreno, C. Dubois, J. Kim, S. Patel. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2017, vol. 73, pp. 150-1720.
+[152] R. Moreno, B. Svensson, K. Johnson, T. Okonkwo. Sustainable approaches to co2 reduction. Physical Review B, 2010, vol. 128, pp. 55-1455.
+[153] R. Moreno, L. Rossi, E. Fischer, J. Kim. Photocatalytic approaches to co2 reduction. Science Robotics, 2016, vol. 126, pp. 289-1098.
+[154] R. Moreno, T. Okonkwo, B. Svensson, C. Dubois. Asymmetric approaches to polymer upcycling. Applied Physics Letters, 2023, vol. 110, pp. 24-1230.
+[155] R. Moreno, N. Ahmed, V. Sorensen, E. Fischer. Asymmetric approaches to polymer upcycling. AIAA Journal, 2007, vol. 81, pp. 857-1573.
+[156] R. Moreno, R. Nakamura, J. Kim, B. Svensson. Selective approaches to c-h activation. Nature Communications, 2019, vol. 136, pp. 698-932.
+[157] R. Moreno, L. Rossi, R. Nakamura, E. Fischer. Asymmetric approaches to polymer upcycling. Advanced Materials, 2004, vol. 120, pp. 300-1010.
+[158] R. Moreno, J. Kim, C. Dubois, K. Johnson. Selective approaches to c-h activation. Applied Physics Letters, 2015, vol. 66, pp. 658-1164.
+[159] R. Moreno, M. Alvarez, I. Kaplan, E. Fischer. Selective approaches to polymer upcycling. Advanced Materials, 2008, vol. 97, pp. 235-1571.
+[160] R. Moreno, I. Kaplan, C. Dubois, L. Rossi. Sustainable approaches to co2 reduction. Advanced Materials, 2022, vol. 115, pp. 718-1581.
+[161] R. Moreno, V. Sorensen, F. Costa, T. Okonkwo. Electrochemical approaches to co2 reduction. AIAA Journal, 2016, vol. 40, pp. 410-1388.
+[162] R. Moreno, H. Abara, N. Ahmed, V. Sorensen. Selective approaches to c-h activation. Acta Materialia, 2008, vol. 130, pp. 761-1792.
+[163] R. Moreno, G. Weber, O. Lindgren, V. Sorensen. Electrochemical approaches to co2 reduction. AIAA Journal, 2018, vol. 120, pp. 260-1084.
+[164] R. Moreno, I. Kaplan, H. Abara, L. Rossi. Electrochemical approaches to c-h activation. Applied Physics Letters, 2010, vol. 18, pp. 473-1587.
+[165] R. Moreno, K. Johnson, M. Alvarez, G. Weber. Electrochemical approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2022, vol. 55, pp. 216-1800.
+[166] R. Moreno, V. Sorensen, E. Fischer, I. Kaplan. Asymmetric approaches to polymer upcycling. Science Robotics, 2016, vol. 81, pp. 675-1755.
+[167] R. Moreno, T. Okonkwo, S. Patel, C. Dubois. Sustainable approaches to metal-organic frameworks. Optica, 2019, vol. 86, pp. 9-1385.
+[168] R. Moreno, O. Lindgren, S. Patel, K. Johnson. Electrochemical approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2019, vol. 80, pp. 771-1475.
+[169] R. Moreno, M. Alvarez, A. Novak, P. O'Brien. Asymmetric approaches to polymer upcycling. AIAA Journal, 2017, vol. 82, pp. 577-1171.
+[170] R. Moreno, N. Ahmed, S. Patel, J. Kim. Electrochemical approaches to co2 reduction. Journal of the American Chemical Society, 2004, vol. 88, pp. 143-1318.
+[171] R. Moreno, H. Abara, M. Alvarez, B. Svensson. Selective approaches to metal-organic frameworks. Optica, 2006, vol. 82, pp. 327-1520.
+[172] R. Moreno, B. Svensson, F. Costa, N. Ahmed. Selective approaches to polymer upcycling. Optica, 2022, vol. 80, pp. 548-1071.
+[173] R. Moreno, K. Johnson, A. Novak, T. Okonkwo. Photocatalytic approaches to co2 reduction. Nature Communications, 2017, vol. 137, pp. 50-1599.
+[174] R. Moreno, T. Okonkwo, C. Dubois, P. O'Brien. Sustainable approaches to c-h activation. Science Robotics, 2018, vol. 124, pp. 130-1450.
+[175] R. Moreno, V. Sorensen, T. Okonkwo, P. O'Brien. Selective approaches to polymer upcycling. Proceedings of NeurIPS, 2007, vol. 14, pp. 434-964.
+[176] R. Moreno, D. Murphy, V. Sorensen, F. Costa. Electrochemical approaches to c-h activation. AIAA Journal, 2011, vol. 43, pp. 57-1632.
+[177] R. Moreno, C. Dubois, M. Alvarez, A. Novak. Asymmetric approaches to polymer upcycling. Physical Review B, 2006, vol. 29, pp. 646-1013.
+[178] R. Moreno, V. Sorensen, R. Nakamura, I. Kaplan. Sustainable approaches to metal-organic frameworks. Applied Physics Letters, 2020, vol. 108, pp. 279-1661.
+[179] R. Moreno, K. Johnson, G. Weber, O. Lindgren. Photocatalytic approaches to polymer upcycling. Optica, 2004, vol. 66, pp. 821-1467.
+[180] R. Moreno, D. Murphy, N. Ahmed, B. Svensson. Selective approaches to co2 reduction. Proceedings of NeurIPS, 2004, vol. 67, pp. 360-952.
+[181] R. Moreno, S. Patel, L. Rossi, H. Abara. Asymmetric approaches to polymer upcycling. Nature Communications, 2005, vol. 83, pp. 125-981.
+[182] R. Moreno, F. Costa, S. Patel, C. Dubois. Sustainable approaches to polymer upcycling. Applied Physics Letters, 2018, vol. 120, pp. 270-1526.
+[183] R. Moreno, J. Kim, H. Abara, G. Weber. Selective approaches to c-h activation. ACS Nano, 2019, vol. 124, pp. 721-1557.
+[184] R. Moreno, A. Novak, C. Dubois, E. Fischer. Sustainable approaches to c-h activation. Applied Physics Letters, 2006, vol. 103, pp. 125-1203.
+[185] R. Moreno, P. O'Brien, E. Fischer, V. Sorensen. Electrochemical approaches to c-h activation. npj Computational Materials, 2008, vol. 112, pp. 222-1558.
+[186] R. Moreno, K. Johnson, C. Dubois, D. Murphy. Asymmetric approaches to metal-organic frameworks. Advanced Materials, 2022, vol. 137, pp. 387-1007.
+[187] R. Moreno, B. Svensson, G. Weber, E. Fischer. Asymmetric approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2021, vol. 60, pp. 670-1525.
+[188] R. Moreno, C. Dubois, B. Svensson, S. Patel. Sustainable approaches to metal-organic frameworks. Physical Review B, 2021, vol. 49, pp. 502-1650.
+[189] R. Moreno, V. Sorensen, O. Lindgren, K. Johnson. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2004, vol. 12, pp. 570-1718.
+[190] R. Moreno, L. Rossi, I. Kaplan, P. O'Brien. Asymmetric approaches to polymer upcycling. Nature Communications, 2022, vol. 80, pp. 589-1698.
+[191] R. Moreno, A. Novak, V. Sorensen, P. O'Brien. Electrochemical approaches to c-h activation. Advanced Materials, 2014, vol. 104, pp. 595-1699.
+[192] R. Moreno, B. Svensson, A. Novak, R. Nakamura. Electrochemical approaches to c-h activation. Science Robotics, 2017, vol. 10, pp. 896-1052.
+[193] R. Moreno, N. Ahmed, L. Rossi, A. Novak. Photocatalytic approaches to co2 reduction. Advanced Materials, 2010, vol. 107, pp. 703-1186.
+[194] R. Moreno, M. Alvarez, S. Patel, J. Kim. Photocatalytic approaches to metal-organic frameworks. Acta Materialia, 2023, vol. 16, pp. 116-928.
+[195] R. Moreno, N. Ahmed, C. Dubois, A. Novak. Selective approaches to c-h activation. IEEE Transactions on Signal Processing, 2019, vol. 14, pp. 302-1135.
+[196] R. Moreno, M. Alvarez, L. Rossi, K. Johnson. Selective approaches to c-h activation. Science Robotics, 2006, vol. 133, pp. 767-1101.
+[197] R. Moreno, A. Novak, J. Kim, G. Weber. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2024, vol. 35, pp. 134-1141.
+[198] R. Moreno, V. Sorensen, A. Novak, J. Kim. Asymmetric approaches to polymer upcycling. Applied Physics Letters, 2016, vol. 102, pp. 233-950.
+[199] R. Moreno, P. O'Brien, F. Costa, H. Abara. Sustainable approaches to c-h activation. ACS Nano, 2007, vol. 85, pp. 429-1411.
+[200] R. Moreno, F. Costa, G. Weber, R. Nakamura. Photocatalytic approaches to metal-organic frameworks. npj Computational Materials, 2021, vol. 105, pp. 79-1603.
+[201] R. Moreno, F. Costa, B. Svensson, S. Patel. Electrochemical approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2022, vol. 80, pp. 36-928.
+[202] R. Moreno, O. Lindgren, I. Kaplan, C. Dubois. Photocatalytic approaches to co2 reduction. Physical Review B, 2015, vol. 39, pp. 492-1138.
+[203] R. Moreno, R. Nakamura, O. Lindgren, L. Rossi. Sustainable approaches to polymer upcycling. AIAA Journal, 2015, vol. 72, pp. 511-930.
+[204] R. Moreno, O. Lindgren, L. Rossi, H. Abara. Photocatalytic approaches to metal-organic frameworks. ACS Nano, 2017, vol. 40, pp. 767-1105.
+[205] R. Moreno, S. Patel, I. Kaplan, R. Nakamura. Selective approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2004, vol. 128, pp. 199-932.
+[206] R. Moreno, B. Svensson, O. Lindgren, P. O'Brien. Photocatalytic approaches to c-h activation. Optica, 2013, vol. 118, pp. 793-1169.
+[207] R. Moreno, N. Ahmed, J. Kim, G. Weber. Asymmetric approaches to co2 reduction. Applied Physics Letters, 2021, vol. 140, pp. 690-1002.
+[208] R. Moreno, O. Lindgren, P. O'Brien, C. Dubois. Electrochemical approaches to metal-organic frameworks. npj Computational Materials, 2022, vol. 105, pp. 629-1614.
+[209] R. Moreno, L. Rossi, A. Novak, B. Svensson. Asymmetric approaches to co2 reduction. AIAA Journal, 2010, vol. 115, pp. 77-1510.
+[210] R. Moreno, K. Johnson, V. Sorensen, J. Kim. Photocatalytic approaches to co2 reduction. Proceedings of NeurIPS, 2021, vol. 99, pp. 266-1375.
+[211] R. Moreno, L. Rossi, H. Abara, M. Alvarez. Electrochemical approaches to co2 reduction. npj Computational Materials, 2008, vol. 37, pp. 671-1202.
+[212] R. Moreno, D. Murphy, K. Johnson, M. Alvarez. Electrochemical approaches to polymer upcycling. Nature Communications, 2010, vol. 46, pp. 541-1745.
+[213] R. Moreno, O. Lindgren, N. Ahmed, J. Kim. Sustainable approaches to co2 reduction. Optica, 2009, vol. 18, pp. 219-1304.
+[214] R. Moreno, G. Weber, J. Kim, L. Rossi. Photocatalytic approaches to c-h activation. Science Robotics, 2009, vol. 14, pp. 609-1145.
+[215] R. Moreno, C. Dubois, T. Okonkwo, F. Costa. Electrochemical approaches to metal-organic frameworks. Nature Communications, 2023, vol. 67, pp. 533-1050.
+[216] R. Moreno, O. Lindgren, C. Dubois, D. Murphy. Electrochemical approaches to c-h activation. Journal of the American Chemical Society, 2006, vol. 58, pp. 820-1145.
+[217] R. Moreno, L. Rossi, F. Costa, M. Alvarez. Selective approaches to polymer upcycling. ACS Nano, 2006, vol. 66, pp. 419-1575.
+[218] R. Moreno, L. Rossi, O. Lindgren, J. Kim. Asymmetric approaches to co2 reduction. Science Robotics, 2006, vol. 139, pp. 489-1284.
+[219] R. Moreno, T. Okonkwo, R. Nakamura, M. Alvarez. Asymmetric approaches to c-h activation. Nature Communications, 2024, vol. 138, pp. 7-1404.
+[220] R. Moreno, R. Nakamura, D. Murphy, T. Okonkwo. Asymmetric approaches to co2 reduction. Science Robotics, 2006, vol. 77, pp. 126-1361.
+[221] R. Moreno, C. Dubois, S. Patel, B. Svensson. Selective approaches to c-h activation. ACS Nano, 2020, vol. 107, pp. 635-1510.
+[222] R. Moreno, M. Alvarez, R. Nakamura, C. Dubois. Sustainable approaches to co2 reduction. AIAA Journal, 2025, vol. 54, pp. 864-1350.
+[223] R. Moreno, L. Rossi, F. Costa, G. Weber. Electrochemical approaches to polymer upcycling. Acta Materialia, 2016, vol. 125, pp. 833-986.
+[224] R. Moreno, J. Kim, V. Sorensen, A. Novak. Photocatalytic approaches to polymer upcycling. Optica, 2021, vol. 80, pp. 34-932.
+[225] R. Moreno, V. Sorensen, N. Ahmed, F. Costa. Electrochemical approaches to c-h activation. Acta Materialia, 2008, vol. 81, pp. 325-1666.
+[226] R. Moreno, E. Fischer, V. Sorensen, A. Novak. Photocatalytic approaches to polymer upcycling. npj Computational Materials, 2022, vol. 133, pp. 689-1364.
+[227] R. Moreno, P. O'Brien, T. Okonkwo, R. Nakamura. Asymmetric approaches to co2 reduction. Acta Materialia, 2010, vol. 106, pp. 861-1047.
+[228] R. Moreno, G. Weber, P. O'Brien, B. Svensson. Selective approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2015, vol. 76, pp. 569-974.
+[229] R. Moreno, B. Svensson, V. Sorensen, A. Novak. Asymmetric approaches to metal-organic frameworks. Optica, 2015, vol. 98, pp. 492-987.
+[230] R. Moreno, H. Abara, L. Rossi, S. Patel. Selective approaches to co2 reduction. Nature Communications, 2014, vol. 32, pp. 296-1399.
+[231] R. Moreno, D. Murphy, A. Novak, J. Kim. Selective approaches to metal-organic frameworks. Nature Communications, 2013, vol. 118, pp. 717-1440.
+[232] R. Moreno, V. Sorensen, R. Nakamura, C. Dubois. Asymmetric approaches to polymer upcycling. Applied Physics Letters, 2007, vol. 37, pp. 307-1720.
+[233] R. Moreno, J. Kim, V. Sorensen, D. Murphy. Electrochemical approaches to metal-organic frameworks. Acta Materialia, 2012, vol. 114, pp. 324-1250.
+[234] R. Moreno, N. Ahmed, E. Fischer, O. Lindgren. Selective approaches to co2 reduction. Physical Review B, 2025, vol. 64, pp. 516-997.
+[235] R. Moreno, S. Patel, E. Fischer, P. O'Brien. Sustainable approaches to co2 reduction. Optica, 2014, vol. 83, pp. 413-1566.
+[236] R. Moreno, E. Fischer, S. Patel, B. Svensson. Photocatalytic approaches to co2 reduction. Proceedings of NeurIPS, 2008, vol. 17, pp. 57-1599.
+[237] R. Moreno, F. Costa, O. Lindgren, G. Weber. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2006, vol. 122, pp. 155-1162.
+[238] R. Moreno, S. Patel, P. O'Brien, I. Kaplan. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2005, vol. 28, pp. 444-1261.
+[239] R. Moreno, K. Johnson, G. Weber, V. Sorensen. Asymmetric approaches to co2 reduction. ACS Nano, 2007, vol. 105, pp. 448-1088.
+[240] R. Moreno, M. Alvarez, H. Abara, A. Novak. Asymmetric approaches to polymer upcycling. Acta Materialia, 2011, vol. 46, pp. 293-1501.
+[241] R. Moreno, I. Kaplan, T. Okonkwo, F. Costa. Electrochemical approaches to co2 reduction. Nature Communications, 2015, vol. 14, pp. 701-1619.
+[242] R. Moreno, S. Patel, D. Murphy, E. Fischer. Electrochemical approaches to c-h activation. Applied Physics Letters, 2012, vol. 109, pp. 579-969.
+[243] R. Moreno, F. Costa, N. Ahmed, P. O'Brien. Photocatalytic approaches to metal-organic frameworks. Applied Physics Letters, 2005, vol. 59, pp. 367-971.
+[244] R. Moreno, E. Fischer, A. Novak, S. Patel. Selective approaches to c-h activation. Journal of the American Chemical Society, 2017, vol. 17, pp. 709-1163.
+[245] R. Moreno, G. Weber, S. Patel, J. Kim. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2019, vol. 20, pp. 565-1156.
+[246] R. Moreno, D. Murphy, J. Kim, H. Abara. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2012, vol. 33, pp. 797-1724.
+[247] R. Moreno, S. Patel, O. Lindgren, K. Johnson. Electrochemical approaches to c-h activation. ACS Nano, 2019, vol. 117, pp. 382-1306.
+[248] R. Moreno, C. Dubois, F. Costa, D. Murphy. Sustainable approaches to polymer upcycling. Journal of the American Chemical Society, 2012, vol. 25, pp. 577-1786.
+[249] R. Moreno, O. Lindgren, K. Johnson, V. Sorensen. Photocatalytic approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2024, vol. 118, pp. 294-1458.
+[250] R. Moreno, H. Abara, A. Novak, J. Kim. Asymmetric approaches to polymer upcycling. npj Computational Materials, 2015, vol. 13, pp. 507-940.
+[251] R. Moreno, C. Dubois, H. Abara, V. Sorensen. Selective approaches to co2 reduction. Nature Communications, 2014, vol. 10, pp. 626-1445.
+[252] R. Moreno, N. Ahmed, E. Fischer, D. Murphy. Selective approaches to co2 reduction. Advanced Materials, 2010, vol. 75, pp. 480-1345.
+[253] R. Moreno, E. Fischer, G. Weber, D. Murphy. Selective approaches to c-h activation. Proceedings of NeurIPS, 2016, vol. 123, pp. 477-1380.
+[254] R. Moreno, E. Fischer, F. Costa, I. Kaplan. Sustainable approaches to c-h activation. Advanced Materials, 2006, vol. 122, pp. 196-1624.
+[255] R. Moreno, D. Murphy, H. Abara, S. Patel. Sustainable approaches to co2 reduction. ACS Nano, 2017, vol. 128, pp. 190-1243.
+[256] R. Moreno, T. Okonkwo, P. O'Brien, L. Rossi. Photocatalytic approaches to metal-organic frameworks. Acta Materialia, 2020, vol. 80, pp. 839-1268.
+[257] R. Moreno, B. Svensson, I. Kaplan, O. Lindgren. Asymmetric approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2021, vol. 56, pp. 351-1030.
+[258] R. Moreno, B. Svensson, E. Fischer, I. Kaplan. Photocatalytic approaches to co2 reduction. Advanced Materials, 2009, vol. 62, pp. 460-1603.
+[259] R. Moreno, H. Abara, N. Ahmed, K. Johnson. Sustainable approaches to metal-organic frameworks. Applied Physics Letters, 2011, vol. 55, pp. 899-1517.
+[260] R. Moreno, P. O'Brien, B. Svensson, N. Ahmed. Electrochemical approaches to polymer upcycling. Applied Physics Letters, 2018, vol. 60, pp. 789-1667.
+[261] R. Moreno, A. Novak, B. Svensson, K. Johnson. Asymmetric approaches to polymer upcycling. npj Computational Materials, 2007, vol. 71, pp. 343-1674.
+[262] R. Moreno, T. Okonkwo, O. Lindgren, L. Rossi. Asymmetric approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2022, vol. 134, pp. 501-1461.
+[263] R. Moreno, C. Dubois, H. Abara, P. O'Brien. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2005, vol. 91, pp. 861-998.
+[264] R. Moreno, K. Johnson, D. Murphy, M. Alvarez. Sustainable approaches to metal-organic frameworks. AIAA Journal, 2010, vol. 38, pp. 21-1337.
+[265] R. Moreno, F. Costa, M. Alvarez, S. Patel. Photocatalytic approaches to co2 reduction. IEEE Transactions on Signal Processing, 2012, vol. 118, pp. 390-1456.
+[266] R. Moreno, C. Dubois, R. Nakamura, L. Rossi. Sustainable approaches to metal-organic frameworks. Science Robotics, 2008, vol. 17, pp. 454-1745.
+[267] R. Moreno, C. Dubois, N. Ahmed, M. Alvarez. Sustainable approaches to metal-organic frameworks. Advanced Materials, 2025, vol. 40, pp. 227-1358.
+[268] R. Moreno, D. Murphy, H. Abara, E. Fischer. Asymmetric approaches to c-h activation. Nature Communications, 2014, vol. 104, pp. 503-1264.
+[269] R. Moreno, M. Alvarez, A. Novak, D. Murphy. Asymmetric approaches to co2 reduction. Journal of the American Chemical Society, 2020, vol. 93, pp. 376-1176.
+[270] R. Moreno, D. Murphy, H. Abara, V. Sorensen. Sustainable approaches to metal-organic frameworks. Applied Physics Letters, 2022, vol. 54, pp. 123-1785.
+[271] R. Moreno, V. Sorensen, L. Rossi, E. Fischer. Selective approaches to co2 reduction. Optica, 2024, vol. 122, pp. 182-1307.
+[272] R. Moreno, V. Sorensen, A. Novak, T. Okonkwo. Photocatalytic approaches to metal-organic frameworks. Physical Review B, 2008, vol. 86, pp. 574-1449.
+[273] R. Moreno, S. Patel, F. Costa, A. Novak. Photocatalytic approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2020, vol. 82, pp. 261-1049.
+[274] R. Moreno, M. Alvarez, L. Rossi, P. O'Brien. Asymmetric approaches to polymer upcycling. Nature Communications, 2010, vol. 101, pp. 392-1275.
+[275] R. Moreno, B. Svensson, A. Novak, M. Alvarez. Sustainable approaches to c-h activation. Advanced Materials, 2009, vol. 87, pp. 893-1551.
+[276] R. Moreno, H. Abara, L. Rossi, P. O'Brien. Asymmetric approaches to c-h activation. Nature Communications, 2013, vol. 130, pp. 667-1306.
+[277] R. Moreno, G. Weber, T. Okonkwo, F. Costa. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2009, vol. 27, pp. 587-1318.
+[278] R. Moreno, S. Patel, V. Sorensen, O. Lindgren. Sustainable approaches to co2 reduction. Proceedings of NeurIPS, 2018, vol. 132, pp. 481-1708.
+[279] R. Moreno, B. Svensson, S. Patel, C. Dubois. Sustainable approaches to polymer upcycling. Proceedings of NeurIPS, 2015, vol. 77, pp. 21-1224.
+[280] R. Moreno, I. Kaplan, A. Novak, T. Okonkwo. Photocatalytic approaches to polymer upcycling. ACS Nano, 2012, vol. 78, pp. 625-1170.
+[281] R. Moreno, K. Johnson, V. Sorensen, O. Lindgren. Photocatalytic approaches to co2 reduction. Advanced Materials, 2013, vol. 64, pp. 785-1671.
+[282] R. Moreno, T. Okonkwo, V. Sorensen, P. O'Brien. Photocatalytic approaches to polymer upcycling. Optica, 2012, vol. 49, pp. 651-1301.
+[283] R. Moreno, J. Kim, M. Alvarez, S. Patel. Selective approaches to co2 reduction. AIAA Journal, 2025, vol. 15, pp. 138-960.
+[284] R. Moreno, I. Kaplan, M. Alvarez, C. Dubois. Sustainable approaches to co2 reduction. Advanced Materials, 2011, vol. 122, pp. 686-1186.
+[285] R. Moreno, O. Lindgren, F. Costa, B. Svensson. Sustainable approaches to co2 reduction. Optica, 2023, vol. 111, pp. 155-912.
+[286] R. Moreno, N. Ahmed, H. Abara, L. Rossi. Electrochemical approaches to metal-organic frameworks. Journal of the American Chemical Society, 2021, vol. 56, pp. 377-1106.
+[287] R. Moreno, B. Svensson, P. O'Brien, R. Nakamura. Asymmetric approaches to metal-organic frameworks. npj Computational Materials, 2007, vol. 39, pp. 407-1218.
+[288] R. Moreno, F. Costa, V. Sorensen, H. Abara. Photocatalytic approaches to metal-organic frameworks. Applied Physics Letters, 2023, vol. 42, pp. 14-1010.
+[289] R. Moreno, H. Abara, I. Kaplan, R. Nakamura. Sustainable approaches to c-h activation. Journal of the American Chemical Society, 2015, vol. 97, pp. 518-1681.
+[290] R. Moreno, F. Costa, A. Novak, N. Ahmed. Asymmetric approaches to polymer upcycling. Nature Communications, 2025, vol. 79, pp. 730-1137.
+[291] R. Moreno, O. Lindgren, P. O'Brien, M. Alvarez. Photocatalytic approaches to polymer upcycling. Acta Materialia, 2006, vol. 95, pp. 671-1029.
+[292] R. Moreno, E. Fischer, J. Kim, O. Lindgren. Selective approaches to metal-organic frameworks. ACS Nano, 2005, vol. 135, pp. 205-1668.
+[293] R. Moreno, P. O'Brien, A. Novak, L. Rossi. Asymmetric approaches to co2 reduction. AIAA Journal, 2017, vol. 110, pp. 120-1010.
+[294] R. Moreno, L. Rossi, P. O'Brien, C. Dubois. Asymmetric approaches to c-h activation. AIAA Journal, 2004, vol. 99, pp. 275-1332.
+[295] R. Moreno, T. Okonkwo, P. O'Brien, B. Svensson. Electrochemical approaches to co2 reduction. Acta Materialia, 2023, vol. 50, pp. 30-1722.
+[296] R. Moreno, I. Kaplan, R. Nakamura, E. Fischer. Sustainable approaches to polymer upcycling. Nature Communications, 2022, vol. 77, pp. 520-1081.
+[297] R. Moreno, J. Kim, V. Sorensen, S. Patel. Electrochemical approaches to co2 reduction. Advanced Materials, 2007, vol. 57, pp. 726-1082.
+[298] R. Moreno, E. Fischer, K. Johnson, R. Nakamura. Photocatalytic approaches to polymer upcycling. npj Computational Materials, 2016, vol. 91, pp. 117-1626.
+[299] R. Moreno, E. Fischer, A. Novak, H. Abara. Asymmetric approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2007, vol. 67, pp. 708-1562.
+[300] R. Moreno, S. Patel, V. Sorensen, I. Kaplan. Asymmetric approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2025, vol. 88, pp. 62-1716.
+[301] R. Moreno, T. Okonkwo, V. Sorensen, M. Alvarez. Asymmetric approaches to co2 reduction. Acta Materialia, 2018, vol. 71, pp. 416-973.
+[302] R. Moreno, L. Rossi, J. Kim, H. Abara. Selective approaches to polymer upcycling. Acta Materialia, 2008, vol. 80, pp. 7-1195.
+[303] R. Moreno, P. O'Brien, A. Novak, S. Patel. Sustainable approaches to c-h activation. ACS Nano, 2004, vol. 48, pp. 668-1265.
+[304] R. Moreno, N. Ahmed, G. Weber, E. Fischer. Selective approaches to metal-organic frameworks. ACS Nano, 2012, vol. 43, pp. 640-1685.
+[305] R. Moreno, O. Lindgren, K. Johnson, B. Svensson. Electrochemical approaches to c-h activation. Nature Communications, 2025, vol. 74, pp. 531-1112.
+[306] R. Moreno, C. Dubois, E. Fischer, P. O'Brien. Sustainable approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2005, vol. 97, pp. 104-1208.
+[307] R. Moreno, G. Weber, H. Abara, O. Lindgren. Sustainable approaches to c-h activation. ACS Nano, 2018, vol. 98, pp. 476-1125.
+[308] R. Moreno, P. O'Brien, T. Okonkwo, H. Abara. Photocatalytic approaches to co2 reduction. Advanced Materials, 2024, vol. 35, pp. 554-1146.
+[309] R. Moreno, E. Fischer, M. Alvarez, D. Murphy. Photocatalytic approaches to co2 reduction. Optica, 2023, vol. 136, pp. 81-1791.
+[310] R. Moreno, D. Murphy, J. Kim, P. O'Brien. Selective approaches to co2 reduction. Physical Review B, 2017, vol. 118, pp. 140-1137.
+[311] R. Moreno, L. Rossi, T. Okonkwo, K. Johnson. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2023, vol. 117, pp. 535-1720.
+[312] R. Moreno, V. Sorensen, C. Dubois, I. Kaplan. Electrochemical approaches to polymer upcycling. Optica, 2025, vol. 12, pp. 665-1653.
+[313] R. Moreno, A. Novak, I. Kaplan, G. Weber. Photocatalytic approaches to metal-organic frameworks. Nature Communications, 2024, vol. 111, pp. 260-1347.
+[314] R. Moreno, F. Costa, A. Novak, C. Dubois. Electrochemical approaches to co2 reduction. Advanced Materials, 2014, vol. 118, pp. 76-1047.
+[315] R. Moreno, E. Fischer, P. O'Brien, O. Lindgren. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2004, vol. 94, pp. 581-1774.
+[316] R. Moreno, S. Patel, M. Alvarez, B. Svensson. Photocatalytic approaches to co2 reduction. Nature Communications, 2018, vol. 58, pp. 831-1478.
+[317] R. Moreno, P. O'Brien, N. Ahmed, C. Dubois. Electrochemical approaches to c-h activation. Applied Physics Letters, 2010, vol. 39, pp. 525-1021.
+[318] R. Moreno, V. Sorensen, O. Lindgren, N. Ahmed. Electrochemical approaches to c-h activation. Acta Materialia, 2004, vol. 26, pp. 858-1711.
+[319] R. Moreno, P. O'Brien, M. Alvarez, D. Murphy. Photocatalytic approaches to c-h activation. Acta Materialia, 2007, vol. 45, pp. 176-1444.
+[320] R. Moreno, L. Rossi, S. Patel, K. Johnson. Electrochemical approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2022, vol. 97, pp. 396-926.
+[321] R. Moreno, S. Patel, D. Murphy, F. Costa. Selective approaches to polymer upcycling. Acta Materialia, 2008, vol. 52, pp. 128-1716.
+[322] R. Moreno, J. Kim, I. Kaplan, C. Dubois. Selective approaches to metal-organic frameworks. Journal of the American Chemical Society, 2004, vol. 103, pp. 12-1652.
+[323] R. Moreno, N. Ahmed, F. Costa, G. Weber. Asymmetric approaches to c-h activation. Acta Materialia, 2014, vol. 133, pp. 479-1239.
+[324] R. Moreno, F. Costa, T. Okonkwo, L. Rossi. Sustainable approaches to co2 reduction. Proceedings of NeurIPS, 2020, vol. 104, pp. 77-1099.
+[325] R. Moreno, D. Murphy, P. O'Brien, K. Johnson. Selective approaches to metal-organic frameworks. Science Robotics, 2021, vol. 47, pp. 340-1053.
+[326] R. Moreno, B. Svensson, I. Kaplan, T. Okonkwo. Asymmetric approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2021, vol. 80, pp. 206-1739.
+[327] R. Moreno, C. Dubois, P. O'Brien, H. Abara. Electrochemical approaches to metal-organic frameworks. AIAA Journal, 2024, vol. 140, pp. 123-1264.
+[328] R. Moreno, V. Sorensen, G. Weber, C. Dubois. Photocatalytic approaches to co2 reduction. Acta Materialia, 2024, vol. 48, pp. 671-1544.
+[329] R. Moreno, R. Nakamura, E. Fischer, O. Lindgren. Selective approaches to co2 reduction. Physical Review B, 2005, vol. 34, pp. 285-1108.
+[330] R. Moreno, C. Dubois, P. O'Brien, M. Alvarez. Photocatalytic approaches to polymer upcycling. Journal of the American Chemical Society, 2012, vol. 68, pp. 898-1132.
+[331] R. Moreno, R. Nakamura, A. Novak, F. Costa. Photocatalytic approaches to co2 reduction. Science Robotics, 2007, vol. 40, pp. 21-1173.
+[332] R. Moreno, H. Abara, E. Fischer, F. Costa. Sustainable approaches to polymer upcycling. Applied Physics Letters, 2008, vol. 69, pp. 210-1756.
+[333] R. Moreno, A. Novak, T. Okonkwo, G. Weber. Asymmetric approaches to co2 reduction. npj Computational Materials, 2006, vol. 97, pp. 788-1353.
+[334] R. Moreno, T. Okonkwo, N. Ahmed, V. Sorensen. Photocatalytic approaches to co2 reduction. Acta Materialia, 2016, vol. 20, pp. 101-994.
+[335] R. Moreno, J. Kim, I. Kaplan, B. Svensson. Electrochemical approaches to polymer upcycling. Optica, 2017, vol. 56, pp. 168-1018.
+[336] R. Moreno, H. Abara, B. Svensson, S. Patel. Electrochemical approaches to c-h activation. npj Computational Materials, 2024, vol. 12, pp. 108-1595.
+[337] R. Moreno, N. Ahmed, A. Novak, J. Kim. Asymmetric approaches to co2 reduction. npj Computational Materials, 2014, vol. 134, pp. 533-972.
+[338] R. Moreno, D. Murphy, B. Svensson, G. Weber. Sustainable approaches to c-h activation. npj Computational Materials, 2009, vol. 138, pp. 294-1714.
+[339] R. Moreno, S. Patel, F. Costa, N. Ahmed. Selective approaches to c-h activation. Journal of the American Chemical Society, 2025, vol. 70, pp. 264-1537.
+[340] R. Moreno, H. Abara, A. Novak, G. Weber. Electrochemical approaches to metal-organic frameworks. AIAA Journal, 2007, vol. 131, pp. 425-1090.
+[341] R. Moreno, A. Novak, R. Nakamura, N. Ahmed. Sustainable approaches to co2 reduction. Physical Review B, 2019, vol. 34, pp. 220-1743.
+[342] R. Moreno, V. Sorensen, H. Abara, J. Kim. Electrochemical approaches to co2 reduction. Optica, 2024, vol. 70, pp. 793-1664.
+[343] R. Moreno, P. O'Brien, E. Fischer, C. Dubois. Sustainable approaches to metal-organic frameworks. Science Robotics, 2023, vol. 59, pp. 635-959.
+[344] R. Moreno, C. Dubois, V. Sorensen, P. O'Brien. Electrochemical approaches to co2 reduction. Journal of the American Chemical Society, 2017, vol. 41, pp. 717-1723.
+[345] R. Moreno, I. Kaplan, A. Novak, N. Ahmed. Selective approaches to co2 reduction. Nature Communications, 2025, vol. 25, pp. 314-1043.
+[346] R. Moreno, S. Patel, E. Fischer, M. Alvarez. Selective approaches to c-h activation. Nature Communications, 2009, vol. 66, pp. 715-1357.
+[347] R. Moreno, K. Johnson, E. Fischer, I. Kaplan. Photocatalytic approaches to co2 reduction. Proceedings of NeurIPS, 2024, vol. 70, pp. 466-1406.
+[348] R. Moreno, N. Ahmed, G. Weber, J. Kim. Electrochemical approaches to co2 reduction. Nature Communications, 2017, vol. 31, pp. 588-1208.
+[349] R. Moreno, A. Novak, L. Rossi, H. Abara. Photocatalytic approaches to c-h activation. Acta Materialia, 2020, vol. 133, pp. 160-1145.
+[350] R. Moreno, L. Rossi, E. Fischer, H. Abara. Electrochemical approaches to c-h activation. npj Computational Materials, 2015, vol. 85, pp. 870-1777.
+[351] R. Moreno, S. Patel, O. Lindgren, R. Nakamura. Sustainable approaches to co2 reduction. Proceedings of NeurIPS, 2018, vol. 17, pp. 337-1358.
+[352] R. Moreno, C. Dubois, S. Patel, J. Kim. Selective approaches to c-h activation. Optica, 2013, vol. 116, pp. 46-1109.
+[353] R. Moreno, J. Kim, A. Novak, O. Lindgren. Sustainable approaches to metal-organic frameworks. Physical Review B, 2023, vol. 118, pp. 264-1436.
+[354] R. Moreno, N. Ahmed, B. Svensson, J. Kim. Sustainable approaches to c-h activation. npj Computational Materials, 2011, vol. 98, pp. 81-1760.
+[355] R. Moreno, M. Alvarez, E. Fischer, O. Lindgren. Sustainable approaches to c-h activation. IEEE Transactions on Signal Processing, 2025, vol. 33, pp. 517-1568.
+[356] R. Moreno, K. Johnson, H. Abara, F. Costa. Sustainable approaches to c-h activation. npj Computational Materials, 2019, vol. 97, pp. 492-1428.
+[357] R. Moreno, V. Sorensen, B. Svensson, N. Ahmed. Electrochemical approaches to c-h activation. Nature Communications, 2011, vol. 78, pp. 642-1614.
+[358] R. Moreno, N. Ahmed, S. Patel, O. Lindgren. Electrochemical approaches to co2 reduction. Physical Review B, 2018, vol. 46, pp. 517-1015.
+[359] R. Moreno, G. Weber, T. Okonkwo, L. Rossi. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2005, vol. 131, pp. 254-1764.
+[360] R. Moreno, I. Kaplan, K. Johnson, L. Rossi. Electrochemical approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2010, vol. 129, pp. 298-920.
+[361] R. Moreno, M. Alvarez, R. Nakamura, V. Sorensen. Photocatalytic approaches to c-h activation. Science Robotics, 2024, vol. 114, pp. 232-1101.
+[362] R. Moreno, M. Alvarez, G. Weber, F. Costa. Asymmetric approaches to c-h activation. Advanced Materials, 2011, vol. 124, pp. 238-1497.
+[363] R. Moreno, V. Sorensen, S. Patel, O. Lindgren. Electrochemical approaches to polymer upcycling. Optica, 2005, vol. 135, pp. 212-1619.
+[364] R. Moreno, R. Nakamura, D. Murphy, K. Johnson. Asymmetric approaches to polymer upcycling. Science Robotics, 2015, vol. 39, pp. 394-1259.
+[365] R. Moreno, D. Murphy, B. Svensson, R. Nakamura. Selective approaches to metal-organic frameworks. Optica, 2009, vol. 23, pp. 178-952.
+[366] R. Moreno, S. Patel, A. Novak, H. Abara. Photocatalytic approaches to c-h activation. Optica, 2015, vol. 12, pp. 602-1657.
+[367] R. Moreno, H. Abara, B. Svensson, M. Alvarez. Electrochemical approaches to co2 reduction. Optica, 2014, vol. 136, pp. 420-911.
+[368] R. Moreno, G. Weber, M. Alvarez, K. Johnson. Electrochemical approaches to co2 reduction. npj Computational Materials, 2024, vol. 48, pp. 832-1330.
+[369] R. Moreno, N. Ahmed, J. Kim, R. Nakamura. Asymmetric approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2004, vol. 40, pp. 520-1073.
+[370] R. Moreno, G. Weber, J. Kim, O. Lindgren. Photocatalytic approaches to co2 reduction. ACS Nano, 2012, vol. 27, pp. 663-914.
+[371] R. Moreno, O. Lindgren, I. Kaplan, L. Rossi. Selective approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2023, vol. 20, pp. 24-1005.
+[372] R. Moreno, D. Murphy, V. Sorensen, L. Rossi. Asymmetric approaches to co2 reduction. AIAA Journal, 2009, vol. 60, pp. 818-920.
+[373] R. Moreno, O. Lindgren, V. Sorensen, B. Svensson. Sustainable approaches to polymer upcycling. ACS Nano, 2021, vol. 29, pp. 160-1521.
+[374] R. Moreno, G. Weber, B. Svensson, N. Ahmed. Electrochemical approaches to polymer upcycling. Optica, 2007, vol. 114, pp. 545-1021.
+[375] R. Moreno, E. Fischer, P. O'Brien, A. Novak. Electrochemical approaches to co2 reduction. ACS Nano, 2004, vol. 73, pp. 587-1434.
+[376] R. Moreno, T. Okonkwo, V. Sorensen, F. Costa. Sustainable approaches to metal-organic frameworks. Applied Physics Letters, 2015, vol. 17, pp. 380-1694.
+[377] R. Moreno, A. Novak, V. Sorensen, N. Ahmed. Photocatalytic approaches to metal-organic frameworks. Applied Physics Letters, 2014, vol. 50, pp. 271-1058.
+[378] R. Moreno, T. Okonkwo, S. Patel, H. Abara. Photocatalytic approaches to metal-organic frameworks. Proceedings of NeurIPS, 2023, vol. 41, pp. 351-1635.
+[379] R. Moreno, I. Kaplan, P. O'Brien, A. Novak. Selective approaches to c-h activation. Science Robotics, 2004, vol. 57, pp. 681-1501.
+[380] R. Moreno, D. Murphy, V. Sorensen, O. Lindgren. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2013, vol. 91, pp. 57-1381.
+[381] R. Moreno, P. O'Brien, G. Weber, S. Patel. Electrochemical approaches to c-h activation. npj Computational Materials, 2022, vol. 111, pp. 898-1401.
+[382] R. Moreno, P. O'Brien, B. Svensson, K. Johnson. Selective approaches to c-h activation. Science Robotics, 2011, vol. 67, pp. 392-968.
+[383] R. Moreno, F. Costa, A. Novak, E. Fischer. Sustainable approaches to polymer upcycling. Optica, 2022, vol. 68, pp. 722-1280.
+[384] R. Moreno, J. Kim, S. Patel, D. Murphy. Sustainable approaches to c-h activation. Applied Physics Letters, 2014, vol. 36, pp. 593-1301.
+[385] R. Moreno, F. Costa, N. Ahmed, B. Svensson. Sustainable approaches to c-h activation. Nature Communications, 2024, vol. 37, pp. 683-1049.
+[386] R. Moreno, M. Alvarez, G. Weber, H. Abara. Selective approaches to metal-organic frameworks. Nature Communications, 2008, vol. 18, pp. 82-1552.
+[387] R. Moreno, K. Johnson, P. O'Brien, B. Svensson. Selective approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2016, vol. 72, pp. 739-1785.
+[388] R. Moreno, T. Okonkwo, G. Weber, V. Sorensen. Selective approaches to metal-organic frameworks. Physical Review B, 2006, vol. 55, pp. 142-1009.
+[389] R. Moreno, L. Rossi, V. Sorensen, P. O'Brien. Sustainable approaches to co2 reduction. Nature Communications, 2024, vol. 81, pp. 799-1491.
+[390] R. Moreno, I. Kaplan, G. Weber, P. O'Brien. Selective approaches to co2 reduction. Optica, 2013, vol. 19, pp. 68-1729.
+[391] R. Moreno, O. Lindgren, V. Sorensen, T. Okonkwo. Sustainable approaches to co2 reduction. Journal of the American Chemical Society, 2004, vol. 52, pp. 351-1522.
+[392] R. Moreno, N. Ahmed, O. Lindgren, P. O'Brien. Asymmetric approaches to co2 reduction. Proceedings of NeurIPS, 2013, vol. 49, pp. 327-1479.
+[393] R. Moreno, I. Kaplan, E. Fischer, O. Lindgren. Electrochemical approaches to polymer upcycling. Science Robotics, 2021, vol. 82, pp. 703-1258.
+[394] R. Moreno, A. Novak, R. Nakamura, T. Okonkwo. Selective approaches to polymer upcycling. npj Computational Materials, 2012, vol. 131, pp. 730-1041.
+[395] R. Moreno, F. Costa, M. Alvarez, E. Fischer. Asymmetric approaches to metal-organic frameworks. Journal of the American Chemical Society, 2006, vol. 104, pp. 483-1407.
+[396] R. Moreno, L. Rossi, O. Lindgren, I. Kaplan. Sustainable approaches to polymer upcycling. Applied Physics Letters, 2005, vol. 48, pp. 446-994.
+[397] R. Moreno, N. Ahmed, R. Nakamura, E. Fischer. Asymmetric approaches to co2 reduction. Advanced Materials, 2021, vol. 139, pp. 319-1075.
+[398] R. Moreno, C. Dubois, I. Kaplan, M. Alvarez. Asymmetric approaches to polymer upcycling. Advanced Materials, 2019, vol. 97, pp. 294-1243.
+[399] R. Moreno, R. Nakamura, S. Patel, A. Novak. Electrochemical approaches to c-h activation. Science Robotics, 2011, vol. 20, pp. 899-930.
+[400] R. Moreno, V. Sorensen, P. O'Brien, H. Abara. Selective approaches to c-h activation. AIAA Journal, 2008, vol. 41, pp. 61-1305.
+[401] R. Moreno, V. Sorensen, K. Johnson, D. Murphy. Asymmetric approaches to c-h activation. Advanced Materials, 2014, vol. 106, pp. 343-1064.
+[402] R. Moreno, L. Rossi, R. Nakamura, I. Kaplan. Photocatalytic approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2015, vol. 40, pp. 83-1280.
+[403] R. Moreno, D. Murphy, S. Patel, K. Johnson. Photocatalytic approaches to metal-organic frameworks. Physical Review B, 2017, vol. 116, pp. 406-1310.
+[404] R. Moreno, J. Kim, I. Kaplan, D. Murphy. Sustainable approaches to c-h activation. IEEE Transactions on Signal Processing, 2024, vol. 43, pp. 349-1211.
+[405] R. Moreno, C. Dubois, J. Kim, D. Murphy. Selective approaches to polymer upcycling. Journal of the American Chemical Society, 2015, vol. 25, pp. 879-1592.
+[406] R. Moreno, G. Weber, V. Sorensen, K. Johnson. Sustainable approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2008, vol. 51, pp. 624-1028.
+[407] R. Moreno, T. Okonkwo, H. Abara, D. Murphy. Sustainable approaches to c-h activation. Acta Materialia, 2015, vol. 39, pp. 584-1593.
+[408] R. Moreno, A. Novak, H. Abara, I. Kaplan. Selective approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2025, vol. 29, pp. 17-968.
+[409] R. Moreno, P. O'Brien, S. Patel, M. Alvarez. Selective approaches to c-h activation. Advanced Materials, 2009, vol. 61, pp. 259-1090.
+[410] R. Moreno, K. Johnson, D. Murphy, L. Rossi. Photocatalytic approaches to co2 reduction. Applied Physics Letters, 2019, vol. 72, pp. 466-1329.
+[411] R. Moreno, K. Johnson, P. O'Brien, G. Weber. Electrochemical approaches to polymer upcycling. AIAA Journal, 2015, vol. 42, pp. 726-1128.
+[412] R. Moreno, N. Ahmed, O. Lindgren, B. Svensson. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2015, vol. 38, pp. 617-1391.
+[413] R. Moreno, E. Fischer, T. Okonkwo, K. Johnson. Electrochemical approaches to c-h activation. ACS Nano, 2014, vol. 28, pp. 421-1625.
+[414] R. Moreno, G. Weber, D. Murphy, F. Costa. Selective approaches to c-h activation. Optica, 2009, vol. 22, pp. 37-1419.
+[415] R. Moreno, V. Sorensen, B. Svensson, C. Dubois. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2013, vol. 88, pp. 35-1249.
+[416] R. Moreno, T. Okonkwo, O. Lindgren, P. O'Brien. Electrochemical approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2022, vol. 48, pp. 91-1411.
+[417] R. Moreno, T. Okonkwo, G. Weber, R. Nakamura. Photocatalytic approaches to polymer upcycling. Applied Physics Letters, 2016, vol. 51, pp. 572-1448.
+[418] R. Moreno, I. Kaplan, O. Lindgren, G. Weber. Electrochemical approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2005, vol. 86, pp. 531-1303.
+[419] R. Moreno, R. Nakamura, I. Kaplan, F. Costa. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2006, vol. 61, pp. 163-1328.
+[420] R. Moreno, V. Sorensen, I. Kaplan, F. Costa. Asymmetric approaches to co2 reduction. Acta Materialia, 2024, vol. 81, pp. 545-1733.
+[421] R. Moreno, H. Abara, S. Patel, R. Nakamura. Electrochemical approaches to co2 reduction. Physical Review B, 2022, vol. 109, pp. 128-1072.
+[422] R. Moreno, R. Nakamura, D. Murphy, F. Costa. Selective approaches to polymer upcycling. Proceedings of NeurIPS, 2016, vol. 118, pp. 75-1275.
+[423] R. Moreno, O. Lindgren, P. O'Brien, N. Ahmed. Selective approaches to c-h activation. Advanced Materials, 2015, vol. 87, pp. 394-1334.
+[424] R. Moreno, R. Nakamura, J. Kim, A. Novak. Selective approaches to polymer upcycling. npj Computational Materials, 2006, vol. 52, pp. 742-1127.
+[425] R. Moreno, G. Weber, R. Nakamura, B. Svensson. Sustainable approaches to c-h activation. Advanced Materials, 2005, vol. 20, pp. 681-1483.
+[426] R. Moreno, T. Okonkwo, D. Murphy, A. Novak. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2006, vol. 74, pp. 583-1143.
+[427] R. Moreno, M. Alvarez, G. Weber, D. Murphy. Photocatalytic approaches to metal-organic frameworks. Physical Review B, 2021, vol. 69, pp. 313-1558.
+[428] R. Moreno, R. Nakamura, G. Weber, K. Johnson. Selective approaches to co2 reduction. Journal of the American Chemical Society, 2022, vol. 100, pp. 514-1544.
+[429] R. Moreno, M. Alvarez, D. Murphy, E. Fischer. Asymmetric approaches to polymer upcycling. Journal of the American Chemical Society, 2018, vol. 67, pp. 296-991.
+[430] R. Moreno, F. Costa, S. Patel, M. Alvarez. Sustainable approaches to c-h activation. Applied Physics Letters, 2019, vol. 41, pp. 546-1413.
+[431] R. Moreno, S. Patel, E. Fischer, F. Costa. Photocatalytic approaches to co2 reduction. Science Robotics, 2007, vol. 43, pp. 204-1549.
+[432] R. Moreno, K. Johnson, E. Fischer, J. Kim. Electrochemical approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2009, vol. 45, pp. 374-1022.
+[433] R. Moreno, S. Patel, K. Johnson, I. Kaplan. Asymmetric approaches to c-h activation. Advanced Materials, 2023, vol. 139, pp. 520-1018.
+[434] R. Moreno, H. Abara, N. Ahmed, R. Nakamura. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2014, vol. 18, pp. 384-1788.
+[435] R. Moreno, C. Dubois, J. Kim, E. Fischer. Photocatalytic approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2025, vol. 97, pp. 322-939.
+[436] R. Moreno, K. Johnson, O. Lindgren, M. Alvarez. Electrochemical approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2012, vol. 128, pp. 112-1605.
+[437] R. Moreno, S. Patel, P. O'Brien, N. Ahmed. Sustainable approaches to metal-organic frameworks. Nature Communications, 2019, vol. 61, pp. 306-1029.
+[438] R. Moreno, J. Kim, E. Fischer, N. Ahmed. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2009, vol. 92, pp. 812-1768.
+[439] R. Moreno, P. O'Brien, C. Dubois, M. Alvarez. Selective approaches to co2 reduction. AIAA Journal, 2007, vol. 78, pp. 665-1528.
+[440] R. Moreno, P. O'Brien, N. Ahmed, A. Novak. Selective approaches to polymer upcycling. Acta Materialia, 2024, vol. 130, pp. 263-1721.
+[441] R. Moreno, H. Abara, R. Nakamura, N. Ahmed. Selective approaches to c-h activation. npj Computational Materials, 2007, vol. 48, pp. 723-1648.
+[442] R. Moreno, G. Weber, S. Patel, T. Okonkwo. Sustainable approaches to co2 reduction. Proceedings of NeurIPS, 2005, vol. 42, pp. 637-1013.
+[443] R. Moreno, O. Lindgren, M. Alvarez, S. Patel. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2005, vol. 106, pp. 767-1524.
+[444] R. Moreno, V. Sorensen, K. Johnson, O. Lindgren. Selective approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2024, vol. 118, pp. 247-1073.
+[445] R. Moreno, M. Alvarez, E. Fischer, K. Johnson. Electrochemical approaches to c-h activation. npj Computational Materials, 2010, vol. 28, pp. 575-1600.
+[446] R. Moreno, V. Sorensen, B. Svensson, T. Okonkwo. Selective approaches to co2 reduction. npj Computational Materials, 2025, vol. 40, pp. 419-1059.
+[447] R. Moreno, V. Sorensen, S. Patel, I. Kaplan. Photocatalytic approaches to metal-organic frameworks. npj Computational Materials, 2014, vol. 110, pp. 331-934.
+[448] R. Moreno, C. Dubois, E. Fischer, L. Rossi. Sustainable approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2004, vol. 29, pp. 858-1194.
+[449] R. Moreno, V. Sorensen, F. Costa, S. Patel. Electrochemical approaches to co2 reduction. Journal of the American Chemical Society, 2005, vol. 48, pp. 588-1063.
+[450] R. Moreno, N. Ahmed, P. O'Brien, B. Svensson. Selective approaches to polymer upcycling. Advanced Materials, 2017, vol. 19, pp. 28-1681.
+[451] R. Moreno, G. Weber, L. Rossi, A. Novak. Electrochemical approaches to polymer upcycling. Nature Communications, 2015, vol. 48, pp. 713-975.
+[452] R. Moreno, D. Murphy, B. Svensson, G. Weber. Sustainable approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2015, vol. 121, pp. 855-1781.
+[453] R. Moreno, F. Costa, H. Abara, M. Alvarez. Photocatalytic approaches to c-h activation. Physical Review B, 2005, vol. 74, pp. 37-1460.
+[454] R. Moreno, B. Svensson, T. Okonkwo, P. O'Brien. Electrochemical approaches to polymer upcycling. Nature Communications, 2015, vol. 72, pp. 385-1443.
+[455] R. Moreno, I. Kaplan, F. Costa, L. Rossi. Electrochemical approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2014, vol. 67, pp. 816-1534.
+[456] R. Moreno, N. Ahmed, V. Sorensen, A. Novak. Sustainable approaches to co2 reduction. npj Computational Materials, 2016, vol. 33, pp. 892-918.
+[457] R. Moreno, O. Lindgren, N. Ahmed, D. Murphy. Photocatalytic approaches to metal-organic frameworks. Advanced Materials, 2015, vol. 26, pp. 353-1532.
+[458] R. Moreno, P. O'Brien, N. Ahmed, A. Novak. Sustainable approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2018, vol. 35, pp. 443-1245.
+[459] R. Moreno, T. Okonkwo, O. Lindgren, B. Svensson. Asymmetric approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2025, vol. 90, pp. 745-1287.
+[460] R. Moreno, I. Kaplan, R. Nakamura, K. Johnson. Electrochemical approaches to c-h activation. IEEE Transactions on Signal Processing, 2018, vol. 91, pp. 232-932.
+[461] R. Moreno, S. Patel, H. Abara, V. Sorensen. Asymmetric approaches to co2 reduction. npj Computational Materials, 2015, vol. 37, pp. 381-1744.
+[462] R. Moreno, M. Alvarez, N. Ahmed, K. Johnson. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2008, vol. 25, pp. 322-1585.
+[463] R. Moreno, H. Abara, C. Dubois, P. O'Brien. Sustainable approaches to polymer upcycling. Journal of the American Chemical Society, 2010, vol. 30, pp. 372-1781.
+[464] R. Moreno, G. Weber, M. Alvarez, N. Ahmed. Selective approaches to co2 reduction. Science Robotics, 2006, vol. 127, pp. 805-1276.
+[465] R. Moreno, I. Kaplan, C. Dubois, D. Murphy. Selective approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2019, vol. 56, pp. 344-902.
+[466] R. Moreno, P. O'Brien, K. Johnson, E. Fischer. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2014, vol. 77, pp. 681-1166.
+[467] R. Moreno, L. Rossi, B. Svensson, H. Abara. Electrochemical approaches to co2 reduction. Nature Communications, 2021, vol. 127, pp. 125-1591.
+[468] R. Moreno, I. Kaplan, O. Lindgren, J. Kim. Photocatalytic approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2013, vol. 130, pp. 118-1158.
+[469] R. Moreno, K. Johnson, P. O'Brien, B. Svensson. Sustainable approaches to polymer upcycling. Applied Physics Letters, 2007, vol. 58, pp. 898-1053.
+[470] R. Moreno, E. Fischer, D. Murphy, T. Okonkwo. Photocatalytic approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2006, vol. 59, pp. 880-1763.
+[471] R. Moreno, T. Okonkwo, F. Costa, P. O'Brien. Asymmetric approaches to metal-organic frameworks. Acta Materialia, 2007, vol. 104, pp. 868-964.
+[472] R. Moreno, M. Alvarez, C. Dubois, K. Johnson. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2009, vol. 21, pp. 562-1090.
+[473] R. Moreno, H. Abara, N. Ahmed, F. Costa. Photocatalytic approaches to co2 reduction. Acta Materialia, 2008, vol. 14, pp. 791-1662.
+[474] R. Moreno, M. Alvarez, R. Nakamura, K. Johnson. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2008, vol. 113, pp. 58-1784.
+[475] R. Moreno, G. Weber, M. Alvarez, N. Ahmed. Electrochemical approaches to polymer upcycling. Physical Review B, 2018, vol. 95, pp. 334-1475.
+[476] R. Moreno, V. Sorensen, T. Okonkwo, R. Nakamura. Selective approaches to metal-organic frameworks. Proceedings of NeurIPS, 2018, vol. 51, pp. 254-1581.
+[477] R. Moreno, L. Rossi, D. Murphy, O. Lindgren. Asymmetric approaches to polymer upcycling. Acta Materialia, 2007, vol. 27, pp. 149-1053.
+[478] R. Moreno, C. Dubois, P. O'Brien, N. Ahmed. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2013, vol. 64, pp. 444-1140.
+[479] R. Moreno, G. Weber, V. Sorensen, E. Fischer. Electrochemical approaches to polymer upcycling. AIAA Journal, 2023, vol. 75, pp. 742-1496.
+[480] R. Moreno, E. Fischer, D. Murphy, N. Ahmed. Selective approaches to co2 reduction. Proceedings of NeurIPS, 2007, vol. 121, pp. 498-982.
+[481] R. Moreno, H. Abara, K. Johnson, L. Rossi. Selective approaches to polymer upcycling. Journal of the American Chemical Society, 2018, vol. 110, pp. 269-979.
+[482] R. Moreno, O. Lindgren, R. Nakamura, T. Okonkwo. Photocatalytic approaches to c-h activation. ACS Nano, 2020, vol. 99, pp. 787-1546.
+[483] R. Moreno, F. Costa, C. Dubois, D. Murphy. Asymmetric approaches to polymer upcycling. ACS Nano, 2016, vol. 124, pp. 636-949.
+[484] R. Moreno, C. Dubois, B. Svensson, H. Abara. Selective approaches to co2 reduction. npj Computational Materials, 2009, vol. 137, pp. 800-1305.
+[485] R. Moreno, R. Nakamura, L. Rossi, F. Costa. Asymmetric approaches to metal-organic frameworks. Journal of the American Chemical Society, 2018, vol. 130, pp. 348-1247.
+[486] R. Moreno, K. Johnson, N. Ahmed, G. Weber. Photocatalytic approaches to metal-organic frameworks. ACS Nano, 2010, vol. 102, pp. 467-925.
+[487] R. Moreno, I. Kaplan, G. Weber, L. Rossi. Selective approaches to metal-organic frameworks. Nature Communications, 2017, vol. 67, pp. 87-1016.
+[488] R. Moreno, M. Alvarez, P. O'Brien, K. Johnson. Selective approaches to metal-organic frameworks. Acta Materialia, 2010, vol. 81, pp. 339-1352.
+[489] R. Moreno, N. Ahmed, G. Weber, S. Patel. Electrochemical approaches to metal-organic frameworks. Journal of the American Chemical Society, 2022, vol. 129, pp. 21-1602.
+[490] R. Moreno, H. Abara, J. Kim, D. Murphy. Photocatalytic approaches to metal-organic frameworks. Advanced Materials, 2007, vol. 78, pp. 342-1795.
+[491] R. Moreno, F. Costa, R. Nakamura, A. Novak. Electrochemical approaches to c-h activation. Applied Physics Letters, 2017, vol. 52, pp. 406-1744.
+[492] R. Moreno, K. Johnson, O. Lindgren, B. Svensson. Asymmetric approaches to polymer upcycling. AIAA Journal, 2016, vol. 57, pp. 396-1031.
+[493] R. Moreno, B. Svensson, K. Johnson, V. Sorensen. Electrochemical approaches to metal-organic frameworks. ACS Nano, 2019, vol. 28, pp. 434-1297.
+[494] R. Moreno, N. Ahmed, R. Nakamura, M. Alvarez. Sustainable approaches to polymer upcycling. Physical Review B, 2005, vol. 61, pp. 216-1420.
+[495] R. Moreno, V. Sorensen, E. Fischer, D. Murphy. Asymmetric approaches to polymer upcycling. Physical Review B, 2018, vol. 18, pp. 321-1243.
+[496] R. Moreno, S. Patel, H. Abara, I. Kaplan. Sustainable approaches to metal-organic frameworks. Science Robotics, 2010, vol. 111, pp. 301-1681.
+[497] R. Moreno, K. Johnson, G. Weber, P. O'Brien. Electrochemical approaches to co2 reduction. Physical Review B, 2008, vol. 10, pp. 851-1485.
+[498] R. Moreno, L. Rossi, E. Fischer, T. Okonkwo. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2018, vol. 125, pp. 293-1143.
+[499] R. Moreno, G. Weber, O. Lindgren, T. Okonkwo. Selective approaches to co2 reduction. ACS Nano, 2012, vol. 79, pp. 86-1265.
+[500] R. Moreno, V. Sorensen, M. Alvarez, K. Johnson. Asymmetric approaches to polymer upcycling. npj Computational Materials, 2023, vol. 33, pp. 12-1001.
+[501] R. Moreno, F. Costa, E. Fischer, B. Svensson. Sustainable approaches to co2 reduction. Journal of the American Chemical Society, 2024, vol. 23, pp. 517-1598.
+[502] R. Moreno, R. Nakamura, J. Kim, F. Costa. Sustainable approaches to co2 reduction. Nature Communications, 2025, vol. 75, pp. 25-1153.
+[503] R. Moreno, P. O'Brien, C. Dubois, D. Murphy. Electrochemical approaches to c-h activation. Proceedings of NeurIPS, 2008, vol. 39, pp. 124-1373.
+[504] R. Moreno, J. Kim, I. Kaplan, K. Johnson. Selective approaches to metal-organic frameworks. Proceedings of NeurIPS, 2016, vol. 21, pp. 794-1093.
+[505] R. Moreno, T. Okonkwo, A. Novak, O. Lindgren. Electrochemical approaches to metal-organic frameworks. npj Computational Materials, 2018, vol. 36, pp. 568-1444.
+[506] R. Moreno, F. Costa, A. Novak, S. Patel. Electrochemical approaches to co2 reduction. IEEE Transactions on Signal Processing, 2025, vol. 97, pp. 238-951.
+[507] R. Moreno, O. Lindgren, A. Novak, G. Weber. Selective approaches to c-h activation. Acta Materialia, 2014, vol. 61, pp. 390-1222.
+[508] R. Moreno, N. Ahmed, M. Alvarez, V. Sorensen. Selective approaches to polymer upcycling. Optica, 2023, vol. 124, pp. 898-1223.
+[509] R. Moreno, B. Svensson, A. Novak, K. Johnson. Sustainable approaches to co2 reduction. Advanced Materials, 2023, vol. 56, pp. 521-958.
+[510] R. Moreno, P. O'Brien, T. Okonkwo, E. Fischer. Selective approaches to polymer upcycling. Physical Review B, 2021, vol. 60, pp. 747-1047.
+[511] R. Moreno, L. Rossi, N. Ahmed, C. Dubois. Sustainable approaches to co2 reduction. Science Robotics, 2018, vol. 112, pp. 264-1365.
+[512] R. Moreno, B. Svensson, H. Abara, T. Okonkwo. Sustainable approaches to co2 reduction. Nature Communications, 2005, vol. 39, pp. 580-979.
+[513] R. Moreno, G. Weber, V. Sorensen, L. Rossi. Asymmetric approaches to polymer upcycling. Science Robotics, 2007, vol. 100, pp. 167-1764.
+[514] R. Moreno, H. Abara, I. Kaplan, D. Murphy. Photocatalytic approaches to polymer upcycling. Applied Physics Letters, 2018, vol. 24, pp. 8-1182.
+[515] R. Moreno, A. Novak, D. Murphy, N. Ahmed. Asymmetric approaches to c-h activation. Optica, 2019, vol. 115, pp. 683-1569.
+[516] R. Moreno, J. Kim, T. Okonkwo, F. Costa. Asymmetric approaches to c-h activation. Optica, 2024, vol. 104, pp. 121-1649.
+[517] R. Moreno, N. Ahmed, I. Kaplan, C. Dubois. Sustainable approaches to metal-organic frameworks. Physical Review B, 2024, vol. 51, pp. 26-1058.
+[518] R. Moreno, L. Rossi, G. Weber, B. Svensson. Asymmetric approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2022, vol. 130, pp. 53-1645.
+[519] R. Moreno, N. Ahmed, J. Kim, I. Kaplan. Electrochemical approaches to c-h activation. Optica, 2018, vol. 61, pp. 891-1049.
+[520] R. Moreno, K. Johnson, N. Ahmed, P. O'Brien. Electrochemical approaches to co2 reduction. ACS Nano, 2007, vol. 60, pp. 159-1746.
+[521] R. Moreno, V. Sorensen, J. Kim, R. Nakamura. Asymmetric approaches to polymer upcycling. Physical Review B, 2022, vol. 127, pp. 394-1271.
+[522] R. Moreno, G. Weber, S. Patel, A. Novak. Sustainable approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2024, vol. 125, pp. 872-1421.
+[523] R. Moreno, K. Johnson, J. Kim, C. Dubois. Electrochemical approaches to co2 reduction. Journal of the American Chemical Society, 2006, vol. 53, pp. 313-1224.
+[524] R. Moreno, N. Ahmed, H. Abara, K. Johnson. Asymmetric approaches to co2 reduction. AIAA Journal, 2013, vol. 135, pp. 563-1222.
+[525] R. Moreno, B. Svensson, C. Dubois, K. Johnson. Selective approaches to co2 reduction. AIAA Journal, 2014, vol. 75, pp. 851-1444.
+[526] R. Moreno, L. Rossi, G. Weber, K. Johnson. Asymmetric approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2010, vol. 110, pp. 849-1264.
+[527] R. Moreno, C. Dubois, A. Novak, D. Murphy. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2008, vol. 88, pp. 256-1184.
+[528] R. Moreno, O. Lindgren, K. Johnson, L. Rossi. Electrochemical approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2009, vol. 24, pp. 34-1340.
+[529] R. Moreno, N. Ahmed, A. Novak, F. Costa. Asymmetric approaches to metal-organic frameworks. Acta Materialia, 2008, vol. 57, pp. 332-1149.
+[530] R. Moreno, H. Abara, N. Ahmed, I. Kaplan. Electrochemical approaches to metal-organic frameworks. Physical Review B, 2009, vol. 36, pp. 796-1415.
+[531] R. Moreno, O. Lindgren, F. Costa, M. Alvarez. Sustainable approaches to polymer upcycling. Physical Review B, 2007, vol. 115, pp. 500-1348.
+[532] R. Moreno, H. Abara, J. Kim, V. Sorensen. Electrochemical approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2018, vol. 77, pp. 710-1321.
+[533] R. Moreno, V. Sorensen, M. Alvarez, J. Kim. Selective approaches to c-h activation. Applied Physics Letters, 2013, vol. 25, pp. 748-1541.
+[534] R. Moreno, L. Rossi, G. Weber, J. Kim. Selective approaches to c-h activation. Nature Communications, 2006, vol. 102, pp. 396-1319.
+[535] R. Moreno, M. Alvarez, S. Patel, G. Weber. Photocatalytic approaches to co2 reduction. Nature Communications, 2007, vol. 112, pp. 616-1615.
+[536] R. Moreno, F. Costa, A. Novak, C. Dubois. Electrochemical approaches to metal-organic frameworks. Journal of the American Chemical Society, 2010, vol. 118, pp. 662-1257.
+[537] R. Moreno, F. Costa, N. Ahmed, V. Sorensen. Selective approaches to co2 reduction. AIAA Journal, 2009, vol. 110, pp. 736-1230.
+[538] R. Moreno, A. Novak, R. Nakamura, J. Kim. Sustainable approaches to co2 reduction. Science Robotics, 2020, vol. 60, pp. 265-1434.
+[539] R. Moreno, R. Nakamura, I. Kaplan, C. Dubois. Sustainable approaches to c-h activation. npj Computational Materials, 2016, vol. 134, pp. 735-1206.
+[540] R. Moreno, E. Fischer, S. Patel, K. Johnson. Electrochemical approaches to co2 reduction. Optica, 2020, vol. 136, pp. 65-1516.
+[541] R. Moreno, D. Murphy, L. Rossi, A. Novak. Asymmetric approaches to polymer upcycling. Nature Communications, 2018, vol. 93, pp. 849-1448.
+[542] R. Moreno, G. Weber, A. Novak, L. Rossi. Sustainable approaches to c-h activation. npj Computational Materials, 2022, vol. 123, pp. 341-1007.
+[543] R. Moreno, R. Nakamura, V. Sorensen, G. Weber. Selective approaches to c-h activation. Journal of the American Chemical Society, 2018, vol. 48, pp. 145-1442.
+[544] R. Moreno, M. Alvarez, J. Kim, N. Ahmed. Photocatalytic approaches to c-h activation. Acta Materialia, 2025, vol. 28, pp. 610-1074.
+[545] R. Moreno, O. Lindgren, T. Okonkwo, S. Patel. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2011, vol. 46, pp. 197-1045.
+[546] R. Moreno, C. Dubois, R. Nakamura, O. Lindgren. Selective approaches to c-h activation. Applied Physics Letters, 2019, vol. 37, pp. 501-1207.
+[547] R. Moreno, M. Alvarez, C. Dubois, E. Fischer. Asymmetric approaches to c-h activation. IEEE Transactions on Signal Processing, 2008, vol. 67, pp. 446-1290.
+[548] R. Moreno, R. Nakamura, C. Dubois, E. Fischer. Sustainable approaches to c-h activation. Journal of the American Chemical Society, 2024, vol. 50, pp. 1-1330.
+[549] R. Moreno, O. Lindgren, L. Rossi, A. Novak. Sustainable approaches to co2 reduction. ACS Nano, 2005, vol. 65, pp. 739-1052.
+[550] R. Moreno, R. Nakamura, D. Murphy, P. O'Brien. Sustainable approaches to polymer upcycling. Optica, 2021, vol. 134, pp. 631-1710.
+[551] R. Moreno, O. Lindgren, G. Weber, M. Alvarez. Sustainable approaches to metal-organic frameworks. Nature Communications, 2019, vol. 76, pp. 442-961.
+[552] R. Moreno, D. Murphy, C. Dubois, B. Svensson. Selective approaches to metal-organic frameworks. Journal of the American Chemical Society, 2024, vol. 93, pp. 32-1535.
+[553] R. Moreno, E. Fischer, L. Rossi, J. Kim. Asymmetric approaches to polymer upcycling. Nature Communications, 2010, vol. 30, pp. 713-1718.
+[554] R. Moreno, I. Kaplan, T. Okonkwo, H. Abara. Electrochemical approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2025, vol. 133, pp. 896-1797.
+[555] R. Moreno, M. Alvarez, O. Lindgren, P. O'Brien. Sustainable approaches to polymer upcycling. Physical Review B, 2020, vol. 111, pp. 365-1299.
+[556] R. Moreno, J. Kim, L. Rossi, K. Johnson. Asymmetric approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2020, vol. 134, pp. 771-984.
+[557] R. Moreno, V. Sorensen, M. Alvarez, S. Patel. Sustainable approaches to metal-organic frameworks. Journal of the American Chemical Society, 2024, vol. 112, pp. 837-1052.
+[558] R. Moreno, L. Rossi, G. Weber, E. Fischer. Electrochemical approaches to co2 reduction. ACS Nano, 2015, vol. 69, pp. 137-1586.
+[559] R. Moreno, I. Kaplan, A. Novak, N. Ahmed. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2014, vol. 65, pp. 629-1339.
+[560] R. Moreno, T. Okonkwo, P. O'Brien, O. Lindgren. Photocatalytic approaches to polymer upcycling. ACS Nano, 2023, vol. 128, pp. 307-973.
+[561] R. Moreno, H. Abara, B. Svensson, E. Fischer. Sustainable approaches to c-h activation. Optica, 2023, vol. 20, pp. 426-937.
+[562] R. Moreno, R. Nakamura, J. Kim, O. Lindgren. Photocatalytic approaches to metal-organic frameworks. Advanced Materials, 2014, vol. 78, pp. 298-1183.
+[563] R. Moreno, B. Svensson, D. Murphy, N. Ahmed. Electrochemical approaches to co2 reduction. Acta Materialia, 2014, vol. 79, pp. 848-1280.
+[564] R. Moreno, M. Alvarez, O. Lindgren, I. Kaplan. Sustainable approaches to polymer upcycling. Optica, 2015, vol. 22, pp. 347-1304.
+[565] R. Moreno, E. Fischer, M. Alvarez, H. Abara. Selective approaches to polymer upcycling. Proceedings of NeurIPS, 2013, vol. 72, pp. 660-1152.
+[566] R. Moreno, O. Lindgren, D. Murphy, I. Kaplan. Electrochemical approaches to co2 reduction. ACS Nano, 2017, vol. 112, pp. 834-1203.
+[567] R. Moreno, V. Sorensen, F. Costa, S. Patel. Selective approaches to metal-organic frameworks. Science Robotics, 2013, vol. 26, pp. 460-941.
+[568] R. Moreno, V. Sorensen, J. Kim, L. Rossi. Selective approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2020, vol. 62, pp. 360-1235.
+[569] R. Moreno, S. Patel, D. Murphy, V. Sorensen. Asymmetric approaches to polymer upcycling. Advanced Materials, 2019, vol. 133, pp. 810-1786.
+[570] R. Moreno, M. Alvarez, C. Dubois, H. Abara. Asymmetric approaches to metal-organic frameworks. Acta Materialia, 2025, vol. 21, pp. 483-1018.
+[571] R. Moreno, F. Costa, V. Sorensen, R. Nakamura. Asymmetric approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2017, vol. 50, pp. 556-1442.
+[572] R. Moreno, P. O'Brien, L. Rossi, K. Johnson. Electrochemical approaches to polymer upcycling. Science Robotics, 2017, vol. 136, pp. 406-1651.
+[573] R. Moreno, D. Murphy, F. Costa, K. Johnson. Asymmetric approaches to co2 reduction. Journal of the American Chemical Society, 2015, vol. 129, pp. 816-1447.
+[574] R. Moreno, K. Johnson, V. Sorensen, G. Weber. Sustainable approaches to c-h activation. Acta Materialia, 2019, vol. 135, pp. 352-1672.
+[575] R. Moreno, M. Alvarez, H. Abara, K. Johnson. Selective approaches to c-h activation. Physical Review B, 2019, vol. 18, pp. 35-1371.
+[576] R. Moreno, V. Sorensen, J. Kim, B. Svensson. Asymmetric approaches to c-h activation. AIAA Journal, 2019, vol. 108, pp. 872-1359.
+[577] R. Moreno, N. Ahmed, K. Johnson, R. Nakamura. Sustainable approaches to metal-organic frameworks. Nature Communications, 2020, vol. 15, pp. 381-1698.
+[578] R. Moreno, P. O'Brien, F. Costa, C. Dubois. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2019, vol. 21, pp. 245-1226.
+[579] R. Moreno, H. Abara, O. Lindgren, M. Alvarez. Sustainable approaches to c-h activation. npj Computational Materials, 2024, vol. 139, pp. 658-1647.
+[580] R. Moreno, N. Ahmed, E. Fischer, V. Sorensen. Electrochemical approaches to c-h activation. npj Computational Materials, 2009, vol. 23, pp. 276-1540.
+[581] R. Moreno, G. Weber, O. Lindgren, E. Fischer. Sustainable approaches to co2 reduction. Science Robotics, 2007, vol. 18, pp. 266-1092.
+[582] R. Moreno, G. Weber, K. Johnson, H. Abara. Sustainable approaches to metal-organic frameworks. Optica, 2013, vol. 134, pp. 133-1271.
+[583] R. Moreno, O. Lindgren, T. Okonkwo, C. Dubois. Asymmetric approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2021, vol. 41, pp. 37-1185.
+[584] R. Moreno, G. Weber, B. Svensson, E. Fischer. Photocatalytic approaches to c-h activation. AIAA Journal, 2020, vol. 27, pp. 730-1008.
+[585] R. Moreno, R. Nakamura, L. Rossi, N. Ahmed. Electrochemical approaches to co2 reduction. Advanced Materials, 2025, vol. 58, pp. 125-1548.
+[586] R. Moreno, R. Nakamura, B. Svensson, O. Lindgren. Selective approaches to polymer upcycling. npj Computational Materials, 2008, vol. 71, pp. 245-1192.
+[587] R. Moreno, B. Svensson, H. Abara, T. Okonkwo. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2017, vol. 91, pp. 736-1267.
+[588] R. Moreno, E. Fischer, V. Sorensen, L. Rossi. Sustainable approaches to co2 reduction. Science Robotics, 2017, vol. 131, pp. 784-1461.
+[589] R. Moreno, S. Patel, B. Svensson, T. Okonkwo. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2010, vol. 129, pp. 502-1167.
+[590] R. Moreno, M. Alvarez, V. Sorensen, T. Okonkwo. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2012, vol. 137, pp. 164-1370.
+[591] R. Moreno, G. Weber, C. Dubois, L. Rossi. Selective approaches to polymer upcycling. Acta Materialia, 2014, vol. 71, pp. 407-913.
+[592] R. Moreno, A. Novak, T. Okonkwo, E. Fischer. Selective approaches to metal-organic frameworks. ACS Nano, 2004, vol. 48, pp. 22-919.
+[593] R. Moreno, B. Svensson, P. O'Brien, V. Sorensen. Sustainable approaches to polymer upcycling. Acta Materialia, 2004, vol. 35, pp. 652-1384.
+[594] R. Moreno, I. Kaplan, G. Weber, D. Murphy. Photocatalytic approaches to co2 reduction. ACS Nano, 2005, vol. 27, pp. 781-1425.
+[595] R. Moreno, E. Fischer, F. Costa, I. Kaplan. Photocatalytic approaches to polymer upcycling. Proceedings of NeurIPS, 2018, vol. 32, pp. 111-1560.
+[596] R. Moreno, P. O'Brien, I. Kaplan, D. Murphy. Asymmetric approaches to c-h activation. Advanced Materials, 2006, vol. 31, pp. 886-1495.
+[597] R. Moreno, J. Kim, A. Novak, S. Patel. Sustainable approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2005, vol. 112, pp. 367-1002.
+[598] R. Moreno, L. Rossi, B. Svensson, R. Nakamura. Sustainable approaches to metal-organic frameworks. AIAA Journal, 2024, vol. 27, pp. 147-1556.
+[599] R. Moreno, J. Kim, T. Okonkwo, L. Rossi. Photocatalytic approaches to co2 reduction. ACS Nano, 2018, vol. 14, pp. 752-1518.
+[600] R. Moreno, V. Sorensen, B. Svensson, C. Dubois. Selective approaches to polymer upcycling. npj Computational Materials, 2008, vol. 91, pp. 471-1616.
+[601] R. Moreno, E. Fischer, I. Kaplan, B. Svensson. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2025, vol. 15, pp. 593-1777.
+[602] R. Moreno, I. Kaplan, F. Costa, S. Patel. Photocatalytic approaches to co2 reduction. Acta Materialia, 2013, vol. 36, pp. 10-1703.
+[603] R. Moreno, H. Abara, G. Weber, K. Johnson. Asymmetric approaches to c-h activation. AIAA Journal, 2014, vol. 21, pp. 809-1493.
+[604] R. Moreno, B. Svensson, J. Kim, R. Nakamura. Selective approaches to co2 reduction. ACS Nano, 2015, vol. 95, pp. 51-1270.
+[605] R. Moreno, P. O'Brien, I. Kaplan, L. Rossi. Selective approaches to metal-organic frameworks. Acta Materialia, 2025, vol. 46, pp. 55-1258.
+[606] R. Moreno, K. Johnson, G. Weber, P. O'Brien. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2018, vol. 13, pp. 508-1454.
+[607] R. Moreno, O. Lindgren, B. Svensson, M. Alvarez. Selective approaches to polymer upcycling. AIAA Journal, 2023, vol. 107, pp. 364-1521.
+[608] R. Moreno, B. Svensson, H. Abara, N. Ahmed. Electrochemical approaches to co2 reduction. ACS Nano, 2022, vol. 107, pp. 315-914.
+[609] R. Moreno, E. Fischer, R. Nakamura, P. O'Brien. Electrochemical approaches to co2 reduction. Physical Review B, 2023, vol. 93, pp. 428-1064.
+[610] R. Moreno, V. Sorensen, O. Lindgren, H. Abara. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2020, vol. 110, pp. 122-1726.
+[611] R. Moreno, D. Murphy, K. Johnson, E. Fischer. Photocatalytic approaches to polymer upcycling. Proceedings of NeurIPS, 2018, vol. 33, pp. 734-1252.
+[612] R. Moreno, P. O'Brien, R. Nakamura, F. Costa. Electrochemical approaches to co2 reduction. Advanced Materials, 2022, vol. 104, pp. 848-1409.
+[613] R. Moreno, H. Abara, F. Costa, R. Nakamura. Photocatalytic approaches to c-h activation. Applied Physics Letters, 2019, vol. 94, pp. 297-991.
+[614] R. Moreno, I. Kaplan, G. Weber, O. Lindgren. Electrochemical approaches to co2 reduction. Optica, 2019, vol. 130, pp. 706-1195.
+[615] R. Moreno, S. Patel, D. Murphy, R. Nakamura. Sustainable approaches to c-h activation. Optica, 2023, vol. 37, pp. 74-1405.
+[616] R. Moreno, N. Ahmed, E. Fischer, P. O'Brien. Selective approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2004, vol. 114, pp. 734-1088.
+[617] R. Moreno, A. Novak, I. Kaplan, E. Fischer. Photocatalytic approaches to c-h activation. Physical Review B, 2011, vol. 79, pp. 496-1277.
+[618] R. Moreno, D. Murphy, T. Okonkwo, I. Kaplan. Selective approaches to c-h activation. Science Robotics, 2023, vol. 125, pp. 152-934.
+[619] R. Moreno, D. Murphy, S. Patel, M. Alvarez. Selective approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2020, vol. 15, pp. 642-971.
+[620] R. Moreno, C. Dubois, H. Abara, I. Kaplan. Selective approaches to polymer upcycling. Physical Review B, 2023, vol. 76, pp. 824-1253.
+[621] R. Moreno, M. Alvarez, R. Nakamura, C. Dubois. Photocatalytic approaches to co2 reduction. Nature Communications, 2022, vol. 69, pp. 536-1043.
+[622] R. Moreno, N. Ahmed, K. Johnson, I. Kaplan. Selective approaches to co2 reduction. Nature Communications, 2005, vol. 70, pp. 216-1735.
+[623] R. Moreno, T. Okonkwo, F. Costa, N. Ahmed. Sustainable approaches to c-h activation. ACS Nano, 2015, vol. 126, pp. 84-1053.
+[624] R. Moreno, B. Svensson, J. Kim, G. Weber. Photocatalytic approaches to c-h activation. Applied Physics Letters, 2009, vol. 62, pp. 824-1000.
+[625] R. Moreno, L. Rossi, M. Alvarez, D. Murphy. Sustainable approaches to polymer upcycling. Science Robotics, 2018, vol. 118, pp. 357-1153.
+[626] R. Moreno, K. Johnson, M. Alvarez, V. Sorensen. Selective approaches to c-h activation. Acta Materialia, 2015, vol. 75, pp. 443-1086.
+[627] R. Moreno, B. Svensson, L. Rossi, F. Costa. Asymmetric approaches to polymer upcycling. Science Robotics, 2008, vol. 66, pp. 134-925.
+[628] R. Moreno, I. Kaplan, B. Svensson, C. Dubois. Electrochemical approaches to c-h activation. Physical Review B, 2006, vol. 109, pp. 153-1768.
+[629] R. Moreno, F. Costa, N. Ahmed, R. Nakamura. Asymmetric approaches to polymer upcycling. Nature Communications, 2009, vol. 48, pp. 520-1370.
+[630] R. Moreno, E. Fischer, H. Abara, L. Rossi. Sustainable approaches to co2 reduction. IEEE Transactions on Signal Processing, 2024, vol. 92, pp. 522-1343.
+[631] R. Moreno, M. Alvarez, P. O'Brien, J. Kim. Sustainable approaches to c-h activation. Physical Review B, 2018, vol. 27, pp. 594-1200.
+[632] R. Moreno, K. Johnson, L. Rossi, S. Patel. Sustainable approaches to co2 reduction. IEEE Transactions on Signal Processing, 2025, vol. 110, pp. 851-1199.
+[633] R. Moreno, M. Alvarez, B. Svensson, R. Nakamura. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2022, vol. 132, pp. 666-1733.
+[634] R. Moreno, B. Svensson, S. Patel, R. Nakamura. Asymmetric approaches to c-h activation. Optica, 2024, vol. 104, pp. 294-998.
+[635] R. Moreno, O. Lindgren, L. Rossi, D. Murphy. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2020, vol. 36, pp. 847-1296.
+[636] R. Moreno, J. Kim, K. Johnson, T. Okonkwo. Photocatalytic approaches to metal-organic frameworks. npj Computational Materials, 2024, vol. 49, pp. 747-1374.
+[637] R. Moreno, V. Sorensen, C. Dubois, E. Fischer. Selective approaches to polymer upcycling. npj Computational Materials, 2013, vol. 65, pp. 37-1747.
+[638] R. Moreno, H. Abara, R. Nakamura, F. Costa. Asymmetric approaches to co2 reduction. Applied Physics Letters, 2024, vol. 28, pp. 610-1568.
+[639] R. Moreno, B. Svensson, C. Dubois, R. Nakamura. Selective approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2022, vol. 114, pp. 159-1073.
+[640] R. Moreno, D. Murphy, S. Patel, I. Kaplan. Selective approaches to c-h activation. npj Computational Materials, 2006, vol. 74, pp. 143-1696.
+[641] R. Moreno, B. Svensson, V. Sorensen, E. Fischer. Asymmetric approaches to co2 reduction. Proceedings of NeurIPS, 2022, vol. 121, pp. 14-1732.
+[642] R. Moreno, B. Svensson, L. Rossi, K. Johnson. Selective approaches to co2 reduction. Optica, 2016, vol. 65, pp. 679-1252.
+[643] R. Moreno, R. Nakamura, L. Rossi, I. Kaplan. Asymmetric approaches to c-h activation. IEEE Transactions on Signal Processing, 2013, vol. 38, pp. 90-1648.
+[644] R. Moreno, K. Johnson, S. Patel, N. Ahmed. Selective approaches to c-h activation. Optica, 2005, vol. 33, pp. 863-1530.
+[645] R. Moreno, S. Patel, B. Svensson, L. Rossi. Selective approaches to co2 reduction. ACS Nano, 2021, vol. 107, pp. 688-1732.
+[646] R. Moreno, L. Rossi, G. Weber, T. Okonkwo. Selective approaches to polymer upcycling. Nature Communications, 2016, vol. 45, pp. 353-1213.
+[647] R. Moreno, G. Weber, O. Lindgren, M. Alvarez. Asymmetric approaches to metal-organic frameworks. Optica, 2004, vol. 57, pp. 588-1779.
+[648] R. Moreno, K. Johnson, N. Ahmed, A. Novak. Electrochemical approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2010, vol. 130, pp. 570-1378.
+[649] R. Moreno, B. Svensson, H. Abara, T. Okonkwo. Sustainable approaches to polymer upcycling. Acta Materialia, 2024, vol. 15, pp. 773-1709.
+[650] R. Moreno, B. Svensson, R. Nakamura, D. Murphy. Electrochemical approaches to c-h activation. Optica, 2014, vol. 49, pp. 519-1120.
+[651] R. Moreno, T. Okonkwo, B. Svensson, K. Johnson. Photocatalytic approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2007, vol. 138, pp. 154-1597.
+[652] R. Moreno, J. Kim, A. Novak, L. Rossi. Photocatalytic approaches to polymer upcycling. ACS Nano, 2019, vol. 97, pp. 574-1359.
+[653] R. Moreno, P. O'Brien, H. Abara, G. Weber. Photocatalytic approaches to c-h activation. Science Robotics, 2008, vol. 30, pp. 156-1566.
+[654] R. Moreno, T. Okonkwo, C. Dubois, J. Kim. Asymmetric approaches to c-h activation. npj Computational Materials, 2023, vol. 130, pp. 537-1152.
+[655] R. Moreno, V. Sorensen, R. Nakamura, G. Weber. Selective approaches to polymer upcycling. Science Robotics, 2015, vol. 102, pp. 783-1117.
+[656] R. Moreno, C. Dubois, R. Nakamura, L. Rossi. Sustainable approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2005, vol. 59, pp. 592-984.
+[657] R. Moreno, K. Johnson, J. Kim, R. Nakamura. Selective approaches to polymer upcycling. Science Robotics, 2018, vol. 26, pp. 530-1267.
+
+Service and Invited Talks
+Invited talk, University of Illinois Urbana-Champaign, 2009.
+Invited talk, Cornell University, 2016.
+Invited talk, Massachusetts Institute of Technology, 2010.
+Invited talk, Northwestern University, 2020.
+Invited talk, University of Illinois Urbana-Champaign, 2019.
+Invited talk, University of Illinois Urbana-Champaign, 2022.
+Invited talk, Carnegie Mellon University, 2023.
+Invited talk, Northwestern University, 2024.
+Invited talk, Northwestern University, 2018.
+Invited talk, University of Maryland, 2016.
+Invited talk, Stanford University, 2022.
+Invited talk, Cornell University, 2017.
+Invited talk, University of Maryland, 2022.
+Invited talk, Stanford University, 2014.
+Invited talk, Northwestern University, 2011.
+Invited talk, Stanford University, 2009.
+Invited talk, Duke University, 2025.
+Invited talk, University of Illinois Urbana-Champaign, 2017.
+Invited talk, Duke University, 2023.
+Invited talk, University of Maryland, 2015.
+Invited talk, University of Illinois Urbana-Champaign, 2023.
+Invited talk, University of Illinois Urbana-Champaign, 2013.
+Invited talk, University of Illinois Urbana-Champaign, 2020.
+Invited talk, University of Illinois Urbana-Champaign, 2021.
+Invited talk, Carnegie Mellon University, 2008.
+Invited talk, Cornell University, 2019.
+Invited talk, University of Maryland, 2016.
+Invited talk, University of Maryland, 2016.
+Invited talk, University of Maryland, 2017.
+Invited talk, Stanford University, 2020.
+Invited talk, University of Illinois Urbana-Champaign, 2017.
+Invited talk, University of Illinois Urbana-Champaign, 2010.
+Invited talk, University of Maryland, 2011.
+Invited talk, Duke University, 2021.
+Invited talk, Cornell University, 2018.
+Invited talk, Cornell University, 2023.
+Invited talk, Massachusetts Institute of Technology, 2023.
+Invited talk, Northwestern University, 2008.
+Invited talk, Cornell University, 2024.
+Invited talk, Stanford University, 2013.
+
+Complete Publication List (continued)
+[658] R. Moreno, L. Rossi, V. Sorensen, S. Patel. Photocatalytic approaches to c-h activation. Acta Materialia, 2004, vol. 97, pp. 807-1138.
+[659] R. Moreno, N. Ahmed, K. Johnson, H. Abara. Photocatalytic approaches to metal-organic frameworks. npj Computational Materials, 2018, vol. 27, pp. 262-903.
+[660] R. Moreno, P. O'Brien, A. Novak, C. Dubois. Sustainable approaches to metal-organic frameworks. Science Robotics, 2017, vol. 134, pp. 851-1771.
+[661] R. Moreno, G. Weber, V. Sorensen, P. O'Brien. Photocatalytic approaches to co2 reduction. Proceedings of NeurIPS, 2017, vol. 12, pp. 715-1494.
+[662] R. Moreno, K. Johnson, L. Rossi, J. Kim. Selective approaches to metal-organic frameworks. Journal of the American Chemical Society, 2015, vol. 121, pp. 804-1176.
+[663] R. Moreno, N. Ahmed, O. Lindgren, I. Kaplan. Selective approaches to co2 reduction. Proceedings of NeurIPS, 2005, vol. 105, pp. 91-1388.
+[664] R. Moreno, R. Nakamura, F. Costa, N. Ahmed. Selective approaches to metal-organic frameworks. Journal of the American Chemical Society, 2019, vol. 106, pp. 592-1084.
+[665] R. Moreno, R. Nakamura, T. Okonkwo, F. Costa. Asymmetric approaches to c-h activation. Applied Physics Letters, 2013, vol. 128, pp. 191-1048.
+[666] R. Moreno, D. Murphy, I. Kaplan, B. Svensson. Electrochemical approaches to metal-organic frameworks. ACS Nano, 2015, vol. 51, pp. 406-1697.
+[667] R. Moreno, S. Patel, M. Alvarez, V. Sorensen. Selective approaches to c-h activation. Applied Physics Letters, 2011, vol. 98, pp. 804-1458.
+[668] R. Moreno, O. Lindgren, S. Patel, K. Johnson. Sustainable approaches to c-h activation. Advanced Materials, 2015, vol. 51, pp. 389-1386.
+[669] R. Moreno, A. Novak, C. Dubois, G. Weber. Selective approaches to c-h activation. Proceedings of NeurIPS, 2004, vol. 98, pp. 501-1714.
+[670] R. Moreno, M. Alvarez, I. Kaplan, V. Sorensen. Selective approaches to c-h activation. Science Robotics, 2007, vol. 118, pp. 101-1549.
+[671] R. Moreno, K. Johnson, F. Costa, B. Svensson. Electrochemical approaches to polymer upcycling. Physical Review B, 2005, vol. 55, pp. 304-924.
+[672] R. Moreno, V. Sorensen, C. Dubois, H. Abara. Selective approaches to polymer upcycling. Science Robotics, 2018, vol. 41, pp. 138-1461.
+[673] R. Moreno, A. Novak, R. Nakamura, E. Fischer. Electrochemical approaches to polymer upcycling. Journal of the American Chemical Society, 2008, vol. 69, pp. 869-1447.
+[674] R. Moreno, J. Kim, V. Sorensen, S. Patel. Asymmetric approaches to c-h activation. Science Robotics, 2023, vol. 15, pp. 799-1127.
+[675] R. Moreno, V. Sorensen, B. Svensson, H. Abara. Sustainable approaches to metal-organic frameworks. Advanced Materials, 2023, vol. 111, pp. 240-1424.
+[676] R. Moreno, V. Sorensen, E. Fischer, D. Murphy. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2017, vol. 13, pp. 836-1149.
+[677] R. Moreno, K. Johnson, H. Abara, J. Kim. Asymmetric approaches to polymer upcycling. Acta Materialia, 2018, vol. 86, pp. 14-1485.
+[678] R. Moreno, G. Weber, V. Sorensen, R. Nakamura. Selective approaches to co2 reduction. Proceedings of NeurIPS, 2012, vol. 90, pp. 221-1173.
+[679] R. Moreno, N. Ahmed, M. Alvarez, P. O'Brien. Photocatalytic approaches to metal-organic frameworks. Science Robotics, 2024, vol. 39, pp. 648-1486.
+[680] R. Moreno, S. Patel, D. Murphy, L. Rossi. Electrochemical approaches to metal-organic frameworks. Optica, 2018, vol. 120, pp. 268-1609.
+[681] R. Moreno, J. Kim, H. Abara, R. Nakamura. Selective approaches to metal-organic frameworks. ACS Nano, 2020, vol. 46, pp. 776-1220.
+[682] R. Moreno, E. Fischer, J. Kim, D. Murphy. Selective approaches to co2 reduction. Acta Materialia, 2011, vol. 117, pp. 565-1780.
+[683] R. Moreno, T. Okonkwo, F. Costa, A. Novak. Photocatalytic approaches to co2 reduction. Acta Materialia, 2025, vol. 84, pp. 468-1096.
+[684] R. Moreno, K. Johnson, H. Abara, G. Weber. Sustainable approaches to co2 reduction. Physical Review B, 2024, vol. 136, pp. 20-1417.
+[685] R. Moreno, F. Costa, M. Alvarez, J. Kim. Asymmetric approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2025, vol. 33, pp. 85-1026.
+[686] R. Moreno, O. Lindgren, L. Rossi, R. Nakamura. Photocatalytic approaches to c-h activation. Physical Review B, 2015, vol. 100, pp. 761-1422.
+[687] R. Moreno, G. Weber, P. O'Brien, H. Abara. Photocatalytic approaches to polymer upcycling. Advanced Materials, 2005, vol. 32, pp. 412-1060.
+[688] R. Moreno, N. Ahmed, O. Lindgren, K. Johnson. Asymmetric approaches to co2 reduction. ACS Nano, 2025, vol. 44, pp. 686-1350.
+[689] R. Moreno, N. Ahmed, P. O'Brien, K. Johnson. Asymmetric approaches to polymer upcycling. AIAA Journal, 2014, vol. 46, pp. 30-1732.
+[690] R. Moreno, G. Weber, V. Sorensen, I. Kaplan. Asymmetric approaches to co2 reduction. ACS Nano, 2016, vol. 25, pp. 401-965.
+[691] R. Moreno, L. Rossi, V. Sorensen, N. Ahmed. Asymmetric approaches to polymer upcycling. Acta Materialia, 2006, vol. 111, pp. 462-1119.
+[692] R. Moreno, B. Svensson, M. Alvarez, N. Ahmed. Sustainable approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2019, vol. 83, pp. 202-1467.
+[693] R. Moreno, K. Johnson, O. Lindgren, E. Fischer. Photocatalytic approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2021, vol. 96, pp. 161-1180.
+[694] R. Moreno, R. Nakamura, T. Okonkwo, O. Lindgren. Sustainable approaches to co2 reduction. IEEE Journal of Solid-State Circuits, 2006, vol. 116, pp. 617-1656.
+[695] R. Moreno, S. Patel, K. Johnson, M. Alvarez. Electrochemical approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2018, vol. 83, pp. 434-1177.
+[696] R. Moreno, E. Fischer, P. O'Brien, A. Novak. Selective approaches to c-h activation. ACS Nano, 2015, vol. 128, pp. 872-1407.
+[697] R. Moreno, N. Ahmed, B. Svensson, A. Novak. Selective approaches to metal-organic frameworks. Physical Review B, 2020, vol. 87, pp. 745-1727.
+[698] R. Moreno, K. Johnson, D. Murphy, V. Sorensen. Asymmetric approaches to polymer upcycling. Applied Physics Letters, 2007, vol. 70, pp. 505-1647.
+[699] R. Moreno, P. O'Brien, R. Nakamura, A. Novak. Selective approaches to metal-organic frameworks. Science Robotics, 2025, vol. 110, pp. 208-1745.
+[700] R. Moreno, E. Fischer, T. Okonkwo, G. Weber. Selective approaches to metal-organic frameworks. Physical Review B, 2025, vol. 71, pp. 124-1691.
+[701] R. Moreno, V. Sorensen, L. Rossi, R. Nakamura. Selective approaches to metal-organic frameworks. ACS Nano, 2005, vol. 134, pp. 357-1478.
+[702] R. Moreno, O. Lindgren, D. Murphy, E. Fischer. Selective approaches to polymer upcycling. Science Robotics, 2016, vol. 70, pp. 478-1402.
+[703] R. Moreno, H. Abara, S. Patel, I. Kaplan. Selective approaches to c-h activation. AIAA Journal, 2015, vol. 39, pp. 509-1038.
+[704] R. Moreno, D. Murphy, K. Johnson, N. Ahmed. Electrochemical approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2013, vol. 20, pp. 896-1163.
+[705] R. Moreno, A. Novak, I. Kaplan, K. Johnson. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2011, vol. 53, pp. 198-1595.
+[706] R. Moreno, L. Rossi, B. Svensson, C. Dubois. Photocatalytic approaches to co2 reduction. Physical Review B, 2012, vol. 26, pp. 815-1521.
+[707] R. Moreno, S. Patel, G. Weber, F. Costa. Sustainable approaches to c-h activation. AIAA Journal, 2013, vol. 40, pp. 602-1594.
+[708] R. Moreno, D. Murphy, B. Svensson, K. Johnson. Selective approaches to c-h activation. Acta Materialia, 2005, vol. 91, pp. 346-1796.
+[709] R. Moreno, R. Nakamura, A. Novak, C. Dubois. Electrochemical approaches to metal-organic frameworks. ACS Nano, 2005, vol. 37, pp. 320-1441.
+[710] R. Moreno, D. Murphy, R. Nakamura, V. Sorensen. Sustainable approaches to c-h activation. Science Robotics, 2010, vol. 111, pp. 413-1441.
+[711] R. Moreno, R. Nakamura, L. Rossi, E. Fischer. Photocatalytic approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2022, vol. 110, pp. 610-1061.
+[712] R. Moreno, T. Okonkwo, L. Rossi, H. Abara. Asymmetric approaches to metal-organic frameworks. Science Robotics, 2016, vol. 19, pp. 429-1680.
+[713] R. Moreno, M. Alvarez, N. Ahmed, R. Nakamura. Photocatalytic approaches to metal-organic frameworks. Proceedings of NeurIPS, 2005, vol. 10, pp. 10-1105.
+[714] R. Moreno, A. Novak, S. Patel, N. Ahmed. Photocatalytic approaches to c-h activation. Journal of the American Chemical Society, 2024, vol. 102, pp. 899-1056.
+[715] R. Moreno, F. Costa, L. Rossi, R. Nakamura. Sustainable approaches to polymer upcycling. Science Robotics, 2014, vol. 109, pp. 416-1115.
+[716] R. Moreno, S. Patel, P. O'Brien, H. Abara. Photocatalytic approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2022, vol. 104, pp. 25-1431.
+[717] R. Moreno, C. Dubois, O. Lindgren, M. Alvarez. Selective approaches to polymer upcycling. Science Robotics, 2015, vol. 35, pp. 259-1299.
+[718] R. Moreno, M. Alvarez, J. Kim, L. Rossi. Sustainable approaches to co2 reduction. Physical Review B, 2015, vol. 72, pp. 287-1225.
+[719] R. Moreno, E. Fischer, D. Murphy, O. Lindgren. Photocatalytic approaches to polymer upcycling. npj Computational Materials, 2019, vol. 25, pp. 291-1524.
+[720] R. Moreno, I. Kaplan, P. O'Brien, A. Novak. Electrochemical approaches to co2 reduction. npj Computational Materials, 2007, vol. 15, pp. 755-1679.
+[721] R. Moreno, A. Novak, F. Costa, J. Kim. Photocatalytic approaches to polymer upcycling. Applied Physics Letters, 2012, vol. 67, pp. 517-1489.
+[722] R. Moreno, I. Kaplan, J. Kim, D. Murphy. Asymmetric approaches to c-h activation. npj Computational Materials, 2007, vol. 51, pp. 283-1307.
+[723] R. Moreno, C. Dubois, G. Weber, H. Abara. Photocatalytic approaches to c-h activation. AIAA Journal, 2020, vol. 140, pp. 148-940.
+[724] R. Moreno, A. Novak, S. Patel, P. O'Brien. Asymmetric approaches to polymer upcycling. Optica, 2012, vol. 114, pp. 690-1663.
+[725] R. Moreno, V. Sorensen, P. O'Brien, A. Novak. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2019, vol. 91, pp. 67-1547.
+[726] R. Moreno, G. Weber, K. Johnson, L. Rossi. Selective approaches to metal-organic frameworks. Physical Review B, 2024, vol. 115, pp. 652-1164.
+[727] R. Moreno, S. Patel, E. Fischer, T. Okonkwo. Asymmetric approaches to polymer upcycling. Physical Review B, 2005, vol. 119, pp. 407-1081.
+[728] R. Moreno, G. Weber, J. Kim, B. Svensson. Selective approaches to polymer upcycling. Science Robotics, 2024, vol. 130, pp. 345-1449.
+[729] R. Moreno, L. Rossi, T. Okonkwo, H. Abara. Sustainable approaches to co2 reduction. Nature Communications, 2021, vol. 72, pp. 427-1060.
+[730] R. Moreno, L. Rossi, S. Patel, G. Weber. Sustainable approaches to co2 reduction. Advanced Materials, 2017, vol. 120, pp. 862-1110.
+[731] R. Moreno, B. Svensson, K. Johnson, A. Novak. Photocatalytic approaches to c-h activation. Advanced Materials, 2004, vol. 50, pp. 713-1141.
+[732] R. Moreno, H. Abara, M. Alvarez, S. Patel. Asymmetric approaches to polymer upcycling. Journal of the American Chemical Society, 2007, vol. 30, pp. 228-1792.
+[733] R. Moreno, C. Dubois, A. Novak, T. Okonkwo. Sustainable approaches to c-h activation. Science Robotics, 2009, vol. 65, pp. 158-1204.
+[734] R. Moreno, V. Sorensen, M. Alvarez, L. Rossi. Sustainable approaches to co2 reduction. Advanced Materials, 2024, vol. 17, pp. 755-1139.
+[735] R. Moreno, E. Fischer, I. Kaplan, J. Kim. Sustainable approaches to co2 reduction. Science Robotics, 2011, vol. 79, pp. 307-1433.
+[736] R. Moreno, F. Costa, H. Abara, R. Nakamura. Electrochemical approaches to polymer upcycling. Optica, 2017, vol. 116, pp. 706-1259.
+[737] R. Moreno, B. Svensson, S. Patel, D. Murphy. Selective approaches to metal-organic frameworks. Science Robotics, 2025, vol. 77, pp. 268-1222.
+[738] R. Moreno, S. Patel, D. Murphy, V. Sorensen. Sustainable approaches to co2 reduction. ACS Nano, 2013, vol. 58, pp. 595-1146.
+[739] R. Moreno, D. Murphy, O. Lindgren, L. Rossi. Asymmetric approaches to c-h activation. Physical Review B, 2011, vol. 22, pp. 545-1276.
+[740] R. Moreno, K. Johnson, I. Kaplan, H. Abara. Asymmetric approaches to c-h activation. Nature Communications, 2013, vol. 110, pp. 715-1276.
+[741] R. Moreno, M. Alvarez, V. Sorensen, T. Okonkwo. Asymmetric approaches to co2 reduction. AIAA Journal, 2008, vol. 59, pp. 516-1680.
+[742] R. Moreno, R. Nakamura, F. Costa, T. Okonkwo. Electrochemical approaches to polymer upcycling. Applied Physics Letters, 2018, vol. 44, pp. 507-1546.
+[743] R. Moreno, S. Patel, A. Novak, N. Ahmed. Sustainable approaches to metal-organic frameworks. npj Computational Materials, 2018, vol. 22, pp. 898-1721.
+[744] R. Moreno, F. Costa, M. Alvarez, L. Rossi. Sustainable approaches to co2 reduction. AIAA Journal, 2018, vol. 60, pp. 35-1220.
+[745] R. Moreno, F. Costa, M. Alvarez, E. Fischer. Sustainable approaches to co2 reduction. Acta Materialia, 2018, vol. 137, pp. 62-987.
+[746] R. Moreno, P. O'Brien, L. Rossi, J. Kim. Sustainable approaches to c-h activation. Nature Communications, 2008, vol. 62, pp. 302-1458.
+[747] R. Moreno, I. Kaplan, T. Okonkwo, D. Murphy. Sustainable approaches to metal-organic frameworks. Nature Communications, 2018, vol. 133, pp. 847-1561.
+[748] R. Moreno, P. O'Brien, A. Novak, H. Abara. Sustainable approaches to metal-organic frameworks. npj Computational Materials, 2025, vol. 54, pp. 45-1124.
+[749] R. Moreno, V. Sorensen, G. Weber, I. Kaplan. Sustainable approaches to polymer upcycling. Journal of the American Chemical Society, 2016, vol. 125, pp. 525-1418.
+[750] R. Moreno, F. Costa, P. O'Brien, O. Lindgren. Electrochemical approaches to metal-organic frameworks. Nature Communications, 2005, vol. 33, pp. 44-1513.
+[751] R. Moreno, L. Rossi, V. Sorensen, B. Svensson. Selective approaches to co2 reduction. AIAA Journal, 2025, vol. 97, pp. 69-1174.
+[752] R. Moreno, J. Kim, T. Okonkwo, C. Dubois. Photocatalytic approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2022, vol. 96, pp. 649-1446.
+[753] R. Moreno, I. Kaplan, P. O'Brien, F. Costa. Asymmetric approaches to co2 reduction. Science Robotics, 2009, vol. 17, pp. 369-1207.
+[754] R. Moreno, I. Kaplan, B. Svensson, V. Sorensen. Asymmetric approaches to c-h activation. Science Robotics, 2010, vol. 100, pp. 498-1782.
+[755] R. Moreno, E. Fischer, L. Rossi, R. Nakamura. Electrochemical approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2024, vol. 80, pp. 265-1614.
+[756] R. Moreno, H. Abara, N. Ahmed, J. Kim. Selective approaches to co2 reduction. AIAA Journal, 2012, vol. 97, pp. 831-1285.
+[757] R. Moreno, D. Murphy, I. Kaplan, T. Okonkwo. Selective approaches to co2 reduction. Acta Materialia, 2011, vol. 131, pp. 389-1799.
+[758] R. Moreno, E. Fischer, K. Johnson, V. Sorensen. Sustainable approaches to polymer upcycling. Science Robotics, 2019, vol. 123, pp. 846-1710.
+[759] R. Moreno, K. Johnson, I. Kaplan, V. Sorensen. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2017, vol. 130, pp. 862-1376.
+[760] R. Moreno, A. Novak, N. Ahmed, T. Okonkwo. Sustainable approaches to c-h activation. Acta Materialia, 2019, vol. 137, pp. 30-1217.
+[761] R. Moreno, M. Alvarez, E. Fischer, G. Weber. Electrochemical approaches to co2 reduction. Proceedings of NeurIPS, 2011, vol. 28, pp. 348-1628.
+[762] R. Moreno, S. Patel, T. Okonkwo, M. Alvarez. Selective approaches to co2 reduction. Science Robotics, 2010, vol. 46, pp. 807-1771.
+[763] R. Moreno, V. Sorensen, R. Nakamura, S. Patel. Selective approaches to metal-organic frameworks. Physical Review B, 2021, vol. 136, pp. 365-921.
+[764] R. Moreno, F. Costa, E. Fischer, V. Sorensen. Electrochemical approaches to co2 reduction. Advanced Materials, 2017, vol. 117, pp. 840-1672.
+[765] R. Moreno, H. Abara, F. Costa, C. Dubois. Electrochemical approaches to co2 reduction. AIAA Journal, 2023, vol. 29, pp. 891-1018.
+[766] R. Moreno, O. Lindgren, G. Weber, S. Patel. Sustainable approaches to polymer upcycling. ACS Nano, 2017, vol. 24, pp. 230-981.
+[767] R. Moreno, O. Lindgren, R. Nakamura, L. Rossi. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2021, vol. 24, pp. 101-1511.
+[768] R. Moreno, R. Nakamura, G. Weber, B. Svensson. Electrochemical approaches to metal-organic frameworks. Applied Physics Letters, 2007, vol. 24, pp. 511-1676.
+[769] R. Moreno, S. Patel, E. Fischer, A. Novak. Asymmetric approaches to polymer upcycling. Acta Materialia, 2012, vol. 104, pp. 488-1022.
+[770] R. Moreno, V. Sorensen, E. Fischer, T. Okonkwo. Electrochemical approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2022, vol. 75, pp. 249-1241.
+[771] R. Moreno, V. Sorensen, P. O'Brien, L. Rossi. Asymmetric approaches to metal-organic frameworks. AIAA Journal, 2012, vol. 78, pp. 66-1660.
+[772] R. Moreno, P. O'Brien, N. Ahmed, G. Weber. Sustainable approaches to co2 reduction. Journal of the American Chemical Society, 2006, vol. 14, pp. 698-921.
+[773] R. Moreno, H. Abara, G. Weber, L. Rossi. Selective approaches to c-h activation. Science Robotics, 2004, vol. 21, pp. 588-1006.
+[774] R. Moreno, V. Sorensen, S. Patel, P. O'Brien. Selective approaches to polymer upcycling. Proceedings of NeurIPS, 2010, vol. 32, pp. 151-901.
+[775] R. Moreno, N. Ahmed, M. Alvarez, I. Kaplan. Selective approaches to co2 reduction. IEEE Transactions on Signal Processing, 2016, vol. 139, pp. 755-1512.
+[776] R. Moreno, M. Alvarez, A. Novak, P. O'Brien. Electrochemical approaches to co2 reduction. IEEE Transactions on Signal Processing, 2014, vol. 48, pp. 337-1030.
+[777] R. Moreno, G. Weber, P. O'Brien, I. Kaplan. Selective approaches to metal-organic frameworks. Physical Review B, 2022, vol. 23, pp. 490-1468.
+[778] R. Moreno, H. Abara, A. Novak, L. Rossi. Photocatalytic approaches to polymer upcycling. Advanced Materials, 2006, vol. 134, pp. 684-1086.
+[779] R. Moreno, H. Abara, T. Okonkwo, J. Kim. Selective approaches to c-h activation. Acta Materialia, 2004, vol. 121, pp. 847-986.
+[780] R. Moreno, S. Patel, H. Abara, I. Kaplan. Selective approaches to polymer upcycling. ACS Nano, 2009, vol. 105, pp. 612-1257.
+[781] R. Moreno, V. Sorensen, O. Lindgren, K. Johnson. Selective approaches to c-h activation. IEEE Transactions on Signal Processing, 2006, vol. 121, pp. 152-1530.
+[782] R. Moreno, K. Johnson, D. Murphy, I. Kaplan. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2024, vol. 95, pp. 215-1713.
+[783] R. Moreno, L. Rossi, H. Abara, F. Costa. Asymmetric approaches to metal-organic frameworks. Acta Materialia, 2021, vol. 40, pp. 244-1014.
+[784] R. Moreno, C. Dubois, V. Sorensen, F. Costa. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2009, vol. 111, pp. 383-1459.
+[785] R. Moreno, P. O'Brien, V. Sorensen, S. Patel. Sustainable approaches to metal-organic frameworks. Physical Review B, 2020, vol. 57, pp. 860-1484.
+[786] R. Moreno, E. Fischer, F. Costa, C. Dubois. Photocatalytic approaches to co2 reduction. Proceedings of NeurIPS, 2022, vol. 130, pp. 413-1002.
+[787] R. Moreno, L. Rossi, R. Nakamura, O. Lindgren. Electrochemical approaches to co2 reduction. AIAA Journal, 2024, vol. 72, pp. 545-1104.
+[788] R. Moreno, D. Murphy, B. Svensson, T. Okonkwo. Asymmetric approaches to c-h activation. Journal of the American Chemical Society, 2017, vol. 78, pp. 428-1427.
+[789] R. Moreno, P. O'Brien, F. Costa, K. Johnson. Asymmetric approaches to metal-organic frameworks. Optica, 2005, vol. 46, pp. 787-909.
+[790] R. Moreno, A. Novak, C. Dubois, I. Kaplan. Selective approaches to metal-organic frameworks. Science Robotics, 2011, vol. 126, pp. 274-918.
+[791] R. Moreno, L. Rossi, H. Abara, M. Alvarez. Photocatalytic approaches to co2 reduction. Science Robotics, 2011, vol. 34, pp. 310-1178.
+[792] R. Moreno, J. Kim, K. Johnson, E. Fischer. Asymmetric approaches to metal-organic frameworks. Advanced Materials, 2018, vol. 88, pp. 154-1160.
+[793] R. Moreno, C. Dubois, S. Patel, N. Ahmed. Photocatalytic approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2020, vol. 20, pp. 72-1536.
+[794] R. Moreno, O. Lindgren, B. Svensson, K. Johnson. Selective approaches to co2 reduction. Acta Materialia, 2025, vol. 85, pp. 787-1528.
+[795] R. Moreno, D. Murphy, P. O'Brien, L. Rossi. Sustainable approaches to co2 reduction. Nature Communications, 2006, vol. 89, pp. 404-1199.
+[796] R. Moreno, C. Dubois, V. Sorensen, M. Alvarez. Sustainable approaches to c-h activation. Advanced Materials, 2024, vol. 18, pp. 811-1574.
+[797] R. Moreno, C. Dubois, P. O'Brien, K. Johnson. Sustainable approaches to polymer upcycling. Proceedings of NeurIPS, 2013, vol. 92, pp. 250-1309.
+[798] R. Moreno, K. Johnson, L. Rossi, M. Alvarez. Sustainable approaches to c-h activation. IEEE Transactions on Signal Processing, 2005, vol. 55, pp. 563-1341.
+[799] R. Moreno, R. Nakamura, E. Fischer, P. O'Brien. Sustainable approaches to polymer upcycling. Physical Review B, 2025, vol. 81, pp. 703-1232.
+[800] R. Moreno, D. Murphy, F. Costa, C. Dubois. Electrochemical approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2022, vol. 55, pp. 307-995.
+[801] R. Moreno, J. Kim, B. Svensson, D. Murphy. Sustainable approaches to metal-organic frameworks. Physical Review B, 2010, vol. 118, pp. 705-1451.
+[802] R. Moreno, M. Alvarez, H. Abara, P. O'Brien. Electrochemical approaches to co2 reduction. AIAA Journal, 2010, vol. 26, pp. 393-916.
+[803] R. Moreno, O. Lindgren, E. Fischer, D. Murphy. Electrochemical approaches to co2 reduction. Optica, 2013, vol. 49, pp. 286-1355.
+[804] R. Moreno, T. Okonkwo, J. Kim, A. Novak. Selective approaches to polymer upcycling. Acta Materialia, 2008, vol. 26, pp. 349-1419.
+[805] R. Moreno, S. Patel, T. Okonkwo, R. Nakamura. Sustainable approaches to polymer upcycling. Proceedings of NeurIPS, 2014, vol. 119, pp. 606-1728.
+[806] R. Moreno, E. Fischer, S. Patel, F. Costa. Asymmetric approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2016, vol. 59, pp. 644-1638.
+[807] R. Moreno, K. Johnson, G. Weber, M. Alvarez. Photocatalytic approaches to co2 reduction. Optica, 2013, vol. 14, pp. 467-1550.
+[808] R. Moreno, H. Abara, S. Patel, J. Kim. Electrochemical approaches to metal-organic frameworks. Applied Physics Letters, 2016, vol. 29, pp. 748-1067.
+[809] R. Moreno, N. Ahmed, H. Abara, S. Patel. Photocatalytic approaches to co2 reduction. npj Computational Materials, 2006, vol. 50, pp. 548-1153.
+[810] R. Moreno, P. O'Brien, B. Svensson, V. Sorensen. Sustainable approaches to c-h activation. Advanced Materials, 2005, vol. 96, pp. 659-999.
+[811] R. Moreno, G. Weber, J. Kim, F. Costa. Sustainable approaches to metal-organic frameworks. Advanced Materials, 2018, vol. 122, pp. 198-1208.
+[812] R. Moreno, J. Kim, N. Ahmed, D. Murphy. Photocatalytic approaches to polymer upcycling. Applied Physics Letters, 2004, vol. 58, pp. 243-1186.
+[813] R. Moreno, K. Johnson, I. Kaplan, G. Weber. Selective approaches to metal-organic frameworks. npj Computational Materials, 2013, vol. 118, pp. 232-988.
+[814] R. Moreno, G. Weber, F. Costa, P. O'Brien. Electrochemical approaches to metal-organic frameworks. ACS Nano, 2004, vol. 81, pp. 826-1417.
+[815] R. Moreno, R. Nakamura, J. Kim, B. Svensson. Photocatalytic approaches to polymer upcycling. Applied Physics Letters, 2023, vol. 113, pp. 462-1666.
+[816] R. Moreno, S. Patel, A. Novak, L. Rossi. Selective approaches to metal-organic frameworks. IEEE Transactions on Signal Processing, 2022, vol. 30, pp. 230-1708.
+[817] R. Moreno, A. Novak, P. O'Brien, H. Abara. Photocatalytic approaches to metal-organic frameworks. Science Robotics, 2015, vol. 94, pp. 796-903.
+[818] R. Moreno, I. Kaplan, O. Lindgren, C. Dubois. Selective approaches to co2 reduction. npj Computational Materials, 2012, vol. 90, pp. 524-1484.
+[819] R. Moreno, K. Johnson, F. Costa, J. Kim. Electrochemical approaches to metal-organic frameworks. AIAA Journal, 2005, vol. 71, pp. 770-927.
+[820] R. Moreno, B. Svensson, A. Novak, M. Alvarez. Asymmetric approaches to c-h activation. IEEE Transactions on Signal Processing, 2008, vol. 47, pp. 876-1039.
+[821] R. Moreno, F. Costa, O. Lindgren, G. Weber. Asymmetric approaches to metal-organic frameworks. Acta Materialia, 2017, vol. 62, pp. 512-1058.
+[822] R. Moreno, E. Fischer, F. Costa, V. Sorensen. Asymmetric approaches to polymer upcycling. AIAA Journal, 2022, vol. 126, pp. 468-1692.
+[823] R. Moreno, I. Kaplan, C. Dubois, D. Murphy. Electrochemical approaches to c-h activation. npj Computational Materials, 2006, vol. 44, pp. 871-1025.
+[824] R. Moreno, N. Ahmed, D. Murphy, M. Alvarez. Asymmetric approaches to co2 reduction. Proceedings of NeurIPS, 2007, vol. 13, pp. 125-1327.
+[825] R. Moreno, I. Kaplan, G. Weber, N. Ahmed. Photocatalytic approaches to co2 reduction. Science Robotics, 2024, vol. 22, pp. 128-1443.
+[826] R. Moreno, L. Rossi, M. Alvarez, O. Lindgren. Electrochemical approaches to polymer upcycling. Proceedings of NeurIPS, 2022, vol. 26, pp. 59-1014.
+[827] R. Moreno, C. Dubois, V. Sorensen, A. Novak. Asymmetric approaches to metal-organic frameworks. Physical Review B, 2015, vol. 92, pp. 835-1525.
+[828] R. Moreno, O. Lindgren, D. Murphy, M. Alvarez. Asymmetric approaches to c-h activation. Physical Review B, 2018, vol. 38, pp. 661-1333.
+[829] R. Moreno, H. Abara, F. Costa, T. Okonkwo. Selective approaches to co2 reduction. Science Robotics, 2015, vol. 92, pp. 204-1739.
+[830] R. Moreno, K. Johnson, L. Rossi, P. O'Brien. Photocatalytic approaches to co2 reduction. Physical Review B, 2005, vol. 89, pp. 570-1234.
+[831] R. Moreno, G. Weber, S. Patel, P. O'Brien. Asymmetric approaches to co2 reduction. npj Computational Materials, 2015, vol. 43, pp. 548-1513.
+[832] R. Moreno, G. Weber, C. Dubois, L. Rossi. Selective approaches to polymer upcycling. IEEE Journal of Solid-State Circuits, 2005, vol. 79, pp. 253-1122.
+[833] R. Moreno, V. Sorensen, A. Novak, L. Rossi. Sustainable approaches to metal-organic frameworks. Journal of the American Chemical Society, 2024, vol. 109, pp. 28-1298.
+[834] R. Moreno, L. Rossi, D. Murphy, R. Nakamura. Sustainable approaches to metal-organic frameworks. Journal of the American Chemical Society, 2014, vol. 109, pp. 827-1684.
+[835] R. Moreno, T. Okonkwo, M. Alvarez, O. Lindgren. Photocatalytic approaches to metal-organic frameworks. Acta Materialia, 2020, vol. 137, pp. 478-1084.
+[836] R. Moreno, P. O'Brien, M. Alvarez, K. Johnson. Sustainable approaches to polymer upcycling. ACS Nano, 2009, vol. 33, pp. 641-1097.
+[837] R. Moreno, N. Ahmed, I. Kaplan, F. Costa. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2019, vol. 91, pp. 129-948.
+[838] R. Moreno, K. Johnson, A. Novak, E. Fischer. Selective approaches to co2 reduction. npj Computational Materials, 2004, vol. 73, pp. 410-1304.
+[839] R. Moreno, I. Kaplan, K. Johnson, O. Lindgren. Photocatalytic approaches to c-h activation. Acta Materialia, 2025, vol. 36, pp. 363-1348.
+[840] R. Moreno, H. Abara, I. Kaplan, L. Rossi. Selective approaches to polymer upcycling. Journal of the American Chemical Society, 2017, vol. 54, pp. 729-1623.
+[841] R. Moreno, S. Patel, K. Johnson, E. Fischer. Electrochemical approaches to c-h activation. Optica, 2010, vol. 125, pp. 579-1037.
+[842] R. Moreno, P. O'Brien, F. Costa, M. Alvarez. Electrochemical approaches to co2 reduction. npj Computational Materials, 2006, vol. 87, pp. 318-1145.
+[843] R. Moreno, M. Alvarez, L. Rossi, F. Costa. Selective approaches to polymer upcycling. Nature Communications, 2010, vol. 105, pp. 809-1185.
+[844] R. Moreno, L. Rossi, S. Patel, G. Weber. Photocatalytic approaches to co2 reduction. Journal of the American Chemical Society, 2012, vol. 78, pp. 678-1198.
+[845] R. Moreno, T. Okonkwo, C. Dubois, E. Fischer. Sustainable approaches to c-h activation. Applied Physics Letters, 2018, vol. 18, pp. 351-919.
+[846] R. Moreno, A. Novak, K. Johnson, J. Kim. Photocatalytic approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2012, vol. 10, pp. 208-1628.
+[847] R. Moreno, B. Svensson, H. Abara, D. Murphy. Electrochemical approaches to c-h activation. Journal of the American Chemical Society, 2017, vol. 30, pp. 639-986.
+[848] R. Moreno, O. Lindgren, I. Kaplan, T. Okonkwo. Asymmetric approaches to c-h activation. npj Computational Materials, 2010, vol. 136, pp. 100-1415.
+[849] R. Moreno, B. Svensson, T. Okonkwo, E. Fischer. Electrochemical approaches to c-h activation. Advanced Materials, 2004, vol. 131, pp. 120-1169.
+[850] R. Moreno, N. Ahmed, S. Patel, I. Kaplan. Photocatalytic approaches to c-h activation. npj Computational Materials, 2018, vol. 12, pp. 495-1566.
+[851] R. Moreno, L. Rossi, M. Alvarez, P. O'Brien. Photocatalytic approaches to metal-organic frameworks. AIAA Journal, 2019, vol. 55, pp. 509-1525.
+[852] R. Moreno, A. Novak, E. Fischer, O. Lindgren. Sustainable approaches to polymer upcycling. Journal of the American Chemical Society, 2020, vol. 45, pp. 785-1052.
+[853] R. Moreno, P. O'Brien, G. Weber, B. Svensson. Photocatalytic approaches to co2 reduction. AIAA Journal, 2021, vol. 22, pp. 608-1098.
+[854] R. Moreno, E. Fischer, K. Johnson, N. Ahmed. Asymmetric approaches to c-h activation. Applied Physics Letters, 2014, vol. 115, pp. 724-1348.
+[855] R. Moreno, J. Kim, D. Murphy, A. Novak. Electrochemical approaches to c-h activation. Physical Review B, 2008, vol. 140, pp. 705-1183.
+[856] R. Moreno, R. Nakamura, L. Rossi, V. Sorensen. Asymmetric approaches to polymer upcycling. Physical Review B, 2006, vol. 32, pp. 415-1488.
+[857] R. Moreno, G. Weber, R. Nakamura, L. Rossi. Asymmetric approaches to co2 reduction. Science Robotics, 2023, vol. 123, pp. 66-1212.
+[858] R. Moreno, D. Murphy, V. Sorensen, B. Svensson. Photocatalytic approaches to c-h activation. IEEE Transactions on Signal Processing, 2015, vol. 62, pp. 438-1206.
+[859] R. Moreno, J. Kim, G. Weber, C. Dubois. Photocatalytic approaches to co2 reduction. ACS Nano, 2013, vol. 116, pp. 103-1536.
+[860] R. Moreno, R. Nakamura, J. Kim, V. Sorensen. Asymmetric approaches to c-h activation. npj Computational Materials, 2007, vol. 70, pp. 870-1330.
+[861] R. Moreno, E. Fischer, C. Dubois, K. Johnson. Selective approaches to metal-organic frameworks. Advanced Materials, 2008, vol. 17, pp. 2-1353.
+[862] R. Moreno, L. Rossi, G. Weber, I. Kaplan. Photocatalytic approaches to c-h activation. Physical Review B, 2015, vol. 116, pp. 342-1742.
+[863] R. Moreno, G. Weber, V. Sorensen, J. Kim. Selective approaches to c-h activation. Optica, 2016, vol. 72, pp. 809-1557.
+[864] R. Moreno, M. Alvarez, D. Murphy, V. Sorensen. Electrochemical approaches to c-h activation. Acta Materialia, 2019, vol. 35, pp. 454-915.
+[865] R. Moreno, E. Fischer, K. Johnson, D. Murphy. Asymmetric approaches to c-h activation. Applied Physics Letters, 2019, vol. 64, pp. 891-1124.
+[866] R. Moreno, A. Novak, K. Johnson, D. Murphy. Electrochemical approaches to co2 reduction. Applied Physics Letters, 2023, vol. 122, pp. 172-1027.
+[867] R. Moreno, D. Murphy, H. Abara, C. Dubois. Selective approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2016, vol. 44, pp. 66-1045.
+[868] R. Moreno, S. Patel, A. Novak, R. Nakamura. Sustainable approaches to metal-organic frameworks. ACS Nano, 2005, vol. 77, pp. 432-1058.
+[869] R. Moreno, F. Costa, D. Murphy, P. O'Brien. Asymmetric approaches to c-h activation. Optica, 2019, vol. 58, pp. 194-1472.
+[870] R. Moreno, J. Kim, M. Alvarez, O. Lindgren. Photocatalytic approaches to co2 reduction. Science Robotics, 2020, vol. 12, pp. 275-1539.
+[871] R. Moreno, I. Kaplan, T. Okonkwo, P. O'Brien. Electrochemical approaches to metal-organic frameworks. Proceedings of NeurIPS, 2010, vol. 107, pp. 365-1188.
+[872] R. Moreno, H. Abara, O. Lindgren, N. Ahmed. Selective approaches to polymer upcycling. IEEE Transactions on Signal Processing, 2017, vol. 53, pp. 633-1541.
+[873] R. Moreno, L. Rossi, S. Patel, N. Ahmed. Photocatalytic approaches to c-h activation. Advanced Materials, 2016, vol. 30, pp. 672-1634.
+[874] R. Moreno, C. Dubois, G. Weber, D. Murphy. Photocatalytic approaches to polymer upcycling. Physical Review B, 2006, vol. 121, pp. 738-1165.
+[875] R. Moreno, K. Johnson, I. Kaplan, S. Patel. Asymmetric approaches to metal-organic frameworks. ACS Nano, 2018, vol. 105, pp. 737-1066.
+[876] R. Moreno, P. O'Brien, O. Lindgren, H. Abara. Sustainable approaches to metal-organic frameworks. Acta Materialia, 2022, vol. 84, pp. 443-1699.
+[877] R. Moreno, P. O'Brien, D. Murphy, C. Dubois. Photocatalytic approaches to polymer upcycling. Journal of the American Chemical Society, 2013, vol. 72, pp. 192-1167.
+[878] R. Moreno, P. O'Brien, V. Sorensen, B. Svensson. Selective approaches to metal-organic frameworks. AIAA Journal, 2020, vol. 115, pp. 251-1241.
+[879] R. Moreno, R. Nakamura, P. O'Brien, S. Patel. Electrochemical approaches to co2 reduction. npj Computational Materials, 2012, vol. 94, pp. 56-1750.
+[880] R. Moreno, V. Sorensen, D. Murphy, G. Weber. Selective approaches to c-h activation. IEEE Journal of Solid-State Circuits, 2013, vol. 34, pp. 400-1285.
+[881] R. Moreno, N. Ahmed, A. Novak, V. Sorensen. Photocatalytic approaches to polymer upcycling. Optica, 2023, vol. 68, pp. 830-1568.
+[882] R. Moreno, L. Rossi, A. Novak, G. Weber. Electrochemical approaches to polymer upcycling. Acta Materialia, 2020, vol. 116, pp. 319-1021.
+[883] R. Moreno, K. Johnson, C. Dubois, O. Lindgren. Asymmetric approaches to metal-organic frameworks. npj Computational Materials, 2007, vol. 129, pp. 497-1461.
+[884] R. Moreno, J. Kim, B. Svensson, S. Patel. Electrochemical approaches to c-h activation. IEEE Transactions on Signal Processing, 2011, vol. 43, pp. 219-1342.
+[885] R. Moreno, M. Alvarez, G. Weber, P. O'Brien. Asymmetric approaches to co2 reduction. Acta Materialia, 2019, vol. 88, pp. 833-1788.
+[886] R. Moreno, J. Kim, D. Murphy, C. Dubois. Photocatalytic approaches to metal-organic frameworks. IEEE Journal of Solid-State Circuits, 2025, vol. 32, pp. 800-1602.

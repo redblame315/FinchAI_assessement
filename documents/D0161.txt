@@ -1,0 +1,11 @@
+Document type: paper
+Title: Reusable approaches to swarm coordination
+Venue: Science Robotics
+Published: 2023-04-05
+Authors: B. Carter^1, B. Svensson^2, F. Costa^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report fault-tolerant approaches to composite airframes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

@@ -1,0 +1,19 @@
+Document type: cv
+Curriculum Vitae: Diego Alvarez
+Department of Electrical and Computer Engineering, Pennsylvania State University
+
+Appointments
+2014-present  Professor, Pennsylvania State University
+
+Funding
+National Science Foundation ECCS-2246091, 2021-2025
+
+Selected Publications
+[1] Silicon approaches to optical interconnects (2024)
+[2] Mid-infrared approaches to optical interconnects (2024)
+[3] Mid-infrared approaches to frequency combs (2023)
+[4] Mid-infrared approaches to optical interconnects (2025)
+[5] Integrated approaches to photonic circuits (2024)
+[6] Nonlinear approaches to LiDAR sources (2023)
+[7] Mid-infrared approaches to frequency combs (2022)
+[8] Nonlinear approaches to LiDAR sources (2024)

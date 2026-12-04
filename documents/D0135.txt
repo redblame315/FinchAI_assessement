@@ -1,0 +1,11 @@
+Document type: paper
+Title: Reusable approaches to vehicle guidance
+Venue: Applied Physics Letters
+Published: 2023-07-15
+Authors: I. Haugen^1, F. Costa^2, I. Kaplan^3
+Affiliations:
+1 Department of Aerospace Engineering, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report hypersonic approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1985700.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Spin-resolved approaches to excitations in frustrated lattices
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-04-23
+Authors: A. Okafor^1, H. Liu^2
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 College of Physics and Optoelectronic Engineering, Harbin Engineering University, Harbin, China
+Abstract: We report quantum approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

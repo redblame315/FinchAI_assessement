@@ -1,0 +1,10 @@
+Document type: paper
+Title: Nonlinear approaches to LiDAR sources
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-06-13
+Authors: D. Alvarez^1,2
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Institute of Semiconductors, Chinese Academy of Sciences, Beijing 100083, China
+Abstract: We report quantum approaches to frequency combs, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2246091.

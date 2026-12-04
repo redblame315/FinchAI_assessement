@@ -1,0 +1,11 @@
+Document type: paper
+Title: Sustainable approaches to metal-organic frameworks
+Venue: Proceedings of NeurIPS
+Published: 2024-10-26
+Authors: O. Grant^1, A. Novak^2, G. Weber^3
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+3 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report photocatalytic approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2025885.

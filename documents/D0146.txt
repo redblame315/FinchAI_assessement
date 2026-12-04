@@ -1,0 +1,11 @@
+Document type: paper
+Title: Legged approaches to visual servoing
+Venue: Proceedings of NeurIPS
+Published: 2022-12-15
+Authors: A. Mehta^1, A. Novak^2, N. Ahmed^3
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report compliant approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.

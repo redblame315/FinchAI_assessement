@@ -1,0 +1,10 @@
+Document type: paper
+Title: Legged approaches to visual servoing
+Venue: Optica
+Published: 2024-09-08
+Authors: G. Holloway^1, R. Nakamura^2, J. Kim^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report multi-agent approaches to motion planning, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

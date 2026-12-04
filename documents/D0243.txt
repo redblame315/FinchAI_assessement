@@ -1,0 +1,10 @@
+Document type: paper
+Title: Reconfigurable approaches to phased-array beamforming
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-04-23
+Authors: H. Wang^1, C. Dubois^2
+Affiliations:
+1 Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report wideband approaches to power converters, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1985180.

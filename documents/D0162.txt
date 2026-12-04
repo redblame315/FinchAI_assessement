@@ -1,0 +1,11 @@
+Document type: paper
+Title: Fault-tolerant approaches to vehicle guidance
+Venue: npj Computational Materials
+Published: 2022-04-25
+Authors: E. Petrova^1, A. Novak^2, B. Svensson^3
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+3 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report lightweight approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

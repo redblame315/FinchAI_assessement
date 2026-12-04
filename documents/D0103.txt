@@ -1,0 +1,10 @@
+Document type: paper
+Title: Photocatalytic approaches to metal-organic frameworks
+Venue: Nature Communications
+Published: 2023-05-15
+Authors: R. Moreno^1, V. Sorensen^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report electrochemical approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2084714.

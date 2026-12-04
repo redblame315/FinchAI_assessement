@@ -1,0 +1,10 @@
+Document type: paper
+Title: Quantum approaches to excitations in frustrated lattices
+Venue: npj Computational Materials
+Published: 2023-12-21
+Authors: L. Zhou^1,2
+Affiliations:
+1 Department of Physics and Astronomy, University of Texas at Austin, Austin, TX, USA
+2 Physics Department, TU Munchen, Garching, Germany
+Abstract: We report ultrafast approaches to excitations in frustrated lattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2166107.

@@ -1,0 +1,11 @@
+Document type: paper
+Title: Scalable approaches to solid electrolytes
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2022-09-01
+Authors: D. Reyes^1, J. Kim^2, M. Alvarez^3
+Affiliations:
+1 Department of Materials Science and Engineering, University of Michigan, Ann Arbor, MI, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+3 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report self-healing approaches to solid electrolytes, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2168067.

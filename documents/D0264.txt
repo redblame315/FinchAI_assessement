@@ -1,0 +1,11 @@
+Document type: paper
+Title: Ultrafast approaches to coherence in trapped-ion arrays
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-02-18
+Authors: H. Kowalski^1, O. Lindgren^2, V. Sorensen^3
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report topological approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

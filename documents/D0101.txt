@@ -1,0 +1,11 @@
+Document type: paper
+Title: Fault-tolerant approaches to swarm coordination
+Venue: Proceedings of NeurIPS
+Published: 2025-05-28
+Authors: T. Avery^1, V. Sorensen^2, N. Ahmed^3
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report fault-tolerant approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2236642.

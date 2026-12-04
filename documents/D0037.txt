@@ -1,0 +1,11 @@
+Document type: paper
+Title: Data-driven approaches to turbulent heat transfer
+Venue: Applied Physics Letters
+Published: 2024-04-19
+Authors: C. Martin^1, K. Johnson^2, L. Rossi^3
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report bio-inspired approaches to soft actuators, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

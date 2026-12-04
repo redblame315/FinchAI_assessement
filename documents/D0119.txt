@@ -1,0 +1,10 @@
+Document type: paper
+Title: Reusable approaches to propulsion combustion
+Venue: Acta Materialia
+Published: 2020-05-12
+Authors: B. Carter^1,2
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Aerospace Engineering, Nanjing University of Aeronautics and Astronautics
+Abstract: We report hypersonic approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Learning-based approaches to motion planning
+Venue: Acta Materialia
+Published: 2023-05-07
+Authors: G. Holloway^1, E. Fischer^2
+Affiliations:
+1 Robotics Institute, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report learning-based approaches to visual servoing, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2388064.

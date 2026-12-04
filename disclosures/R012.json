@@ -1,0 +1,38 @@
+{
+  "researcher_id": "R012",
+  "reporting_period": {
+    "start": "2022-01-01",
+    "end": "2025-06-30"
+  },
+  "appointments": [
+    {
+      "organization": "University of California San Diego",
+      "role": "Professor",
+      "start": "2014-08",
+      "end": null
+    },
+    {
+      "organization": "Chinese Academy of Sciences",
+      "role": "Adjunct Researcher",
+      "start": "2022-01",
+      "end": null
+    },
+    {
+      "organization": "University of Tokyo",
+      "role": "Visiting Professor",
+      "start": "2023-01",
+      "end": "2024-12"
+    }
+  ],
+  "current_and_pending_support": [
+    {
+      "funder": "National Science Foundation",
+      "grant_id": "ECCS-2306619",
+      "title": "Spin-resolved approaches to coherence in trapped-ion arrays",
+      "start": "2021-09",
+      "end": "2025-08",
+      "status": "active"
+    }
+  ],
+  "notes": ""
+}

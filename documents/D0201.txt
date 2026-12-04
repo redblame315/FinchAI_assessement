@@ -1,0 +1,10 @@
+Document type: paper
+Title: Efficient approaches to query optimization for streaming data
+Venue: Advanced Materials
+Published: 2024-09-26
+Authors: V. Nguyen^1, T. Okonkwo^2
+Affiliations:
+1 Department of Computer Science, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Cornell University, Ithaca, NY, USA
+Abstract: We report verifiable approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2321079.

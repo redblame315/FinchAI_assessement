@@ -1,0 +1,2 @@
+Document type: bio
+Samuel Osei is a Professor in the Department of Computer Science at University of Wisconsin-Madison. Dr. Osei works on query optimization for streaming data and program synthesis. 

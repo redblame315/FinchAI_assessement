@@ -1,0 +1,10 @@
+Document type: paper
+Title: Verifiable approaches to program synthesis
+Venue: Physical Review B
+Published: 2025-02-26
+Authors: F. Haddad^1,2
+Affiliations:
+1 Department of Computer Science, Georgia Institute of Technology, Atlanta, GA, USA
+2 School of Computing, KAIST, Daejeon, Korea
+Abstract: We report private approaches to graph neural network training, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2034612.

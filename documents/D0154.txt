@@ -1,0 +1,10 @@
+Document type: paper
+Title: Mid-infrared approaches to photonic circuits
+Venue: Acta Materialia
+Published: 2024-12-05
+Authors: S. Lindqvist^1,2
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Jiangbei Advanced Photonics Laboratory, Chongqing, China
+Abstract: We report nonlinear approaches to photonic circuits, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1962309.

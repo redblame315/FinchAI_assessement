@@ -1,0 +1,11 @@
+Document type: paper
+Title: Correlated approaches to excitations in frustrated lattices
+Venue: npj Computational Materials
+Published: 2024-04-22
+Authors: H. Kowalski^1, H. Abara^2, G. Weber^3
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Duke University, Durham, NC, USA
+3 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report correlated approaches to phase transitions in layered magnets, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

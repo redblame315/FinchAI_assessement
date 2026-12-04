@@ -1,0 +1,20 @@
+Document type: cv
+Curriculum Vitae: Benjamin Carter
+Department of Aerospace Engineering, Purdue University
+
+Appointments
+2014-present  Professor, Purdue University
+2019-2021  Visiting Researcher, Nanjing University of Aeronautics and Astronautics
+
+Funding
+National Science Foundation CHE-2333595, 2021-2025
+
+Selected Publications
+[1] Fault-tolerant approaches to vehicle guidance (2022)
+[2] Reusable approaches to swarm coordination (2023)
+[3] Fault-tolerant approaches to propulsion combustion (2024)
+[4] Fault-tolerant approaches to composite airframes (2023)
+[5] Lightweight approaches to propulsion combustion (2023)
+[6] Reusable approaches to vehicle guidance (2025)
+[7] Fault-tolerant approaches to vehicle guidance (2022)
+[8] Reusable approaches to propulsion combustion (2020)

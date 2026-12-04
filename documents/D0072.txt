@@ -1,0 +1,11 @@
+Document type: paper
+Title: Quantum approaches to excitations in frustrated lattices
+Venue: Proceedings of NeurIPS
+Published: 2025-04-25
+Authors: A. Okafor^1, H. Abara^2, M. Alvarez^3
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+3 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report ultrafast approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

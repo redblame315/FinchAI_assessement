@@ -1,0 +1,11 @@
+Document type: paper
+Title: Integrated approaches to frequency combs
+Venue: ACS Nano
+Published: 2025-05-25
+Authors: S. Lindqvist^1, I. Kaplan^2, F. Costa^3
+Affiliations:
+1 Department of Electrical and Computer Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+3 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report integrated approaches to frequency combs, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-1962309.

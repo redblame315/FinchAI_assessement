@@ -1,0 +1,10 @@
+Document type: paper
+Title: Microfluidic approaches to tissue scaffolds
+Venue: Nature Communications
+Published: 2024-08-13
+Authors: N. Fitzgerald^1, J. Kim^2
+Affiliations:
+1 Department of Bioengineering, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report engineered approaches to tissue scaffolds, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2241474.

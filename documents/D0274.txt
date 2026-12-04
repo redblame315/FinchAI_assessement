@@ -1,0 +1,11 @@
+Document type: paper
+Title: Data-driven approaches to turbulent heat transfer
+Venue: IEEE Transactions on Signal Processing
+Published: 2022-08-04
+Authors: L. Brandt^1, D. Murphy^2, R. Nakamura^3
+Affiliations:
+1 Department of Mechanical Engineering, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+3 Department of Engineering, Duke University, Durham, NC, USA
+Abstract: We report bio-inspired approaches to turbulent heat transfer, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2260532.

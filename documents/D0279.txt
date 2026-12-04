@@ -1,0 +1,9 @@
+Document type: paper
+Title: Reusable approaches to composite airframes
+Venue: npj Computational Materials
+Published: 2025-04-28
+Authors: E. Petrova^1, L. Rossi^1
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+Abstract: We report fault-tolerant approaches to vehicle guidance, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

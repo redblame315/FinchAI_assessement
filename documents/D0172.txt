@@ -1,0 +1,10 @@
+Document type: paper
+Title: Quantum approaches to excitations in frustrated lattices
+Venue: npj Computational Materials
+Published: 2022-04-21
+Authors: H. Kowalski^1, E. Fischer^2
+Affiliations:
+1 Department of Physics and Astronomy, University of California San Diego, La Jolla, CA, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report quantum approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2306619.

@@ -1,0 +1,10 @@
+Document type: paper
+Title: Robust approaches to query optimization for streaming data
+Venue: Journal of the American Chemical Society
+Published: 2024-02-20
+Authors: V. Nguyen^1, D. Murphy^2
+Affiliations:
+1 Department of Computer Science, University of Minnesota, Minneapolis, MN, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+Abstract: We report verifiable approaches to program synthesis, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2321079.

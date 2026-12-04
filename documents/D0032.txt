@@ -1,0 +1,10 @@
+Document type: paper
+Title: Scalable approaches to solid electrolytes
+Venue: Journal of the American Chemical Society
+Published: 2025-01-11
+Authors: K. Watanabe^1, D. Murphy^2, G. Weber^1
+Affiliations:
+1 Department of Materials Science and Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report high-entropy approaches to alloys for extreme environments, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-1920394.

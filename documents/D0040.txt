@@ -1,0 +1,10 @@
+Document type: paper
+Title: Spin-resolved approaches to excitations in frustrated lattices
+Venue: Nature Communications
+Published: 2024-03-03
+Authors: L. Zhou^1, A. Novak^2
+Affiliations:
+1 Department of Physics and Astronomy, University of Texas at Austin, Austin, TX, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report correlated approaches to coherence in trapped-ion arrays, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CNS-2166107.

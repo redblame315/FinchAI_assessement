@@ -1,0 +1,10 @@
+Document type: paper
+Title: Electrochemical CO2 reduction on dilute alloy catalysts
+Venue: AIAA Journal
+Published: 2024-07-26
+Authors: O. Grant^1*, D. Murphy^1
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+*Present address: Shanghai Jiao Tong University, Shanghai, China.
+Abstract: We report selective approaches to metal-organic frameworks, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant IIS-2025885.

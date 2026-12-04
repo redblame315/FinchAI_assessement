@@ -1,0 +1,19 @@
+Document type: cv
+Curriculum Vitae: Priya Natarajan
+Department of Electrical and Computer Engineering, Georgia Institute of Technology
+
+Appointments
+2014-present  Professor, Georgia Institute of Technology
+2023-present  Guest Researcher, Sun Yat-sen University
+
+Funding
+National Science Foundation CBET-2078456, 2021-2025
+
+Selected Publications
+[1] Reconfigurable approaches to power converters (2022)
+[2] Adaptive approaches to mmWave transceivers (2025)
+[3] Adaptive approaches to analog in-memory computing (2024)
+[4] Low-power approaches to power converters (2025)
+[5] Low-power approaches to phased-array beamforming (2023)
+[6] Radiation-hardened approaches to phased-array beamforming (2023)
+[7] Adaptive approaches to power converters (2023)

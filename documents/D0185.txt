@@ -1,0 +1,10 @@
+Document type: paper
+Title: Sustainable approaches to C-H activation
+Venue: IEEE Journal of Solid-State Circuits
+Published: 2024-04-10
+Authors: M. Tan^1, J. Kim^2
+Affiliations:
+1 Department of Chemistry, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Maryland, College Park, MD, USA
+Abstract: We report sustainable approaches to co2 reduction, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2369541.

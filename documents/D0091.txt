@@ -1,0 +1,10 @@
+Document type: paper
+Title: Lightweight approaches to propulsion combustion
+Venue: Proceedings of NeurIPS
+Published: 2023-01-21
+Authors: B. Carter^1, N. Ahmed^2
+Affiliations:
+1 Department of Aerospace Engineering, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report autonomous approaches to propulsion combustion, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CHE-2333595.

@@ -1,0 +1,2 @@
+Document type: bio
+Arjun Mehta is a Professor in the Robotics Institute at University of Michigan. Dr. Mehta works on visual servoing and motion planning. Dr. Mehta also collaborates closely with Qinghua University in Beijing, where Dr. Mehta has held a research appointment since 2023.

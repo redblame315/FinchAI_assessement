@@ -1,0 +1,11 @@
+Document type: paper
+Title: Hypersonic approaches to vehicle guidance
+Venue: IEEE Transactions on Signal Processing
+Published: 2024-08-25
+Authors: E. Petrova^1, I. Kaplan^2, G. Weber^3
+Affiliations:
+1 Department of Aerospace Engineering, Pennsylvania State University, University Park, PA, USA
+2 Department of Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA
+3 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report hypersonic approaches to swarm coordination, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-1922303.

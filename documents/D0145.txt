@@ -1,0 +1,17 @@
+Document type: cv
+Curriculum Vitae: Victor Nguyen
+Department of Computer Science, University of Minnesota
+
+Appointments
+2014-present  Professor, University of Minnesota
+
+Funding
+National Science Foundation CHE-2321079, 2021-2025
+
+Selected Publications
+[1] Distributed approaches to program synthesis (2024)
+[2] Distributed approaches to federated learning on edge devices (2024)
+[3] Verifiable approaches to graph neural network training (2022)
+[4] Robust approaches to query optimization for streaming data (2024)
+[5] Efficient approaches to query optimization for streaming data (2024)
+[6] Robust approaches to federated learning on edge devices (2022)

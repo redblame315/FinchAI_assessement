@@ -1,0 +1,10 @@
+Document type: paper
+Title: Sustainable approaches to C-H activation
+Venue: Advanced Materials
+Published: 2022-06-11
+Authors: R. Moreno^1, D. Murphy^2, R. Nakamura^2
+Affiliations:
+1 Department of Chemistry, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report selective approaches to polymer upcycling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant CBET-2084714.

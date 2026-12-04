@@ -1,0 +1,10 @@
+Document type: paper
+Title: Data-driven approaches to metal additive manufacturing
+Venue: Advanced Materials
+Published: 2023-10-06
+Authors: C. Martin^1, F. Costa^2
+Affiliations:
+1 Department of Mechanical Engineering, Ohio State University, Columbus, OH, USA
+2 Department of Engineering, University of Illinois Urbana-Champaign, Urbana, IL, USA
+Abstract: We report thermal approaches to fracture modeling, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2015614.

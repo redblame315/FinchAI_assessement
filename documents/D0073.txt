@@ -1,0 +1,10 @@
+Document type: paper
+Title: Engineered approaches to biosensors
+Venue: AIAA Journal
+Published: 2023-03-03
+Authors: A. Bello^1, B. Svensson^2
+Affiliations:
+1 Department of Bioengineering, Rutgers University, Piscataway, NJ, USA
+2 Department of Engineering, Northwestern University, Evanston, IL, USA
+Abstract: We report microfluidic approaches to neural interfaces, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2143612.

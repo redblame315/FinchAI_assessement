@@ -1,0 +1,10 @@
+Document type: paper
+Title: Spin-resolved approaches to phase transitions in layered magnets
+Venue: Optica
+Published: 2023-03-27
+Authors: A. Okafor^1, P. O'Brien^2
+Affiliations:
+1 Department of Physics and Astronomy, Purdue University, West Lafayette, IN, USA
+2 Department of Engineering, Stanford University, Stanford, CA, USA
+Abstract: We report topological approaches to transport in moire superlattices, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant ECCS-2237972.

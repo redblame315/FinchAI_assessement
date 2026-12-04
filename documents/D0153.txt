@@ -1,0 +1,10 @@
+Document type: paper
+Title: Human-aware approaches to motion planning
+Venue: Acta Materialia
+Published: 2023-05-30
+Authors: A. Mehta^1,2
+Affiliations:
+1 Robotics Institute, University of Michigan, Ann Arbor, MI, USA
+2 Department of Automation, Tsinghua Univ., Beijing, China
+Abstract: We report learning-based approaches to manipulation, with experiments and analysis supporting the approach.
+Acknowledgements: This work was supported by the National Science Foundation under grant DMR-2380779.
